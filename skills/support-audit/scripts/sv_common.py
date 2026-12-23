@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared helpers for the support-voice scripts. Standard library only."""
+"""Shared helpers for the support-audit scripts. Standard library only."""
 
 import html
 import json

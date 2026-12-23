@@ -18,7 +18,7 @@ Each folder has:
 Reproduce:
 
 ```bash
-S=skills/support-voice/scripts
+S=skills/support-audit/scripts
 python3 $S/prepare.py examples/store/input/tickets.csv --business "Your Store" --out /tmp/store
 cp examples/store/output/audit.coding.json /tmp/store/
 python3 $S/audit.py build --dir /tmp/store

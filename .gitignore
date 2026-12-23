@@ -5,7 +5,7 @@ __pycache__/
 .env
 .env.*
 # ticket data: the skill's output folder and anything that looks like a real export
-/support-voice-out/
+/support-audit-out/
 /*.csv
 /*.json
 /*.jsonl

@@ -5,7 +5,7 @@
 ## Layout
 
 ```markdown
-# Support voice guide: <business>
+# Support audit guide: <business>
 
 Built from N agent replies in M tickets. Language. Who wrote how many.
 (Under 20 replies: a line that starts "**Small sample.**")

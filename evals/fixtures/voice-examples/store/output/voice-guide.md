@@ -1,4 +1,4 @@
-# Support voice guide: Your Store
+# Support audit guide: Your Store
 
 Built from 45 agent replies in 45 tickets. Language: en. Maya wrote 24 replies, Priya 13 and Tom 8.
 

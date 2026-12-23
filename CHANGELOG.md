@@ -2,7 +2,7 @@
 
 ## 2.0.0
 
-- **The default output is now a ticket audit PDF.** `/support-voice <export>` masks the export, counts it, reads every ticket and writes `ticket-audit.pdf`: a cover, an executive summary, the ticket mix, reused paragraphs, how the team arrives at a decision, where the same request ends differently, and the decisions for the owner. The page count follows the data.
+- **The default output is now a ticket audit PDF.** `/support-audit <export>` masks the export, counts it, reads every ticket and writes `ticket-audit.pdf`: a cover, an executive summary, the ticket mix, reused paragraphs, how the team arrives at a decision, where the same request ends differently, and the decisions for the owner. The page count follows the data.
 - `audit.py draft` (run by `prepare.py`): ticket mix, period, reused paragraphs with the values that differ inside one paragraph, and candidates to read. `audit.py build`: turns the reading in `audit.coding.json` into `audit.json`. Every count is the length of a list of ticket IDs. A number in a sentence that is not one of those counts, a quote that is not word for word in its ticket, and a section with too little behind it are refused.
 - `render.py`: `audit.json` to `ticket-audit.html` and, with Chrome, Chromium, Edge or Brave installed, `ticket-audit.pdf` on macOS, Linux and Windows. A page that runs long is scaled to fit. With no browser the HTML is the output.
 - Every list, bar chart and stacked bar is sorted largest first with "Other" last. The build sorts, the renderer refuses an unsorted file, and `check.py audit` fails an unsorted page.

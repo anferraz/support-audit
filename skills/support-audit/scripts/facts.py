@@ -11,7 +11,7 @@ The script reads words, not meaning. Two delivery times can both be right
 read and decide.
 
 Usage:
-  python3 facts.py support-voice-out/tickets.redacted.jsonl --out support-voice-out [--profile refund-policy-pack/profile.json]
+  python3 facts.py support-audit-out/tickets.redacted.jsonl --out support-audit-out [--profile refund-policy-pack/profile.json]
 
 Standard library only. No network.
 """

@@ -1,12 +1,12 @@
 {
-  "name": "support-voice",
+  "name": "support-audit",
   "version": "2.0.0",
   "description": "Give it an export of your support tickets and get a ticket audit PDF: what customers write in about, the paragraphs the team reuses, how refund, return and replacement decisions are reached step by step, where the same request got different answers, and the decisions for the owner. Every number is counted by a script and every quote is exact with its ticket ID. Personal data is masked by a local script before any ticket text is read. Optional modes write a voice guide and helpdesk macros. Export file in, files out, no API key, nothing sent to a helpdesk.",
   "author": {
     "name": "Antonio Ferraz"
   },
   "license": "MIT",
-  "repository": "https://github.com/anferraz/support-voice",
+  "repository": "https://github.com/anferraz/support-audit",
   "keywords": [
     "customer-support",
     "ticket-audit",

@@ -25,7 +25,7 @@ If shortening would drop a fact, keep the fact and stay longer.
 
 ```bash
 python3 scripts/check.py rewrite --original draft.txt --rewrite rewritten.txt
-python3 scripts/check.py draft --dir support-voice-out --file rewritten.txt
+python3 scripts/check.py draft --dir support-audit-out --file rewritten.txt
 ```
 
 `rewrite` compares the amounts, dates, links, emails, variables and numbers in both texts. Anything dropped or added is an error. It also warns when one text has a "no" or "not" and the other has none. It cannot tell whether the meaning of a sentence changed, so read both versions once more for the decision and the promises.

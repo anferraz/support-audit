@@ -1,6 +1,6 @@
 # Voice mode
 
-`/support-voice voice <file>` writes the older set of files from the same redacted tickets: a voice guide, the facts agents state differently, decision rules, gaps against published practice, saved replies (macros) and a 200-word voice card. Run it after the audit, or alone. Steps 0 to 2 are the ones in `SKILL.md` (intake, `prepare.py`, the redaction stop). Add `--holdout` to `prepare.py` if you want the side-by-side test in step 9: it sets five tickets aside, so run the audit first, without it.
+`/support-audit voice <file>` writes the older set of files from the same redacted tickets: a voice guide, the facts agents state differently, decision rules, gaps against published practice, saved replies (macros) and a 200-word voice card. Run it after the audit, or alone. Steps 0 to 2 are the ones in `SKILL.md` (intake, `prepare.py`, the redaction stop). Add `--holdout` to `prepare.py` if you want the side-by-side test in step 9: it sets five tickets aside, so run the audit first, without it.
 
 ## Step 3: read
 
@@ -12,7 +12,7 @@ Under 20 replies, `small_sample` is true: every rule is low confidence, there is
 
 ## Step 4: voice guide
 
-Read `references/voice-guide-template.md`. Write `support-voice-out/voice-guide.md` from the draft.
+Read `references/voice-guide-template.md`. Write `support-audit-out/voice-guide.md` from the draft.
 
 - Every rule is a `###` heading with the evidence line copied exactly from the draft or from `metrics.json`: `Evidence: n of N replies. Metric: \`id\`. Confidence: level.` and two quoted replies with ticket IDs, copied character for character from the redacted file.
 - You may reword a heading, merge two metrics under one rule, drop a rule that says nothing, and add one or two plain sentences. You may not change a count, raise a confidence level, or state a habit that has no metric.
@@ -28,7 +28,7 @@ Write `inconsistencies.md` from the draft. For each conflict, replace the `[DRAF
 Macros say what to write. An AI agent also needs to know what to decide: when a refund is granted after the window, when it becomes store credit, when a ticket goes to a manager. Read `references/decision-vocabulary.md` first.
 
 ```bash
-python3 "$SKILL_DIR/scripts/decisions.py" candidates support-voice-out/tickets.redacted.jsonl --out support-voice-out
+python3 "$SKILL_DIR/scripts/decisions.py" candidates support-audit-out/tickets.redacted.jsonl --out support-audit-out
 ```
 
 It writes `decisions.draft.json`: one record per ticket whose agent replies use decision words, and the two vocabularies. Copy it to `decisions.json`. Then read each candidate ticket in full and fill in its record.
@@ -40,7 +40,7 @@ It writes `decisions.draft.json`: one record per ticket whose agent replies use 
 - Two decisions in one ticket get two records. A candidate with no decision gets `"none"`.
 
 ```bash
-python3 "$SKILL_DIR/scripts/decisions.py" tally --dir support-voice-out
+python3 "$SKILL_DIR/scripts/decisions.py" tally --dir support-audit-out
 ```
 
 It refuses a record whose ticket does not exist or is held out, whose values are off the vocabulary, or whose quote is not in that ticket. Fix `decisions.json` and run it again. Then it writes `decisions.md`: each decision with the conditions behind it and the reasons stated, a table by condition, "Same situation, different decision" and "Same situation, same decision".
@@ -66,7 +66,7 @@ Read `references/macro-variables.md` before writing any macro. Copy `macros.draf
 - Macros keep the team's voice. A best practice goes into them only if the owner lists its id in `"best_practices"` in `macros.json` (default `[]`). `check.py` then enforces it.
 
 ```bash
-python3 "$SKILL_DIR/scripts/macros.py" build --dir support-voice-out --platform gorgias
+python3 "$SKILL_DIR/scripts/macros.py" build --dir support-audit-out --platform gorgias
 ```
 
 ## Step 8: voice card
@@ -78,7 +78,7 @@ Write `voice-card.md`: 200 words at most, imperative, usable as a system prompt 
 If `holdout-questions.json` exists: write a reply to each question using only the guide and the card, and save them as `holdout-replies.json` (`{"replies": [{"id": ..., "reply": ...}]}`). Then:
 
 ```bash
-python3 "$SKILL_DIR/scripts/holdout.py" reveal --dir support-voice-out
+python3 "$SKILL_DIR/scripts/holdout.py" reveal --dir support-audit-out
 ```
 
 It refuses until every question has a reply, then writes `side-by-side.md` with the real replies next to yours. Add what it shows under `## Reading`, misses first. Do not score yourself.
@@ -86,7 +86,7 @@ It refuses until every question has a reply, then writes `side-by-side.md` with 
 ## Step 10: check
 
 ```bash
-python3 "$SKILL_DIR/scripts/check.py" all --dir support-voice-out [--profile refund-policy-pack/profile.json]
+python3 "$SKILL_DIR/scripts/check.py" all --dir support-audit-out [--profile refund-policy-pack/profile.json]
 ```
 
 It fails a guide rule with no evidence line, a count or confidence level that differs from `metrics.json`, a quote that is not in the named ticket's agent replies, a table row with no metric, personal data in any output file, a macro variable that is not in the platform's documentation, a number in a macro that fewer than 2 replies state, a return window that differs from the policy on file, a threat, accusation or blame in a macro, a voice card over 200 words, a `decisions.json` record that the tally would refuse, a `decisions.md` that differs from what the tally writes or has a number in a note, a best-practice gap missing, out of order, with a wrong count, an unverified source, a `Before` sentence not in the ticket or an `After` that changes a fact, a `side-by-side.md` that does not match the replies, and a `[DRAFT]` left anywhere.

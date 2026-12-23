@@ -9,7 +9,7 @@ Also sorts tickets into types and, with --skeleton, writes a voice-guide draft
 with the evidence lines already filled in.
 
 Usage:
-  python3 metrics.py support-voice-out/tickets.redacted.jsonl --out support-voice-out [--skeleton]
+  python3 metrics.py support-audit-out/tickets.redacted.jsonl --out support-audit-out [--skeleton]
 
 Standard library only. No network.
 """
@@ -580,7 +580,7 @@ def top(metrics, prefix, k=1):
 def skeleton(data, business="[business name]"):
     ms = data["metrics"]
     N = data["replies"]
-    L = ["# Support voice guide: %s" % business, ""]
+    L = ["# Support audit guide: %s" % business, ""]
     L.append("Built from %d agent replies in %d tickets. Language: %s." % (N, data["tickets"], data["language"]))
     if data["small_sample"]:
         L.append("")

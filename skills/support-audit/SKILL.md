@@ -1,5 +1,5 @@
 ---
-name: support-voice
+name: support-audit
 description: "Give it an export of your support tickets and see what it uncovers: a ticket audit PDF of about seven slides, built from the tickets themselves. What customers write in about, how many replies are a paragraph the team reuses and where one went to the wrong request, how the team arrives at a refund, return or replacement decision step by step, where the same request got different answers (eight replies say one thing, two say another), and the decisions for the owner to settle. Every number is counted from the tickets by a script and every quote is exact with its ticket ID. A local script masks personal data before any ticket text is read. Works for ecommerce stores and for course, coaching and community businesses. Reads Gorgias, Zendesk, Help Scout and Intercom exports, MBOX, CSV and pasted replies. Optional modes write a voice guide, saved replies (macros) in the helpdesk's own variable syntax, decision rules and a voice card, and rewrite or check a draft reply against the team's voice. Use when the user says 'support voice', 'audit my support tickets', 'ticket audit', 'what do my tickets say', 'ticket export', 'support audit', 'what are customers writing in about', 'our agents answer differently', 'how our team decides refunds', 'why do agents refund some and not others', 'is my support ready for AI', 'voice guide for support', 'make replies sound like us', 'write macros from our tickets', 'saved replies', 'Gorgias macros', 'Zendesk macros', 'rewrite this reply in our voice', or 'check this reply against our voice'. Not for marketing or brand voice, writing a refund policy (refund-policy), public review replies (review-replies), card disputes (chargeback-reply), or an audit of public pages (post-sale-audit)."
 license: MIT
 metadata:
@@ -7,7 +7,7 @@ metadata:
   category: customer-operations
 ---
 
-# Support Voice
+# Support Audit
 
 A ticket export in. One PDF out: what the tickets show about the queue, the replies and the decisions, with the counts and the exact words.
 
@@ -29,7 +29,7 @@ Read `references/redaction.md` when the user asks what is masked, when `[UNSURE]
 
 ## Modes
 
-`/support-voice [mode]`
+`/support-audit [mode]`
 
 | Mode | Output |
 |---|---|
@@ -51,7 +51,7 @@ Ask only for what is missing, in one message:
 ### Step 1: prepare
 
 ```bash
-python3 "$SKILL_DIR/scripts/prepare.py" <export> --out support-voice-out \
+python3 "$SKILL_DIR/scripts/prepare.py" <export> --out support-audit-out \
   --business "Name" --keep "Product One,Product Two"
 ```
 
@@ -114,9 +114,9 @@ Leave a section empty when the tickets do not support it. The build drops it and
 ### Step 6: build, render, check
 
 ```bash
-python3 "$SKILL_DIR/scripts/audit.py" build --dir support-voice-out
-python3 "$SKILL_DIR/scripts/render.py" --dir support-voice-out
-python3 "$SKILL_DIR/scripts/check.py" audit --dir support-voice-out
+python3 "$SKILL_DIR/scripts/audit.py" build --dir support-audit-out
+python3 "$SKILL_DIR/scripts/render.py" --dir support-audit-out
+python3 "$SKILL_DIR/scripts/check.py" audit --dir support-audit-out
 ```
 
 `build` refuses, and says where, when: a ticket has no type, a list names a ticket that does not exist, a quote is not word for word in the ticket it names, a number in your text is neither a count nor inside a quote, text is longer than its place on the page, a section has too little behind it, or the text has an em dash, a middle dot, an emoji, a masked word like `[NAME]`, a money amount of your own, a banned word or one of the subjects above. Fix `audit.coding.json` and build again. Never edit `audit.json`.
@@ -143,13 +143,13 @@ Give the path to the PDF, then in the chat, in this order and in under 200 words
 
 Read `references/rewrite-rules.md` before the first rewrite.
 
-`check`: run `check.py draft --dir support-voice-out --file draft.txt` and explain each finding in a sentence, with its count.
+`check`: run `check.py draft --dir support-audit-out --file draft.txt` and explain each finding in a sentence, with its count.
 
 `rewrite`: save the draft, rewrite it to the guide, save the rewrite, then:
 
 ```bash
 python3 "$SKILL_DIR/scripts/check.py" rewrite --original draft.txt --rewrite rewritten.txt
-python3 "$SKILL_DIR/scripts/check.py" draft --dir support-voice-out --file rewritten.txt
+python3 "$SKILL_DIR/scripts/check.py" draft --dir support-audit-out --file rewritten.txt
 ```
 
 The first fails if a number, amount, date, link or variable was added or dropped. Fix the rewrite until both pass. Then show the rewrite and a short list of what changed. If the draft states something that conflicts with the guide's known facts or `inconsistencies.md`, or makes a decision that `decisions.md` lists under "Same situation, different decision", flag it. Do not fix it.

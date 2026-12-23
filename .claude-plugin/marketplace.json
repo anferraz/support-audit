@@ -1,5 +1,5 @@
 {
-  "name": "support-voice",
+  "name": "support-audit",
   "owner": {
     "name": "Antonio Ferraz"
   },
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "support-voice",
+      "name": "support-audit",
       "source": "./",
       "description": "Give it an export of your support tickets. Get a ticket audit PDF: what customers write in about, the paragraphs your team reuses, how refund and return decisions are reached, and where the same request got different answers.",
       "category": "productivity",

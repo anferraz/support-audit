@@ -17,8 +17,8 @@ this script. Every quote must be in the named ticket. A record that breaks a
 rule stops the tally with a message, and nothing is written.
 
 Usage:
-  python3 decisions.py candidates support-voice-out/tickets.redacted.jsonl --out support-voice-out
-  python3 decisions.py tally --dir support-voice-out
+  python3 decisions.py candidates support-audit-out/tickets.redacted.jsonl --out support-audit-out
+  python3 decisions.py tally --dir support-audit-out
 
 Exit codes: 0 done, 1 a record failed the checks, 2 usage problem.
 

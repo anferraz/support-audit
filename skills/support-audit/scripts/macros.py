@@ -10,8 +10,8 @@ the platform's variable, or for a [FILL: ...] note where the platform's
 documentation prints no variable for it.
 
 Usage:
-  python3 macros.py skeleton --dir support-voice-out
-  python3 macros.py build --dir support-voice-out --platform gorgias[,zendesk,...|all]
+  python3 macros.py skeleton --dir support-audit-out
+  python3 macros.py build --dir support-audit-out --platform gorgias[,zendesk,...|all]
 
 Standard library only. Nothing is sent to any helpdesk.
 """

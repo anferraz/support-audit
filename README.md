@@ -1,4 +1,4 @@
-# support-voice
+# support-audit
 
 A Claude skill. Give it an export of your support tickets and see what it uncovers: a ticket audit PDF of about seven slides, built from the tickets themselves. Every number is counted from the tickets by a script, and every quote is exact, with its ticket ID.
 
@@ -9,7 +9,7 @@ A Claude skill. Give it an export of your support tickets and see what it uncove
 ## What you get
 
 ```
-/support-voice export.json
+/support-audit export.json
 ```
 
 One file, `ticket-audit.pdf`, landscape, made to be read in five minutes and forwarded.
@@ -51,25 +51,25 @@ It works for ecommerce stores and for course, coaching and community businesses.
 **Claude Code, as a plugin**
 
 ```
-/plugin marketplace add anferraz/support-voice
-/plugin install support-voice@support-voice
+/plugin marketplace add anferraz/support-audit
+/plugin install support-audit@support-audit
 ```
 
-Then run `/support-voice:support-voice`, or say "audit my support tickets" and give it the file path.
+Then run `/support-audit:support-audit`, or say "audit my support tickets" and give it the file path.
 
 **Claude Code, manual copy**
 
 ```bash
-git clone https://github.com/anferraz/support-voice.git
-cp -R support-voice/skills/support-voice ~/.claude/skills/
+git clone https://github.com/anferraz/support-audit.git
+cp -R support-audit/skills/support-audit ~/.claude/skills/
 ```
 
-Then run `/support-voice`.
+Then run `/support-audit`.
 
 **claude.ai**
 
 ```bash
-bash scripts/build-zip.sh        # writes dist/support-voice.zip
+bash scripts/build-zip.sh        # writes dist/support-audit.zip
 ```
 
 Upload the zip under Settings, Capabilities, Skills. Code execution must be on: without it the masking step cannot run, and the skill stops. Upload the export as a file. Do not paste tickets into the chat, because pasted text reaches the model before any script can mask it. The sandbox may have no browser, in which case you get `ticket-audit.html` and print it to PDF yourself.
@@ -93,16 +93,16 @@ Upload the same zip as a custom skill and attach it to a request that has the co
 The scripts also run by themselves, with no model. That gives you the masked file, the ticket mix and the reused paragraphs:
 
 ```bash
-S=skills/support-voice/scripts
-python3 $S/prepare.py export.json --business "Your Store" --keep "Product One,Product Two" --out support-voice-out
-python3 $S/audit.py build --dir support-voice-out      # after audit.coding.json is filled in
-python3 $S/render.py --dir support-voice-out
-python3 $S/check.py audit --dir support-voice-out
+S=skills/support-audit/scripts
+python3 $S/prepare.py export.json --business "Your Store" --keep "Product One,Product Two" --out support-audit-out
+python3 $S/audit.py build --dir support-audit-out      # after audit.coding.json is filled in
+python3 $S/render.py --dir support-audit-out
+python3 $S/check.py audit --dir support-audit-out
 ```
 
 ## Input formats
 
-Last checked 2026-12-11. Every source, with what was and was not confirmed: [`sources.md`](skills/support-voice/references/sources.md). How to get each export: [`export-formats.md`](skills/support-voice/references/export-formats.md).
+Last checked 2026-12-11. Every source, with what was and was not confirmed: [`sources.md`](skills/support-audit/references/sources.md). How to get each export: [`export-formats.md`](skills/support-audit/references/export-formats.md).
 
 | Input | Has reply text | Status |
 |---|---|---|
@@ -133,7 +133,7 @@ The skill writes the files. It never calls a helpdesk API, and you import them y
 
 ## Limits
 
-- **Masking is pattern matching.** It finds what has a shape (emails, numbers, addresses) and names it can learn from the export's name fields, greetings and signatures. It misses a name written in lower case in the middle of a sentence, a person identified by description, and anything in an attachment or image. There is no named-entity model. [`redaction.md`](skills/support-voice/references/redaction.md) lists what is missed.
+- **Masking is pattern matching.** It finds what has a shape (emails, numbers, addresses) and names it can learn from the export's name fields, greetings and signatures. It misses a name written in lower case in the middle of a sentence, a person identified by description, and anything in an attachment or image. There is no named-entity model. [`redaction.md`](skills/support-audit/references/redaction.md) lists what is missed.
 - **Fail closed costs readability.** Unknown capitalised words are masked, so product names disappear until you pass them with `--keep`. Multi-word product and plan names that agents write in 2 or more tickets are kept automatically and listed in `redaction-report.md`. A sentence with a masked word in it cannot be quoted in the audit.
 - **The "never open the export" rule is an instruction to the model.** The scripts cannot enforce it. On claude.ai, an uploaded file sits in the same sandbox the model works in.
 - **The scripts prove a number is a real count. They cannot prove it is the right count for the sentence.** Every number on a page must equal the size of some list of ticket IDs, and every list is kept in `audit.json` so you can open the tickets behind it. Which tickets belong on a list ("refused", "asked for a photo first") is the model's reading.
@@ -144,7 +144,7 @@ The skill writes the files. It never calls a helpdesk API, and you import them y
 - **Several export layouts are unconfirmed**: the Gorgias message-content CSV, the fields inside a Zendesk JSON export, the Intercom text export, and Takeout's MBOX. The parsers follow the API references. A real file may need the CSV mapping instead.
 - **English only.** Other languages get the number and email patterns but more masking.
 - **Tested on real exports, not many.** The evals run on invented tickets. The audit was also run on real exports from one store and one course business, 200 tickets each. Those runs are not committed here.
-- **The optional modes have their own limits**, listed in [`voice-mode.md`](skills/support-voice/references/voice-mode.md).
+- **The optional modes have their own limits**, listed in [`voice-mode.md`](skills/support-audit/references/voice-mode.md).
 - **Not legal advice**, including on GDPR.
 
 ## Privacy
@@ -163,13 +163,13 @@ The audit shows where your team gives different answers to the same request. Onc
 
 ```
 .claude-plugin/                 plugin and marketplace manifests
-skills/support-voice/           the skill: SKILL.md, references/, scripts/, templates/
+skills/support-audit/           the skill: SKILL.md, references/, scripts/, templates/
 examples/                       two worked audits (all invented): a store and a course business
 evals/                          fixtures, planted personal data, tampered audits, a test runner
 scripts/make_audit_examples.py  generates the example tickets and readings
 scripts/make_examples.py        generates the fixtures for the optional modes
 scripts/make_rules.py           generates references/rules.json
-scripts/build-zip.sh            builds dist/support-voice.zip
+scripts/build-zip.sh            builds dist/support-audit.zip
 ```
 
 Run the tests with `python3 evals/run_evals.py`.

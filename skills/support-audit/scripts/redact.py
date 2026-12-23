@@ -10,7 +10,7 @@ Fail closed: a word the script is unsure about is masked, and a message that
 still shows a pattern after masking is withheld whole.
 
 Usage:
-  python3 redact.py tickets.raw.jsonl --out support-voice-out [--keep "Brand,Product"]
+  python3 redact.py tickets.raw.jsonl --out support-audit-out [--keep "Brand,Product"]
                     [--keep-domain brand.example] [--mask-agents]
 
 Standard library only. No network.

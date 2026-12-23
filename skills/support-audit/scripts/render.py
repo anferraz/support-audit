@@ -206,7 +206,7 @@ class Deck(object):
         style = ' style="zoom:%s"' % ("%.2f" % z).rstrip("0").rstrip(".") if z and z != 1 else ""
         self.out.append(
             '<section class="s title" data-page="1">\n<div class="fit"%s>\n<div class="k">%s</div>\n<h1>%s</h1>\n<p>%s</p>\n</div>\n'
-            '<div class="bar"><span>%s</span><span>%s</span><span>Made with the support-voice skill by Frontline, <b>%s</b></span></div>\n</section>'
+            '<div class="bar"><span>%s</span><span>%s</span><span>Made with the support-audit skill by Frontline, <b>%s</b></span></div>\n</section>'
             % (style, esc(cv["kicker"]), esc(cv["title"]), rich(cv["subtitle"]), esc(self.a["brand"]), esc(cv["line"]), WEBSITE))
 
     def summary(self):

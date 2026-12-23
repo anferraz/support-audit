@@ -14,7 +14,7 @@ replies are in .local/holdout-answers.json, which the assistant never opens.
   3. The assistant may add its reading of the result under the line "## Reading".
 
 Usage:
-  python3 holdout.py reveal --dir support-voice-out
+  python3 holdout.py reveal --dir support-audit-out
 
 Standard library only. No network.
 """

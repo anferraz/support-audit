@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Write skills/support-voice/references/rules.json.
+"""Write skills/support-audit/references/rules.json.
 
 The scripts read rules.json. The reference .md files explain it and carry the
 links. Edit this file, run it, and change the matching .md file in the same
 commit. Source IDs (S1, S2, ...) are listed in references/sources.md.
 
-Usage: python3 scripts/make_rules.py skills/support-voice/references/rules.json
+Usage: python3 scripts/make_rules.py skills/support-audit/references/rules.json
 """
 import json
 import sys

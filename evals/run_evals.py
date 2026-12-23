@@ -31,7 +31,7 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
-SKILL = os.path.join(ROOT, "skills", "support-voice")
+SKILL = os.path.join(ROOT, "skills", "support-audit")
 SCRIPTS = os.path.join(SKILL, "scripts")
 FIX = os.path.join(HERE, "fixtures")
 sys.path.insert(0, SCRIPTS)

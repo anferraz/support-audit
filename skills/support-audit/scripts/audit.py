@@ -968,7 +968,7 @@ def build(tickets, coding):
         ("decisions_heading", "%s decisions for the owner" % {3: "Three", 4: "Four", 5: "Five"}.get(len(decisions), str(len(decisions)))),
         ("decisions_sub", T("next.decisions_sub", cn.get("decisions_sub") or "Each one is answered more than one way in these tickets", "sub")),
         ("decisions", decisions), ("boxes", boxes),
-        ("source_extra", "Made with the free support-voice skill by Frontline.")])
+        ("source_extra", "Made with the free support-audit skill by Frontline.")])
 
     # ---- pages
     order = [k for k in SECTION_IDS if k in sections]

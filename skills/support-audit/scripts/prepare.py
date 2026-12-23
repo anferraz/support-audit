@@ -7,9 +7,9 @@ with the evidence filled in, inconsistencies and a list of macro candidates.
 The raw export is never copied and the unredacted text is never written.
 
 Usage:
-  python3 prepare.py export.json --out support-voice-out --keep "Brand,Product One" [--keep-domain brand.example]
-  python3 prepare.py export.csv --map agent_reply=Answer --map customer_message=Question --out support-voice-out
-  python3 prepare.py mail.mbox --agent-domain brand.example --out support-voice-out
+  python3 prepare.py export.json --out support-audit-out --keep "Brand,Product One" [--keep-domain brand.example]
+  python3 prepare.py export.csv --map agent_reply=Answer --map customer_message=Question --out support-audit-out
+  python3 prepare.py mail.mbox --agent-domain brand.example --out support-audit-out
 
 Exit codes: 0 ready, 1 nothing usable, 2 usage or format problem, 3 the export has no reply text.
 
@@ -76,7 +76,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Export in, redacted and measured tickets out.")
     ap.add_argument("export")
     ingest.add_args(ap)
-    ap.add_argument("--out", default="support-voice-out")
+    ap.add_argument("--out", default="support-audit-out")
     ap.add_argument("--keep", default="", help="comma-separated brand and product names to leave unmasked")
     ap.add_argument("--keep-domain", default="", help="comma-separated domains of the business whose links may stay")
     ap.add_argument("--no-auto-keep", action="store_true", help="do not keep recurring product and plan names automatically")

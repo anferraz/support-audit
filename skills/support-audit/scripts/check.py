@@ -15,8 +15,8 @@
 Exit code 0 when there are no errors, 1 when there are, 2 for a usage problem.
 
 Usage:
-  python3 check.py all --dir support-voice-out [--profile refund-policy-pack/profile.json]
-  python3 check.py draft --dir support-voice-out --file draft.txt
+  python3 check.py all --dir support-audit-out [--profile refund-policy-pack/profile.json]
+  python3 check.py draft --dir support-audit-out --file draft.txt
   python3 check.py rewrite --original draft.txt --rewrite rewritten.txt
 
 Standard library only. No network.
@@ -682,7 +682,7 @@ def check_rewrite(rep, original, rewrite):
 # ----------------------------------------------------------------- main
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Check support-voice outputs.")
+    ap = argparse.ArgumentParser(description="Check support-audit outputs.")
     ap.add_argument("cmd", choices=["audit", "guide", "macros", "card", "inconsistencies", "decisions", "gaps", "holdout", "all", "draft", "rewrite"])
     ap.add_argument("--dir", default=None, help="the output folder from prepare.py")
     ap.add_argument("--file", default=None, help="file to check (guide, card, draft)")

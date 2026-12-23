@@ -56,7 +56,7 @@ Google Takeout keeps Gmail labels in an `X-Gmail-Labels` header (S24). `--label 
 
 ```bash
 python3 scripts/ingest.py export.csv --columns
-python3 scripts/prepare.py export.csv --map ticket_id="Case" --map customer_message="Question" --map agent_reply="Answer" --out support-voice-out
+python3 scripts/prepare.py export.csv --map ticket_id="Case" --map customer_message="Question" --map agent_reply="Answer" --out support-audit-out
 ```
 
 One row per ticket: `agent_reply` (required), `customer_message`, `ticket_id`, `agent_name`, `customer_name`, `customer_email`, `subject`, `created`, `tags`, `channel`.
