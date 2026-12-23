@@ -1,0 +1,2673 @@
+{
+ "_embedded": {
+  "conversations": [
+   {
+    "id": 7100,
+    "number": 7100,
+    "status": "closed",
+    "state": "published",
+    "subject": "Refund request",
+    "mailboxId": 85,
+    "createdAt": "2026-11-01T08:00:00Z",
+    "primaryCustomer": {
+     "id": 419,
+     "type": "customer",
+     "first": "Ravindra",
+     "last": "Oyelaran",
+     "email": "ravindra.oyelaran33@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71009,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-01T08:00:59Z"
+      },
+      {
+       "id": 71001,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Ravindra!</p><p>No worries at all! We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.</p><p>You'll see it back on your card within 5 business days. If you ever want to try the beginner course instead, hit reply and I'll point you to the right one.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-01T08:00:01Z"
+      },
+      {
+       "id": 71000,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I signed up for Rigid Heddle Basics last week but it's too advanced for me. Can I get a refund? Order LA-48000.</p><p>Ravindra Oyelaran</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 419,
+        "type": "customer",
+        "first": "Ravindra",
+        "last": "Oyelaran",
+        "email": "ravindra.oyelaran33@mail.example"
+       },
+       "createdAt": "2026-11-01T08:00:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7113,
+    "number": 7113,
+    "status": "closed",
+    "state": "published",
+    "subject": "Course isn't for me",
+    "mailboxId": 85,
+    "createdAt": "2026-11-04T09:07:00Z",
+    "primaryCustomer": {
+     "id": 432,
+     "type": "customer",
+     "first": "Lucinda",
+     "last": "Nwosu",
+     "email": "lucinda.nwosu34@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71139,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-04T09:07:59Z"
+      },
+      {
+       "id": 71131,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Lucinda,</p><p>Sure thing. Refunds are available within 30 days of purchase, and you're well inside that. I've processed yours now.</p><p>You'll see it back on your card within 5 business days.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-04T09:07:01Z"
+      },
+      {
+       "id": 71130,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I'd like a refund please. I haven't watched any lessons yet. I paid $149.00 on the card ending in 4353.</p><p>Lucinda</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 432,
+        "type": "customer",
+        "first": "Lucinda",
+        "last": "Nwosu",
+        "email": "lucinda.nwosu34@mail.example"
+       },
+       "createdAt": "2026-11-04T09:07:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7126,
+    "number": 7126,
+    "status": "closed",
+    "state": "published",
+    "subject": "Discount code question",
+    "mailboxId": 85,
+    "createdAt": "2026-11-07T10:14:00Z",
+    "primaryCustomer": {
+     "id": 445,
+     "type": "customer",
+     "first": "Osvaldo",
+     "last": "Thistlewood",
+     "email": "osvaldo.thistlewood35@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "discount_code"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71269,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-07T10:14:59Z"
+      },
+      {
+       "id": 71261,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Osvaldo!</p><p>Sorry about that! That code ran out on Sunday. I've made you a new one that's good for 7 days, and I've sent it to this address.</p><p>Hit reply if checkout still complains.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-07T10:14:01Z"
+      },
+      {
+       "id": 71260,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>My discount code from the newsletter won't apply at checkout for Loom Setup Masterclass. It says invalid.</p><p>Osvaldo</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 445,
+        "type": "customer",
+        "first": "Osvaldo",
+        "last": "Thistlewood",
+        "email": "osvaldo.thistlewood35@mail.example"
+       },
+       "createdAt": "2026-11-07T10:14:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7139,
+    "number": 7139,
+    "status": "closed",
+    "state": "published",
+    "subject": "Which course should I start with?",
+    "mailboxId": 85,
+    "createdAt": "2026-11-10T11:21:00Z",
+    "primaryCustomer": {
+     "id": 458,
+     "type": "customer",
+     "first": "Henrietta",
+     "last": "Subramanian",
+     "email": "henrietta.subramanian36@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "product_question"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71399,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-10T11:21:59Z"
+      },
+      {
+       "id": 71391,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Henrietta!</p><p>Great question! Start with Rigid Heddle Basics. It assumes you've never touched a loom and walks you through your first scarf in 6 lessons.</p><p>Hit reply if you want help picking yarn for it.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-10T11:21:01Z"
+      },
+      {
+       "id": 71390,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Which course do you recommend for a complete beginner? I have a small rigid heddle loom.</p><p>Henrietta</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 458,
+        "type": "customer",
+        "first": "Henrietta",
+        "last": "Subramanian",
+        "email": "henrietta.subramanian36@mail.example"
+       },
+       "createdAt": "2026-11-10T11:21:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7152,
+    "number": 7152,
+    "status": "closed",
+    "state": "published",
+    "subject": "Charged twice for the course",
+    "mailboxId": 85,
+    "createdAt": "2026-11-13T12:28:00Z",
+    "primaryCustomer": {
+     "id": 471,
+     "type": "customer",
+     "first": "Callum",
+     "last": "Dragomir",
+     "email": "callum.dragomir37@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "billing"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71529,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-13T12:28:59Z"
+      },
+      {
+       "id": 71522,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Callum,</p><p>Sorry about that. The payment went through twice, so I've refunded the extra $149.00. It should be back on your card within 5 business days.</p><p>Hit reply if you don't see it.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-13T12:28:02Z"
+      },
+      {
+       "id": 71521,
+       "type": "note",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Checked with the warehouse. Callum Dragomir confirmed by phone on (617) 555-0109.</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-13T12:28:01Z"
+      },
+      {
+       "id": 71520,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I was charged twice for Tapestry Weaving Foundations. Two payments of $149.00. Order LA-48148. Please refund one.</p><p>Callum Dragomir</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 471,
+        "type": "customer",
+        "first": "Callum",
+        "last": "Dragomir",
+        "email": "callum.dragomir37@mail.example"
+       },
+       "createdAt": "2026-11-13T12:28:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7165,
+    "number": 7165,
+    "status": "closed",
+    "state": "published",
+    "subject": "Need an invoice",
+    "mailboxId": 85,
+    "createdAt": "2026-11-16T13:35:00Z",
+    "primaryCustomer": {
+     "id": 484,
+     "type": "customer",
+     "first": "Zofia",
+     "last": "Greenhalgh",
+     "email": "zofia.greenhalgh38@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "billing"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71659,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-16T13:35:59Z"
+      },
+      {
+       "id": 71652,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Thank you Bex, that's great.</p><p>Zofia</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 484,
+        "type": "customer",
+        "first": "Zofia",
+        "last": "Greenhalgh",
+        "email": "zofia.greenhalgh38@mail.example"
+       },
+       "createdAt": "2026-11-16T13:35:02Z"
+      },
+      {
+       "id": 71651,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Zofia!</p><p>No problem! I've attached the invoice to this email with the details you gave me.</p><p>Hit reply if anything on it needs changing.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-16T13:35:01Z"
+      },
+      {
+       "id": 71650,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I need an invoice with my company details for Loom Setup Masterclass. Please send a copy to zofia.greenhalgh38@mail.example.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 484,
+        "type": "customer",
+        "first": "Zofia",
+        "last": "Greenhalgh",
+        "email": "zofia.greenhalgh38@mail.example"
+       },
+       "createdAt": "2026-11-16T13:35:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7178,
+    "number": 7178,
+    "status": "closed",
+    "state": "published",
+    "subject": "Can't log in",
+    "mailboxId": 85,
+    "createdAt": "2026-11-19T14:42:00Z",
+    "primaryCustomer": {
+     "id": 400,
+     "type": "customer",
+     "first": "Thaddeus",
+     "last": "Abernathy",
+     "email": "thaddeus.abernathy39@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71789,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-19T14:42:59Z"
+      },
+      {
+       "id": 71781,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Thaddeus,</p><p>Sorry for the runaround. I've reset your password and sent a new login link, which works for 24 hours.</p><p>You keep access to the course for 12 months from purchase, so you've got plenty of time. Hit reply if you get stuck.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-19T14:42:01Z"
+      },
+      {
+       "id": 71780,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I bought Rigid Heddle Basics yesterday and I can't log in. The password reset link doesn't work. I paid with thaddeus.abernathy39@mail.example.</p><p>Thaddeus Abernathy</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 400,
+        "type": "customer",
+        "first": "Thaddeus",
+        "last": "Abernathy",
+        "email": "thaddeus.abernathy39@mail.example"
+       },
+       "createdAt": "2026-11-19T14:42:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7191,
+    "number": 7191,
+    "status": "closed",
+    "state": "published",
+    "subject": "Can I get my money back?",
+    "mailboxId": 85,
+    "createdAt": "2026-11-22T15:49:00Z",
+    "primaryCustomer": {
+     "id": 413,
+     "type": "customer",
+     "first": "Mirela",
+     "last": "Eklund",
+     "email": "mirela.eklund40@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 71919,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-22T15:49:59Z"
+      },
+      {
+       "id": 71911,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Mirela!</p><p>No worries at all! We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.</p><p>You'll see it back on your card within 5 business days. If you ever want to try the beginner course instead, hit reply and I'll point you to the right one.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-22T15:49:01Z"
+      },
+      {
+       "id": 71910,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Is there a money back guarantee on Tapestry Weaving Foundations? I bought it on the 3rd. You can call me on (415) 555-0142.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 413,
+        "type": "customer",
+        "first": "Mirela",
+        "last": "Eklund",
+        "email": "mirela.eklund40@mail.example"
+       },
+       "createdAt": "2026-11-22T15:49:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7204,
+    "number": 7204,
+    "status": "closed",
+    "state": "published",
+    "subject": "No access to my course",
+    "mailboxId": 85,
+    "createdAt": "2026-11-25T16:56:00Z",
+    "primaryCustomer": {
+     "id": 426,
+     "type": "customer",
+     "first": "Cormac",
+     "last": "Lindqvist",
+     "email": "cormac.lindqvist41@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72049,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-25T16:56:59Z"
+      },
+      {
+       "id": 72041,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Cormac!</p><p>Thanks for flagging this! I've just resent your login details. Check your spam folder too, because our emails sometimes land there.</p><p>You get lifetime access to the course, so there's no rush. Hit reply if the link doesn't show up within 10 minutes.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-25T16:56:01Z"
+      },
+      {
+       "id": 72040,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi, I never got my login details for Loom Setup Masterclass. Order LA-48296. Can you resend them?</p><p>Thanks,<br />Cormac</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 426,
+        "type": "customer",
+        "first": "Cormac",
+        "last": "Lindqvist",
+        "email": "cormac.lindqvist41@mail.example"
+       },
+       "createdAt": "2026-11-25T16:56:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7217,
+    "number": 7217,
+    "status": "closed",
+    "state": "published",
+    "subject": "Question before I buy",
+    "mailboxId": 85,
+    "createdAt": "2026-11-01T08:03:00Z",
+    "primaryCustomer": {
+     "id": 439,
+     "type": "customer",
+     "first": "Anneliese",
+     "last": "Quintero",
+     "email": "anneliese.quintero42@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "product_question"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72179,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-01T08:03:59Z"
+      },
+      {
+       "id": 72171,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Anneliese,</p><p>Good question. Yes, it starts from zero. You get 6 lessons, the pattern files and a yarn guide.</p><p>Hit reply if you'd like a look at the first lesson before you buy.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-01T08:03:01Z"
+      },
+      {
+       "id": 72170,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Is Rigid Heddle Basics suitable if I've never used a loom? What's included?</p><p>Thanks,<br />Anneliese Quintero</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 439,
+        "type": "customer",
+        "first": "Anneliese",
+        "last": "Quintero",
+        "email": "anneliese.quintero42@mail.example"
+       },
+       "createdAt": "2026-11-01T08:03:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7230,
+    "number": 7230,
+    "status": "closed",
+    "state": "published",
+    "subject": "Refund request",
+    "mailboxId": 85,
+    "createdAt": "2026-11-04T09:10:00Z",
+    "primaryCustomer": {
+     "id": 452,
+     "type": "customer",
+     "first": "Jericho",
+     "last": "Zamora",
+     "email": "jericho.zamora43@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72309,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-04T09:10:59Z"
+      },
+      {
+       "id": 72301,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Jericho!</p><p>Totally fine! I've refunded the $149.00 just now under our 14-day money-back guarantee. It'll be back on your card within 5 business days.</p><p>Hit reply if it hasn't shown up by then.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-04T09:10:01Z"
+      },
+      {
+       "id": 72300,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I signed up for Tapestry Weaving Foundations last week but it's too advanced for me. Can I get a refund? Order LA-48370.</p><p>Jericho Zamora</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 452,
+        "type": "customer",
+        "first": "Jericho",
+        "last": "Zamora",
+        "email": "jericho.zamora43@mail.example"
+       },
+       "createdAt": "2026-11-04T09:10:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7243,
+    "number": 7243,
+    "status": "closed",
+    "state": "published",
+    "subject": "Which course should I start with?",
+    "mailboxId": 85,
+    "createdAt": "2026-11-07T10:17:00Z",
+    "primaryCustomer": {
+     "id": 465,
+     "type": "customer",
+     "first": "Philippa",
+     "last": "Benitez",
+     "email": "philippa.benitez44@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "product_question"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72439,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-07T10:17:59Z"
+      },
+      {
+       "id": 72431,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Philippa,</p><p>Good question. Yes, it starts from zero. You get 6 lessons, the pattern files and a yarn guide.</p><p>Hit reply if you'd like a look at the first lesson before you buy.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-07T10:17:01Z"
+      },
+      {
+       "id": 72430,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Which course do you recommend for a complete beginner? I have a small rigid heddle loom.</p><p>Philippa</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 465,
+        "type": "customer",
+        "first": "Philippa",
+        "last": "Benitez",
+        "email": "philippa.benitez44@mail.example"
+       },
+       "createdAt": "2026-11-07T10:17:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7256,
+    "number": 7256,
+    "status": "closed",
+    "state": "published",
+    "subject": "Login link not working",
+    "mailboxId": 85,
+    "createdAt": "2026-11-10T11:24:00Z",
+    "primaryCustomer": {
+     "id": 478,
+     "type": "customer",
+     "first": "Lorcan",
+     "last": "Vogelsang",
+     "email": "lorcan.vogelsang45@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72569,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-10T11:24:59Z"
+      },
+      {
+       "id": 72561,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Lorcan!</p><p>Ugh, sorry the videos are playing up! We had a hiccup with our video host this morning and it's fixed now. Give the page a refresh and you should be good.</p><p>Hit reply if module 3 still won't load and I'll dig in.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-10T11:24:01Z"
+      },
+      {
+       "id": 72560,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>The videos in module 3 won't load for me. I've tried two browsers. My account is under lorcan.vogelsang45@mail.example.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 478,
+        "type": "customer",
+        "first": "Lorcan",
+        "last": "Vogelsang",
+        "email": "lorcan.vogelsang45@mail.example"
+       },
+       "createdAt": "2026-11-10T11:24:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7269,
+    "number": 7269,
+    "status": "closed",
+    "state": "published",
+    "subject": "Discount code question",
+    "mailboxId": 85,
+    "createdAt": "2026-11-13T12:31:00Z",
+    "primaryCustomer": {
+     "id": 491,
+     "type": "customer",
+     "first": "Esperanza",
+     "last": "Castellanos",
+     "email": "esperanza.castellanos46@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "discount_code"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72699,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-13T12:31:59Z"
+      },
+      {
+       "id": 72691,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Esperanza!</p><p>Sorry about that! That code ran out on Sunday. I've made you a new one that's good for 7 days, and I've sent it to this address.</p><p>Hit reply if checkout still complains.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-13T12:31:01Z"
+      },
+      {
+       "id": 72690,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>My discount code from the newsletter won't apply at checkout for Tapestry Weaving Foundations. It says invalid.</p><p>Esperanza</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 491,
+        "type": "customer",
+        "first": "Esperanza",
+        "last": "Castellanos",
+        "email": "esperanza.castellanos46@mail.example"
+       },
+       "createdAt": "2026-11-13T12:31:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7282,
+    "number": 7282,
+    "status": "closed",
+    "state": "published",
+    "subject": "Can't log in",
+    "mailboxId": 85,
+    "createdAt": "2026-11-16T13:38:00Z",
+    "primaryCustomer": {
+     "id": 407,
+     "type": "customer",
+     "first": "Bartholomew",
+     "last": "Mulcahy",
+     "email": "bartholomew.mulcahy47@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72829,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-16T13:38:59Z"
+      },
+      {
+       "id": 72822,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Thank you Joss, that's great.</p><p>Bartholomew</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 407,
+        "type": "customer",
+        "first": "Bartholomew",
+        "last": "Mulcahy",
+        "email": "bartholomew.mulcahy47@mail.example"
+       },
+       "createdAt": "2026-11-16T13:38:02Z"
+      },
+      {
+       "id": 72821,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Bartholomew,</p><p>Thanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check spam as well.</p><p>Hit reply if nothing arrives and I'll sort it.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-16T13:38:01Z"
+      },
+      {
+       "id": 72820,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I bought Loom Setup Masterclass yesterday and I can't log in. The password reset link doesn't work. I paid with bartholomew.mulcahy47@mail.example.</p><p>Bartholomew Mulcahy</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 407,
+        "type": "customer",
+        "first": "Bartholomew",
+        "last": "Mulcahy",
+        "email": "bartholomew.mulcahy47@mail.example"
+       },
+       "createdAt": "2026-11-16T13:38:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7295,
+    "number": 7295,
+    "status": "closed",
+    "state": "published",
+    "subject": "No access to my course",
+    "mailboxId": 85,
+    "createdAt": "2026-11-19T14:45:00Z",
+    "primaryCustomer": {
+     "id": 420,
+     "type": "customer",
+     "first": "Nerys",
+     "last": "Mbeki",
+     "email": "nerys.mbeki48@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 72959,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-19T14:45:59Z"
+      },
+      {
+       "id": 72952,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Nerys!</p><p>Thanks for flagging this! I've just resent your login details. Check your spam folder too, because our emails sometimes land there.</p><p>You get lifetime access to the course, so there's no rush. Hit reply if the link doesn't show up within 10 minutes.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-19T14:45:02Z"
+      },
+      {
+       "id": 72951,
+       "type": "note",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Checked with the warehouse. Nerys Mbeki confirmed by phone on 503-555-0117.</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-19T14:45:01Z"
+      },
+      {
+       "id": 72950,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi, I never got my login details for Rigid Heddle Basics. Order LA-48555. Can you resend them?</p><p>Thanks,<br />Nerys</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 420,
+        "type": "customer",
+        "first": "Nerys",
+        "last": "Mbeki",
+        "email": "nerys.mbeki48@mail.example"
+       },
+       "createdAt": "2026-11-19T14:45:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7308,
+    "number": 7308,
+    "status": "closed",
+    "state": "published",
+    "subject": "Login link not working",
+    "mailboxId": 85,
+    "createdAt": "2026-11-22T15:52:00Z",
+    "primaryCustomer": {
+     "id": 433,
+     "type": "customer",
+     "first": "Ignatius",
+     "last": "Pryce",
+     "email": "ignatius.pryce49@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73089,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-22T15:52:59Z"
+      },
+      {
+       "id": 73081,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Ignatius,</p><p>Thanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check spam as well.</p><p>Hit reply if nothing arrives and I'll sort it.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-22T15:52:01Z"
+      },
+      {
+       "id": 73080,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>The videos in module 3 won't load for me. I've tried two browsers. My account is under ignatius.pryce49@mail.example.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 433,
+        "type": "customer",
+        "first": "Ignatius",
+        "last": "Pryce",
+        "email": "ignatius.pryce49@mail.example"
+       },
+       "createdAt": "2026-11-22T15:52:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7321,
+    "number": 7321,
+    "status": "closed",
+    "state": "published",
+    "subject": "Can't log in",
+    "mailboxId": 85,
+    "createdAt": "2026-11-25T16:59:00Z",
+    "primaryCustomer": {
+     "id": 446,
+     "type": "customer",
+     "first": "Delphine",
+     "last": "Fitzgerald",
+     "email": "delphine.fitzgerald50@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73219,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-25T16:59:59Z"
+      },
+      {
+       "id": 73211,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Delphine!</p><p>Sorry about that! Your account was set up under a different email, which is why the reset didn't arrive. I've moved it to the address you wrote from and sent a fresh login link.</p><p>It works for 24 hours. If it gives you any trouble, hit reply and I'll get you in myself.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-25T16:59:01Z"
+      },
+      {
+       "id": 73210,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I bought Loom Setup Masterclass yesterday and I can't log in. The password reset link doesn't work. I paid with delphine.fitzgerald50@mail.example.</p><p>Delphine Fitzgerald</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 446,
+        "type": "customer",
+        "first": "Delphine",
+        "last": "Fitzgerald",
+        "email": "delphine.fitzgerald50@mail.example"
+       },
+       "createdAt": "2026-11-25T16:59:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7334,
+    "number": 7334,
+    "status": "closed",
+    "state": "published",
+    "subject": "Course isn't for me",
+    "mailboxId": 85,
+    "createdAt": "2026-11-01T08:06:00Z",
+    "primaryCustomer": {
+     "id": 459,
+     "type": "customer",
+     "first": "Ruairi",
+     "last": "Delacroix",
+     "email": "ruairi.delacroix51@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73349,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-01T08:06:59Z"
+      },
+      {
+       "id": 73341,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Ruairi!</p><p>No worries at all! We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.</p><p>You'll see it back on your card within 5 business days. If you ever want to try the beginner course instead, hit reply and I'll point you to the right one.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-01T08:06:01Z"
+      },
+      {
+       "id": 73340,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I'd like a refund please. I haven't watched any lessons yet. I paid $149.00 on the card ending in 6240.</p><p>Ruairi</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 459,
+        "type": "customer",
+        "first": "Ruairi",
+        "last": "Delacroix",
+        "email": "ruairi.delacroix51@mail.example"
+       },
+       "createdAt": "2026-11-01T08:06:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7347,
+    "number": 7347,
+    "status": "closed",
+    "state": "published",
+    "subject": "Can I get my money back?",
+    "mailboxId": 85,
+    "createdAt": "2026-11-04T09:13:00Z",
+    "primaryCustomer": {
+     "id": 472,
+     "type": "customer",
+     "first": "Calliope",
+     "last": "Macallister",
+     "email": "calliope.macallister52@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73479,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-04T09:13:59Z"
+      },
+      {
+       "id": 73471,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Calliope,</p><p>Sure thing. Refunds are available within 30 days of purchase, and you're well inside that. I've processed yours now.</p><p>You'll see it back on your card within 5 business days.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-04T09:13:01Z"
+      },
+      {
+       "id": 73470,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Is there a money back guarantee on Tapestry Weaving Foundations? I bought it on the 3rd. You can call me on +44 7700 900123.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 472,
+        "type": "customer",
+        "first": "Calliope",
+        "last": "Macallister",
+        "email": "calliope.macallister52@mail.example"
+       },
+       "createdAt": "2026-11-04T09:13:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7360,
+    "number": 7360,
+    "status": "closed",
+    "state": "published",
+    "subject": "Refund request",
+    "mailboxId": 85,
+    "createdAt": "2026-11-07T10:20:00Z",
+    "primaryCustomer": {
+     "id": 485,
+     "type": "customer",
+     "first": "Evander",
+     "last": "Wainwright",
+     "email": "evander.wainwright53@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73609,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-07T10:20:59Z"
+      },
+      {
+       "id": 73601,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Evander!</p><p>No worries at all! We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.</p><p>You'll see it back on your card within 5 business days. If you ever want to try the beginner course instead, hit reply and I'll point you to the right one.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-07T10:20:01Z"
+      },
+      {
+       "id": 73600,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I signed up for Loom Setup Masterclass last week but it's too advanced for me. Can I get a refund? Order LA-48740.</p><p>Evander Wainwright</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 485,
+        "type": "customer",
+        "first": "Evander",
+        "last": "Wainwright",
+        "email": "evander.wainwright53@mail.example"
+       },
+       "createdAt": "2026-11-07T10:20:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7373,
+    "number": 7373,
+    "status": "closed",
+    "state": "published",
+    "subject": "Course isn't for me",
+    "mailboxId": 85,
+    "createdAt": "2026-11-10T11:27:00Z",
+    "primaryCustomer": {
+     "id": 401,
+     "type": "customer",
+     "first": "Winifred",
+     "last": "Hennessy",
+     "email": "winifred.hennessy54@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73739,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-10T11:27:59Z"
+      },
+      {
+       "id": 73731,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Winifred,</p><p>Sure thing. Refunds are available within 30 days of purchase, and you're well inside that. I've processed yours now.</p><p>You'll see it back on your card within 5 business days.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-10T11:27:01Z"
+      },
+      {
+       "id": 73730,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I'd like a refund please. I haven't watched any lessons yet. I paid $149.00 on the card ending in 6573.</p><p>Winifred</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 401,
+        "type": "customer",
+        "first": "Winifred",
+        "last": "Hennessy",
+        "email": "winifred.hennessy54@mail.example"
+       },
+       "createdAt": "2026-11-10T11:27:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7386,
+    "number": 7386,
+    "status": "closed",
+    "state": "published",
+    "subject": "Discount code question",
+    "mailboxId": 85,
+    "createdAt": "2026-11-13T12:34:00Z",
+    "primaryCustomer": {
+     "id": 414,
+     "type": "customer",
+     "first": "Leopold",
+     "last": "Winterbourne",
+     "email": "leopold.winterbourne55@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "discount_code"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73869,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-13T12:34:59Z"
+      },
+      {
+       "id": 73861,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Leopold!</p><p>Sorry about that! That code ran out on Sunday. I've made you a new one that's good for 7 days, and I've sent it to this address.</p><p>Hit reply if checkout still complains.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-13T12:34:01Z"
+      },
+      {
+       "id": 73860,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>My discount code from the newsletter won't apply at checkout for Tapestry Weaving Foundations. It says invalid.</p><p>Leopold</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 414,
+        "type": "customer",
+        "first": "Leopold",
+        "last": "Winterbourne",
+        "email": "leopold.winterbourne55@mail.example"
+       },
+       "createdAt": "2026-11-13T12:34:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7399,
+    "number": 7399,
+    "status": "closed",
+    "state": "published",
+    "subject": "Charged twice for the course",
+    "mailboxId": 85,
+    "createdAt": "2026-11-16T13:41:00Z",
+    "primaryCustomer": {
+     "id": 427,
+     "type": "customer",
+     "first": "Saoirse",
+     "last": "Carvalho",
+     "email": "saoirse.carvalho56@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "billing"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 73999,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-16T13:41:59Z"
+      },
+      {
+       "id": 73992,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Thank you Bex, that's great.</p><p>Saoirse</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 427,
+        "type": "customer",
+        "first": "Saoirse",
+        "last": "Carvalho",
+        "email": "saoirse.carvalho56@mail.example"
+       },
+       "createdAt": "2026-11-16T13:41:02Z"
+      },
+      {
+       "id": 73991,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Saoirse!</p><p>So sorry about that! The checkout hiccuped and took the payment twice. I've refunded the extra $149.00 and it'll be back on your card within 5 business days.</p><p>Hit reply if you don't see it by then.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-16T13:41:01Z"
+      },
+      {
+       "id": 73990,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I was charged twice for Loom Setup Masterclass. Two payments of $149.00. Order LA-48851. Please refund one.</p><p>Saoirse Carvalho</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 427,
+        "type": "customer",
+        "first": "Saoirse",
+        "last": "Carvalho",
+        "email": "saoirse.carvalho56@mail.example"
+       },
+       "createdAt": "2026-11-16T13:41:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7412,
+    "number": 7412,
+    "status": "closed",
+    "state": "published",
+    "subject": "No access to my course",
+    "mailboxId": 85,
+    "createdAt": "2026-11-19T14:48:00Z",
+    "primaryCustomer": {
+     "id": 440,
+     "type": "customer",
+     "first": "Cassius",
+     "last": "Ashdown",
+     "email": "cassius.ashdown57@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 74129,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-19T14:48:59Z"
+      },
+      {
+       "id": 74121,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Cassius,</p><p>Thanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check spam as well.</p><p>Hit reply if nothing arrives and I'll sort it.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-19T14:48:01Z"
+      },
+      {
+       "id": 74120,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi, I never got my login details for Rigid Heddle Basics. Order LA-48888. Can you resend them?</p><p>Thanks,<br />Cassius</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 440,
+        "type": "customer",
+        "first": "Cassius",
+        "last": "Ashdown",
+        "email": "cassius.ashdown57@mail.example"
+       },
+       "createdAt": "2026-11-19T14:48:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7425,
+    "number": 7425,
+    "status": "closed",
+    "state": "published",
+    "subject": "Login link not working",
+    "mailboxId": 85,
+    "createdAt": "2026-11-22T15:55:00Z",
+    "primaryCustomer": {
+     "id": 453,
+     "type": "customer",
+     "first": "Ottilie",
+     "last": "Ackroyd",
+     "email": "ottilie.ackroyd58@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 74259,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-22T15:55:59Z"
+      },
+      {
+       "id": 74251,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Ottilie!</p><p>Ugh, sorry the videos are playing up! We had a hiccup with our video host this morning and it's fixed now. Give the page a refresh and you should be good.</p><p>Hit reply if module 3 still won't load and I'll dig in.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-22T15:55:01Z"
+      },
+      {
+       "id": 74250,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>The videos in module 3 won't load for me. I've tried two browsers. My account is under ottilie.ackroyd58@mail.example.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 453,
+        "type": "customer",
+        "first": "Ottilie",
+        "last": "Ackroyd",
+        "email": "ottilie.ackroyd58@mail.example"
+       },
+       "createdAt": "2026-11-22T15:55:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7438,
+    "number": 7438,
+    "status": "closed",
+    "state": "published",
+    "subject": "Can't log in",
+    "mailboxId": 85,
+    "createdAt": "2026-11-25T16:02:00Z",
+    "primaryCustomer": {
+     "id": 466,
+     "type": "customer",
+     "first": "Barnaby",
+     "last": "Penhaligon",
+     "email": "barnaby.penhaligon59@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Joss",
+     "last": "Merrow",
+     "email": "joss@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "access_login"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 74389,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow"
+       },
+       "createdAt": "2026-11-25T16:02:59Z"
+      },
+      {
+       "id": 74382,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Barnaby,</p><p>Thanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check spam as well.</p><p>Hit reply if nothing arrives and I'll sort it.</p><p>Cheers,<br />Joss</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-25T16:02:02Z"
+      },
+      {
+       "id": 74381,
+       "type": "note",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Checked with the warehouse. Barnaby Penhaligon confirmed by phone on +44 7700 900123.</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Joss",
+        "last": "Merrow",
+        "email": "joss@team.example"
+       },
+       "createdAt": "2026-11-25T16:02:01Z"
+      },
+      {
+       "id": 74380,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I bought Loom Setup Masterclass yesterday and I can't log in. The password reset link doesn't work. I paid with barnaby.penhaligon59@mail.example.</p><p>Barnaby Penhaligon</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 466,
+        "type": "customer",
+        "first": "Barnaby",
+        "last": "Penhaligon",
+        "email": "barnaby.penhaligon59@mail.example"
+       },
+       "createdAt": "2026-11-25T16:02:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 7451,
+    "number": 7451,
+    "status": "closed",
+    "state": "published",
+    "subject": "Question before I buy",
+    "mailboxId": 85,
+    "createdAt": "2026-11-01T08:09:00Z",
+    "primaryCustomer": {
+     "id": 479,
+     "type": "customer",
+     "first": "Ximena",
+     "last": "Underhill",
+     "email": "ximena.underhill60@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Bex",
+     "last": "Arden",
+     "email": "bex@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "product_question"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 74519,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden"
+       },
+       "createdAt": "2026-11-01T08:09:59Z"
+      },
+      {
+       "id": 74511,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hey Ximena!</p><p>Great question! Start with Rigid Heddle Basics. It assumes you've never touched a loom and walks you through your first scarf in 6 lessons.</p><p>Hit reply if you want help picking yarn for it.</p><p>Cheers,<br />Bex</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Bex",
+        "last": "Arden",
+        "email": "bex@team.example"
+       },
+       "createdAt": "2026-11-01T08:09:01Z"
+      },
+      {
+       "id": 74510,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Is Rigid Heddle Basics suitable if I've never used a loom? What's included?</p><p>Thanks,<br />Ximena Underhill</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 479,
+        "type": "customer",
+        "first": "Ximena",
+        "last": "Underhill",
+        "email": "ximena.underhill60@mail.example"
+       },
+       "createdAt": "2026-11-01T08:09:00Z"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "_links": {
+  "self": {
+   "href": "https://api.helpscout.example/v3/conversations"
+  }
+ }
+}

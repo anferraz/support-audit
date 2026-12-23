@@ -1,0 +1,24 @@
+{
+ "business": {
+  "name": "Your Store",
+  "support_email": "hello@yourstore.example",
+  "website": "https://yourstore.example",
+  "policy_url": "https://yourstore.example/returns",
+  "reply_time": "1 business day"
+ },
+ "product_types": [
+  "physical",
+  "subscription"
+ ],
+ "markets": [
+  "us"
+ ],
+ "platform": "shopify",
+ "refund_window_days": 30,
+ "refund_window_counts_from": "delivery",
+ "refund_conditions": "Opened or unopened, within 30 days of delivery.",
+ "return_shipping_paid_by": "business",
+ "immediate_digital_access": false,
+ "free_trial": false,
+ "current_practice": "Agents send a prepaid label and refund when the parcel is scanned."
+}

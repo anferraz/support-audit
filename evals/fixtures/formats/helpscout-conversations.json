@@ -1,0 +1,1141 @@
+{
+ "_embedded": {
+  "conversations": [
+   {
+    "id": 418200,
+    "number": 8200,
+    "status": "closed",
+    "state": "published",
+    "subject": "Return request",
+    "mailboxId": 85,
+    "createdAt": "2026-11-01T08:00:00Z",
+    "primaryCustomer": {
+     "id": 433,
+     "type": "customer",
+     "first": "Yuki",
+     "last": "Trevelyan",
+     "email": "yuki.trevelyan17@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Maya",
+     "last": "Okafor",
+     "email": "maya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "return_refund"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182009,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor"
+       },
+       "createdAt": "2026-11-01T08:00:59Z"
+      },
+      {
+       "id": 4182001,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Yuki,</p><p>No problem at all. You can return anything within 30 days of delivery, opened or not.</p><p>I've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you and you'll see the refund back on your card within 5 business days.</p><p>Let me know if you need anything else.</p><p>Best,<br />Maya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-01T08:00:01Z"
+      },
+      {
+       "id": 4182000,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi, the Kelp Cleanser isn't right for my skin and I'd like to return it. Order #SM48000. What do I need to do?</p><p>Thanks,<br />Yuki</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 433,
+        "type": "customer",
+        "first": "Yuki",
+        "last": "Trevelyan",
+        "email": "yuki.trevelyan17@mail.example"
+       },
+       "createdAt": "2026-11-01T08:00:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418213,
+    "number": 8213,
+    "status": "closed",
+    "state": "published",
+    "subject": "Cancel my subscription",
+    "mailboxId": 85,
+    "createdAt": "2026-11-04T09:07:00Z",
+    "primaryCustomer": {
+     "id": 446,
+     "type": "customer",
+     "first": "Rosalind",
+     "last": "Haddad",
+     "email": "rosalind.haddad18@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Priya",
+     "last": "Nair",
+     "email": "priya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "cancel_subscription"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182139,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair"
+       },
+       "createdAt": "2026-11-04T09:07:59Z"
+      },
+      {
+       "id": 4182131,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Rosalind,</p><p>I've cancelled your subscription today, so there won't be any more charges.</p><p>Thanks for being with us. Let me know if I can help with anything else.</p><p>Best,<br />Priya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair",
+        "email": "priya@team.example"
+       },
+       "createdAt": "2026-11-04T09:07:01Z"
+      },
+      {
+       "id": 4182130,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Please cancel my subscription for the Sea Fennel Serum. I have too much at home. Account email rosalind.haddad18@mail.example.</p><p>Rosalind</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 446,
+        "type": "customer",
+        "first": "Rosalind",
+        "last": "Haddad",
+        "email": "rosalind.haddad18@mail.example"
+       },
+       "createdAt": "2026-11-04T09:07:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418226,
+    "number": 8226,
+    "status": "closed",
+    "state": "published",
+    "subject": "Where is my order?",
+    "mailboxId": 85,
+    "createdAt": "2026-11-07T10:14:00Z",
+    "primaryCustomer": {
+     "id": 459,
+     "type": "customer",
+     "first": "Emeka",
+     "last": "Solberg",
+     "email": "emeka.solberg19@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Maya",
+     "last": "Okafor",
+     "email": "maya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "wismo"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182269,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor"
+       },
+       "createdAt": "2026-11-07T10:14:59Z"
+      },
+      {
+       "id": 4182261,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Emeka,</p><p>Thanks for getting in touch. I've checked order #SM48074 and it left our studio on Monday. Standard delivery takes 3-5 business days, so it should be with you by Friday.</p><p>Here's your tracking link: https://track.courier.example/t/20565826</p><p>If it hasn't arrived by then, just reply to this email and I'll send a replacement.</p><p>Best,<br />Maya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-07T10:14:01Z"
+      },
+      {
+       "id": 4182260,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi, I ordered the Tidewater Moisturiser on the 2nd and it still hasn't arrived. My order number is #SM48074. Can you tell me where it is?</p><p>Thanks,<br />Emeka Solberg</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 459,
+        "type": "customer",
+        "first": "Emeka",
+        "last": "Solberg",
+        "email": "emeka.solberg19@mail.example"
+       },
+       "createdAt": "2026-11-07T10:14:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418239,
+    "number": 8239,
+    "status": "closed",
+    "state": "published",
+    "subject": "Arrived broken",
+    "mailboxId": 85,
+    "createdAt": "2026-11-10T11:21:00Z",
+    "primaryCustomer": {
+     "id": 472,
+     "type": "customer",
+     "first": "Carys",
+     "last": "Gallagher",
+     "email": "carys.gallagher20@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Tom",
+     "last": "Hale",
+     "email": "tom@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "damaged_or_wrong"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182399,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Tom",
+        "last": "Hale"
+       },
+       "createdAt": "2026-11-10T11:21:59Z"
+      },
+      {
+       "id": 4182391,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hello Carys,</p><p>Thank you for reaching out. We apologize for any inconvenience caused by the damaged item. We are sorry for the trouble.</p><p>Kindly return the item to us so that we may inspect it. Once received, a replacement will be dispatched. Please be advised that this can take 5-7 business days.</p><p>Kind regards,<br />Tom<br />Support Team</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Tom",
+        "last": "Hale",
+        "email": "tom@team.example"
+       },
+       "createdAt": "2026-11-10T11:21:01Z"
+      },
+      {
+       "id": 4182390,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>My Samphire Eye Balm arrived cracked and it has leaked all over the box. Order #SM48111. Photos attached.</p><p>Carys Gallagher<br />555-0163</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 472,
+        "type": "customer",
+        "first": "Carys",
+        "last": "Gallagher",
+        "email": "carys.gallagher20@mail.example"
+       },
+       "createdAt": "2026-11-10T11:21:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418252,
+    "number": 8252,
+    "status": "closed",
+    "state": "published",
+    "subject": "Order not arrived",
+    "mailboxId": 85,
+    "createdAt": "2026-11-13T12:28:00Z",
+    "primaryCustomer": {
+     "id": 485,
+     "type": "customer",
+     "first": "Mateo",
+     "last": "Crowhurst",
+     "email": "mateo.crowhurst21@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Maya",
+     "last": "Okafor",
+     "email": "maya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "wismo"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182529,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor"
+       },
+       "createdAt": "2026-11-13T12:28:59Z"
+      },
+      {
+       "id": 4182522,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Mateo,</p><p>I'm sorry your order is taking longer than it should. I've looked at the tracking and the parcel is with the courier now. Delivery usually takes 3-5 business days from dispatch.</p><p>I'll check on it again on Thursday. If it still hasn't moved, I'll send a new one the same day.</p><p>Let me know if anything else comes up.</p><p>Best,<br />Maya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-13T12:28:02Z"
+      },
+      {
+       "id": 4182521,
+       "type": "note",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Checked with the warehouse. Mateo Crowhurst confirmed by phone on (617) 555-0109.</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-13T12:28:01Z"
+      },
+      {
+       "id": 4182520,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Where is my order #SM48148? The tracking number 1Z999AA120567652 hasn't updated in five days. Please call me on (617) 555-0109 if that's easier.</p><p>Mateo</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 485,
+        "type": "customer",
+        "first": "Mateo",
+        "last": "Crowhurst",
+        "email": "mateo.crowhurst21@mail.example"
+       },
+       "createdAt": "2026-11-13T12:28:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418265,
+    "number": 8265,
+    "status": "closed",
+    "state": "published",
+    "subject": "Change delivery address",
+    "mailboxId": 85,
+    "createdAt": "2026-11-16T13:35:00Z",
+    "primaryCustomer": {
+     "id": 401,
+     "type": "customer",
+     "first": "Ingrid",
+     "last": "Okonkwo",
+     "email": "ingrid.okonkwo22@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Priya",
+     "last": "Nair",
+     "email": "priya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "order_change"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182659,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair"
+       },
+       "createdAt": "2026-11-16T13:35:59Z"
+      },
+      {
+       "id": 4182652,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Thank you Priya, that's great.</p><p>Ingrid</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 401,
+        "type": "customer",
+        "first": "Ingrid",
+        "last": "Okonkwo",
+        "email": "ingrid.okonkwo22@mail.example"
+       },
+       "createdAt": "2026-11-16T13:35:02Z"
+      },
+      {
+       "id": 4182651,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Ingrid,</p><p>Thanks for letting me know so quickly. I've corrected the address and your order will ship today.</p><p>Just reply here if you spot anything else.</p><p>Best,<br />Priya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair",
+        "email": "priya@team.example"
+       },
+       "createdAt": "2026-11-16T13:35:01Z"
+      },
+      {
+       "id": 4182650,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I put the wrong address on order #SM48185. It should go to 47 Mill Court, Portland, OR 97214. Can you change it?</p><p>Ingrid</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 401,
+        "type": "customer",
+        "first": "Ingrid",
+        "last": "Okonkwo",
+        "email": "ingrid.okonkwo22@mail.example"
+       },
+       "createdAt": "2026-11-16T13:35:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418278,
+    "number": 8278,
+    "status": "closed",
+    "state": "published",
+    "subject": "Tracking not updating",
+    "mailboxId": 85,
+    "createdAt": "2026-11-19T14:42:00Z",
+    "primaryCustomer": {
+     "id": 414,
+     "type": "customer",
+     "first": "Declan",
+     "last": "Beaumont",
+     "email": "declan.beaumont23@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Tom",
+     "last": "Hale",
+     "email": "tom@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "wismo"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182789,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Tom",
+        "last": "Hale"
+       },
+       "createdAt": "2026-11-19T14:42:59Z"
+      },
+      {
+       "id": 4182781,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hello Declan,</p><p>Thank you for reaching out. Your order has been dispatched and is in transit. Please be advised that delivery takes 5-7 business days.</p><p>You can track the parcel here: https://track.courier.example/t/20569478</p><p>Please do not hesitate to contact us if you require further assistance.</p><p>Kind regards,<br />Tom<br />Support Team</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Tom",
+        "last": "Hale",
+        "email": "tom@team.example"
+       },
+       "createdAt": "2026-11-19T14:42:01Z"
+      },
+      {
+       "id": 4182780,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hello, my parcel says delivered but nothing is here. Order #SM48222, shipped to 54 Tannery Row, Asheville, NC 28801. Can you check?</p><p>Declan Beaumont</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 414,
+        "type": "customer",
+        "first": "Declan",
+        "last": "Beaumont",
+        "email": "declan.beaumont23@mail.example"
+       },
+       "createdAt": "2026-11-19T14:42:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418291,
+    "number": 8291,
+    "status": "closed",
+    "state": "published",
+    "subject": "Delivery status",
+    "mailboxId": 85,
+    "createdAt": "2026-11-22T15:49:00Z",
+    "primaryCustomer": {
+     "id": 427,
+     "type": "customer",
+     "first": "Soraya",
+     "last": "Oduya",
+     "email": "soraya.oduya24@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Maya",
+     "last": "Okafor",
+     "email": "maya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "wismo"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4182919,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor"
+       },
+       "createdAt": "2026-11-22T15:49:59Z"
+      },
+      {
+       "id": 4182911,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Soraya,</p><p>Thanks for letting me know. The courier has marked it as delivered, so I've opened a trace with them today. That takes up to 2 business days.</p><p>If they can't find it, I'll send a replacement straight away. Just reply here if it turns up in the meantime.</p><p>Best,<br />Maya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-22T15:49:01Z"
+      },
+      {
+       "id": 4182910,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>I'm still waiting on order #SM48259. When will it arrive? My email is soraya.oduya24@mail.example in case you need it.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 427,
+        "type": "customer",
+        "first": "Soraya",
+        "last": "Oduya",
+        "email": "soraya.oduya24@mail.example"
+       },
+       "createdAt": "2026-11-22T15:49:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418304,
+    "number": 8304,
+    "status": "closed",
+    "state": "published",
+    "subject": "Damaged item",
+    "mailboxId": 85,
+    "createdAt": "2026-11-25T16:56:00Z",
+    "primaryCustomer": {
+     "id": 440,
+     "type": "customer",
+     "first": "Wendell",
+     "last": "Whitlock",
+     "email": "wendell.whitlock25@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Priya",
+     "last": "Nair",
+     "email": "priya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "damaged_or_wrong"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4183049,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair"
+       },
+       "createdAt": "2026-11-25T16:56:59Z"
+      },
+      {
+       "id": 4183041,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Wendell,</p><p>I'm really sorry about this. I've arranged a replacement and it ships today. You'll have it within 3 business days.</p><p>You don't need to return the broken one. Let me know when the new one arrives.</p><p>Best,<br />Priya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair",
+        "email": "priya@team.example"
+       },
+       "createdAt": "2026-11-25T16:56:01Z"
+      },
+      {
+       "id": 4183040,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>You sent me the wrong item. I ordered the Kelp Cleanser and got something else. Order #SM48296.</p><p>Regards,<br />Wendell</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 440,
+        "type": "customer",
+        "first": "Wendell",
+        "last": "Whitlock",
+        "email": "wendell.whitlock25@mail.example"
+       },
+       "createdAt": "2026-11-25T16:56:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418317,
+    "number": 8317,
+    "status": "closed",
+    "state": "published",
+    "subject": "Wrong product sent",
+    "mailboxId": 85,
+    "createdAt": "2026-11-01T08:03:00Z",
+    "primaryCustomer": {
+     "id": 453,
+     "type": "customer",
+     "first": "Beatrix",
+     "last": "Tanaka",
+     "email": "beatrix.tanaka26@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Maya",
+     "last": "Okafor",
+     "email": "maya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "damaged_or_wrong"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4183179,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor"
+       },
+       "createdAt": "2026-11-01T08:03:59Z"
+      },
+      {
+       "id": 4183171,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Beatrix,</p><p>I'm so sorry it arrived like that. That's not the standard we pack to.</p><p>I've sent a replacement today by tracked post, and it will be with you within 3 business days. There's no need to send the damaged one back.</p><p>Let me know if the new one isn't perfect.</p><p>Best,<br />Maya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-01T08:03:01Z"
+      },
+      {
+       "id": 4183170,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>The pump on the Sea Fennel Serum is broken and doesn't work. I bought it two weeks ago, order #SM48333, card ending in 5241.</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 453,
+        "type": "customer",
+        "first": "Beatrix",
+        "last": "Tanaka",
+        "email": "beatrix.tanaka26@mail.example"
+       },
+       "createdAt": "2026-11-01T08:03:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418330,
+    "number": 8330,
+    "status": "closed",
+    "state": "published",
+    "subject": "Question about a product",
+    "mailboxId": 85,
+    "createdAt": "2026-11-04T09:10:00Z",
+    "primaryCustomer": {
+     "id": 466,
+     "type": "customer",
+     "first": "Kwame",
+     "last": "Rahimi",
+     "email": "kwame.rahimi27@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Maya",
+     "last": "Okafor",
+     "email": "maya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "product_question"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4183309,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor"
+       },
+       "createdAt": "2026-11-04T09:10:59Z"
+      },
+      {
+       "id": 4183301,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Kwame,</p><p>Good question. Yes, it's fragrance free and we made it with sensitive skin in mind. The full ingredient list is on the product page.</p><p>If you'd like, tell me what else is in your routine and I'll suggest how to fit it in.</p><p>Best,<br />Maya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Maya",
+        "last": "Okafor",
+        "email": "maya@team.example"
+       },
+       "createdAt": "2026-11-04T09:10:01Z"
+      },
+      {
+       "id": 4183300,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Is the Tidewater Moisturiser safe for sensitive skin? Does it have any fragrance in it?</p><p>Kwame</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 466,
+        "type": "customer",
+        "first": "Kwame",
+        "last": "Rahimi",
+        "email": "kwame.rahimi27@mail.example"
+       },
+       "createdAt": "2026-11-04T09:10:00Z"
+      }
+     ]
+    }
+   },
+   {
+    "id": 418343,
+    "number": 8343,
+    "status": "closed",
+    "state": "published",
+    "subject": "Discount code not working",
+    "mailboxId": 85,
+    "createdAt": "2026-11-07T10:17:00Z",
+    "primaryCustomer": {
+     "id": 479,
+     "type": "customer",
+     "first": "Odalys",
+     "last": "Hartigan",
+     "email": "odalys.hartigan28@mail.example"
+    },
+    "assignee": {
+     "id": 9,
+     "first": "Priya",
+     "last": "Nair",
+     "email": "priya@team.example"
+    },
+    "source": {
+     "type": "email",
+     "via": "customer"
+    },
+    "tags": [
+     {
+      "id": 1,
+      "tag": "discount_code"
+     }
+    ],
+    "_embedded": {
+     "threads": [
+      {
+       "id": 4183439,
+       "type": "lineitem",
+       "status": "closed",
+       "state": "published",
+       "action": {
+        "type": "default",
+        "text": "closed"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair"
+       },
+       "createdAt": "2026-11-07T10:17:59Z"
+      },
+      {
+       "id": 4183431,
+       "type": "message",
+       "status": "active",
+       "state": "published",
+       "body": "<p>Hi Odalys,</p><p>Thanks for flagging this. That code expired last week. I've created a fresh one for you and it's valid for 7 days.</p><p>Just reply here if it doesn't apply at checkout.</p><p>Best,<br />Priya</p>",
+       "source": {
+        "type": "email",
+        "via": "user"
+       },
+       "createdBy": {
+        "id": 9,
+        "type": "user",
+        "first": "Priya",
+        "last": "Nair",
+        "email": "priya@team.example"
+       },
+       "createdAt": "2026-11-07T10:17:01Z"
+      },
+      {
+       "id": 4183430,
+       "type": "customer",
+       "status": "active",
+       "state": "published",
+       "body": "<p>The discount code WELCOME10 doesn't work at checkout. Can you help?</p><p>Odalys</p>",
+       "source": {
+        "type": "email",
+        "via": "customer"
+       },
+       "createdBy": {
+        "id": 479,
+        "type": "customer",
+        "first": "Odalys",
+        "last": "Hartigan",
+        "email": "odalys.hartigan28@mail.example"
+       },
+       "createdAt": "2026-11-07T10:17:00Z"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "_links": {
+  "self": {
+   "href": "https://api.helpscout.example/v3/conversations"
+  }
+ }
+}

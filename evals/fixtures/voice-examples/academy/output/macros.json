@@ -1,0 +1,67 @@
+{
+  "business": "Your Academy",
+  "tokens": [
+    "agent_first_name",
+    "agent_full_name",
+    "business_name",
+    "customer_email",
+    "customer_first_name",
+    "customer_full_name",
+    "order_number",
+    "ticket_id",
+    "ticket_subject",
+    "tracking_number",
+    "tracking_url"
+  ],
+  "macros": [
+    {
+      "id": "access_login",
+      "type": "access_login",
+      "title": "Login or access problem",
+      "tickets": 9,
+      "replies": 9,
+      "source_refs": [
+        "T-0007",
+        "T-0009",
+        "T-0013",
+        "T-0016"
+      ],
+      "body": "Hey {customer_first_name},\n\nThanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check your spam folder too.\n\nHit reply if nothing arrives and I'll get you in myself.\n\nCheers,\n{agent_first_name}",
+      "confirm": []
+    },
+    {
+      "id": "return_refund",
+      "type": "return_refund",
+      "title": "Return or refund request",
+      "tickets": 8,
+      "replies": 8,
+      "source_refs": [
+        "T-0001",
+        "T-0008",
+        "T-0011",
+        "T-0019"
+      ],
+      "body": "Hey {customer_first_name},\n\nSure thing. You're inside our [CONFIRM: refund guarantee, 14 or 30 days] refund period, so I've refunded you in full.\n\nYou'll see it back on your card within 5 business days.\n\nHit reply if it hasn't shown up by then.\n\nCheers,\n{agent_first_name}",
+      "confirm": [
+        "[CONFIRM: refund guarantee, 14 or 30 days]"
+      ]
+    }
+  ],
+  "skipped_under_3_replies": [
+    {
+      "type": "product_question",
+      "tickets": 2,
+      "replies": 2
+    },
+    {
+      "type": "billing",
+      "tickets": 2,
+      "replies": 2
+    },
+    {
+      "type": "discount_code",
+      "tickets": 2,
+      "replies": 2
+    }
+  ]
+}

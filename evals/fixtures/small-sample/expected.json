@@ -1,0 +1,9 @@
+{
+  "replies": 6,
+  "small_sample": true,
+  "holdout_tickets": 0,
+  "macro_candidates": [],
+  "must_not_survive": ["Ottoline", "Leopold", "Calliope", "Anselm", "Tamsin", "Barnaby", "503-555-0171", "calliope.strand22@mail.example", "PP-30418"],
+  "must_survive": ["Ferris", "Warmly", "4 business days", "5 business days"],
+  "all_confidence": "low"
+}

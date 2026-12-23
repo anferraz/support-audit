@@ -1,0 +1,447 @@
+ticket_id,role,created_at,body
+5001,customer,2026-03-10T09:13:00Z,"Hi, where is my order #48200? I ordered ten days ago."
+5001,agent,2026-03-10T10:13:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5002,customer,2026-03-05T09:26:00Z,Can you tell me when order #48201 will arrive?
+5002,agent,2026-03-05T10:26:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5003,customer,2026-03-12T09:39:00Z,Any news on my order #48202? Thanks.
+5003,agent,2026-03-12T10:39:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5004,customer,2026-03-07T09:52:00Z,"Hello, I am still waiting for order #48203. Where is it?"
+5004,agent,2026-03-07T10:52:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5005,customer,2026-03-14T09:05:00Z,Where is my parcel? Order #48204.
+5005,agent,2026-03-14T10:05:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5006,customer,2026-03-09T09:18:00Z,"Hi, where is my order #48205? I ordered ten days ago."
+5006,agent,2026-03-09T10:18:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5007,customer,2026-03-04T09:31:00Z,Can you tell me when order #48206 will arrive?
+5007,agent,2026-03-04T10:31:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5008,customer,2026-03-11T09:44:00Z,Any news on my order #48207? Thanks.
+5008,agent,2026-03-11T10:44:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5009,customer,2026-03-06T09:57:00Z,"Hello, I am still waiting for order #48208. Where is it?"
+5009,agent,2026-03-06T10:57:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5010,customer,2026-03-13T09:10:00Z,The tracking page for order #48300 still only says a label was created. Has it shipped at all?
+5010,agent,2026-03-13T10:10:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5011,customer,2026-03-08T09:23:00Z,The tracking page for order #48301 still only says a label was created. Has it shipped at all?
+5011,agent,2026-03-08T10:23:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5012,customer,2026-03-03T09:36:00Z,The tracking page for order #48302 still only says a label was created. Has it shipped at all?
+5012,agent,2026-03-03T10:36:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5013,customer,2026-03-10T09:49:00Z,The tracking page for order #48303 still only says a label was created. Has it shipped at all?
+5013,agent,2026-03-10T10:49:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5014,customer,2026-03-05T09:02:00Z,Tracking for order #48310 has said label created for a week now. What is going on?
+5014,agent,2026-03-05T10:02:00Z,"Hi there,
+
+Thanks for your message. The tracking page shows only a label because the carrier has not scanned the parcel yet. That first scan happens when the parcel reaches their depot, and the page fills in from there.
+
+Best regards,"
+5015,customer,2026-03-12T09:15:00Z,I ordered on the 1st and your site said delivery takes 3-5 days. It has been two weeks. Order #48400.
+5015,agent,2026-03-12T10:15:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5016,customer,2026-03-07T09:28:00Z,I ordered on the 1st and the product page said 2-3 days. It has been two weeks. Order #48401.
+5016,agent,2026-03-07T10:28:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5017,customer,2026-03-14T09:41:00Z,I ordered on the 1st and your site said delivery takes 3-5 days. It has been two weeks. Order #48402.
+5017,agent,2026-03-14T10:41:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5018,customer,2026-03-09T09:54:00Z,"The checkout said next day delivery and I have heard nothing. I wrote on Monday and got no reply. Order #48410, you can reach me at shopper48410@mail.example."
+5018,agent,2026-03-09T10:54:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5019,customer,2026-03-04T09:07:00Z,"Hi, where is my order #48500? I ordered ten days ago."
+5019,agent,2026-03-04T10:07:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5020,customer,2026-03-11T09:20:00Z,Can you tell me when order #48501 will arrive?
+5020,agent,2026-03-11T10:20:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5021,customer,2026-03-06T09:33:00Z,Any news on my order #48502? Thanks.
+5021,agent,2026-03-06T10:33:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5022,customer,2026-03-13T09:46:00Z,This is my second email about order #48600. Nobody has answered the first one. Where is it?
+5022,agent,2026-03-13T10:46:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5023,customer,2026-03-08T09:59:00Z,This is my second email about order #48601. Nobody has answered the first one. Where is it?
+5023,agent,2026-03-08T10:59:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5024,customer,2026-03-03T09:12:00Z,This is my second email about order #48602. Nobody has answered the first one. Where is it?
+5024,agent,2026-03-03T10:12:00Z,"Hi there,
+
+Thank you for your patience. There has been a short delay in packing because of a backlog after the spring sale. Your order is next in line and will leave our warehouse this week. You will get an email with the tracking link as soon as it ships.
+
+Best regards,"
+5025,customer,2026-03-10T09:25:00Z,I wrote last week about order #48700 and still have no answer. It was a birthday present and the birthday has passed.
+5025,agent,2026-03-10T10:25:00Z,"Hi there,
+
+I am very sorry for the wait and for the missed birthday. Your order was delivered to the depot this morning. As an apology I have asked our billing team to refund 10% of the order.
+
+Best regards,"
+5026,customer,2026-03-05T09:38:00Z,Order #48701 arrived nine days late. I am not impressed.
+5026,agent,2026-03-05T10:38:00Z,"Hi there,
+
+I am sorry your order arrived late. I can offer a 15% discount code for your next order as an apology.
+
+Best regards,"
+5027,customer,2026-03-12T09:51:00Z,The lamp is dimmer than I expected. I would like to return it. Order #49000.
+5027,agent,2026-03-12T10:51:00Z,"Hi there,
+
+Thank you for letting us know. Would you be open to keeping the lamp and accepting a 20% partial refund instead of sending it back? Let me know if that works for you and I will process it right away.
+
+Best regards,"
+5028,customer,2026-03-07T09:04:00Z,The lamp is dimmer than I expected. I would like to return it. Order #49001.
+5028,agent,2026-03-07T10:04:00Z,"Hi there,
+
+Thank you for letting us know. Would you be open to keeping the lamp and accepting a 20% partial refund instead of sending it back? Let me know if that works for you and I will process it right away.
+
+Best regards,"
+5029,customer,2026-03-14T09:17:00Z,The lamp is dimmer than I expected. I would like to return it. Order #49002.
+5029,agent,2026-03-14T10:17:00Z,"Hi there,
+
+Thank you for letting us know. Would you be open to keeping the lamp and accepting a 20% partial refund instead of sending it back? Let me know if that works for you and I will process it right away.
+
+Best regards,"
+5030,customer,2026-03-09T09:30:00Z,The lamp is dimmer than I expected. I would like to return it. Order #49003.
+5030,agent,2026-03-09T10:30:00Z,"Hi there,
+
+Thank you for letting us know. Would you be open to keeping the lamp and accepting a 20% partial refund instead of sending it back? Let me know if that works for you and I will process it right away.
+
+Best regards,"
+5031,customer,2026-03-04T09:43:00Z,"I would like to send the lamp back please, it does not suit the room. Order #49010."
+5031,agent,2026-03-04T10:43:00Z,"Hi there,
+
+Thank you for letting us know. Would you be open to keeping the lamp and accepting a 40% partial refund instead of sending it back? Let me know if that works for you and I will process it right away.
+
+Best regards,"
+5032,customer,2026-03-11T09:56:00Z,Please can I return my lamp? Order #49020.
+5032,agent,2026-03-11T10:56:00Z,"Hi there,
+
+Thank you for letting us know. Would you be open to keeping the lamp and accepting a 20% partial refund instead of sending it back? Let me know if that works for you and I will process it right away.
+
+Best regards,"
+5032,customer,2026-03-11T11:56:00Z,"No thank you, I would rather return it."
+5032,agent,2026-03-11T12:56:00Z,"Hi there,
+
+I am sorry the lamp was not right for you. Before we set up the return, please send us a photo of the lamp with everything that came in the box.
+
+Best regards,"
+5032,customer,2026-03-11T13:56:00Z,Photo attached.
+5032,agent,2026-03-11T14:56:00Z,"Hi there,
+
+Thank you for the photo. Before you send it back, we would like to make one last offer: we can refund 40% of the order and you keep the lamp. If you would still prefer to return it, just say so.
+
+Best regards,"
+5032,customer,2026-03-11T15:56:00Z,I would still like to return it.
+5032,agent,2026-03-11T16:56:00Z,"Hi there,
+
+No problem. Please send the lamp to our returns desk at the address on the returns page. Return postage is not prepaid, so please keep the receipt. We will refund you once the parcel has arrived and been checked.
+
+Best regards,"
+5033,customer,2026-03-06T09:09:00Z,I want to return the lamp from order #49030.
+5033,agent,2026-03-06T10:09:00Z,"Hi there,
+
+I am sorry the lamp was not right for you. Before we set up the return, please send us a photo of the lamp with everything that came in the box.
+
+Best regards,"
+5033,customer,2026-03-06T11:09:00Z,Here is the photo.
+5033,agent,2026-03-06T12:09:00Z,"Hi there,
+
+Thank you for the photo. Before you send it back, we would like to make one last offer: we can refund 40% of the order and you keep the lamp. If you would still prefer to return it, just say so.
+
+Best regards,"
+5033,customer,2026-03-06T13:09:00Z,"OK, I will take the 40% and keep it."
+5034,customer,2026-03-13T09:22:00Z,How do I return order #49040? The colour is wrong for us.
+5034,agent,2026-03-13T10:22:00Z,"Hi there,
+
+I am sorry the lamp was not right for you. Before we set up the return, please send us a photo of the lamp with everything that came in the box.
+
+Best regards,"
+5034,customer,2026-03-13T11:22:00Z,Photo attached.
+5034,agent,2026-03-13T12:22:00Z,"Hi there,
+
+Thank you for the photo. Before you send it back, we would like to make one last offer: we can refund 40% of the order and you keep the lamp. If you would still prefer to return it, just say so.
+
+Best regards,"
+5034,customer,2026-03-13T13:22:00Z,"No, I want to return it."
+5034,agent,2026-03-13T14:22:00Z,"Hi there,
+
+No problem. Please send the lamp to our returns desk at the address on the returns page. Return postage is not prepaid, so please keep the receipt. We will refund you once the parcel has arrived and been checked.
+
+Best regards,"
+5035,customer,2026-03-08T09:35:00Z,I need to return this lamp. Order #49050.
+5035,agent,2026-03-08T10:35:00Z,"Hi there,
+
+I am sorry the lamp was not right for you. Before we set up the return, please send us a photo of the lamp with everything that came in the box.
+
+Best regards,"
+5036,customer,2026-03-03T09:48:00Z,Please send me the return details for order #49060.
+5036,agent,2026-03-03T10:48:00Z,"Hi there,
+
+No problem. Please send the lamp to our returns desk at the address on the returns page. Return postage is not prepaid, so please keep the receipt. We will refund you once the parcel has arrived and been checked.
+
+Best regards,"
+5037,customer,2026-03-10T09:01:00Z,Please send me the return details for order #49061.
+5037,agent,2026-03-10T10:01:00Z,"Hi there,
+
+No problem. Please send the lamp to our returns desk at the address on the returns page. Return postage is not prepaid, so please keep the receipt. We will refund you once the parcel has arrived and been checked.
+
+Best regards,"
+5038,customer,2026-03-05T09:14:00Z,"I would like a refund for order #49070, the lamp is not what I wanted."
+5038,agent,2026-03-05T10:14:00Z,"Hi there,
+
+I am sorry to hear that. May I ask what you were hoping for? If it is the brightness, the dial on the base has three settings.
+
+Best regards,"
+5039,customer,2026-03-12T09:27:00Z,"Please cancel order #50000, I ordered the wrong size."
+5039,agent,2026-03-12T10:27:00Z,"Hi there,
+
+I am sorry, but we are not able to cancel this order because it has already left our warehouse. Once it arrives you are welcome to return it.
+
+Best regards,"
+5040,customer,2026-03-07T09:40:00Z,"Please cancel order #50001, I ordered the wrong size."
+5040,agent,2026-03-07T10:40:00Z,"Hi there,
+
+I am sorry, but we are not able to cancel this order because it has already left our warehouse. Once it arrives you are welcome to return it.
+
+Best regards,"
+5041,customer,2026-03-14T09:53:00Z,"Please cancel order #50002, I ordered the wrong size."
+5041,agent,2026-03-14T10:53:00Z,"Hi there,
+
+I am sorry, but we are not able to cancel this order because it has already left our warehouse. Once it arrives you are welcome to return it.
+
+Best regards,"
+5042,customer,2026-03-09T09:06:00Z,"Please cancel order #50003, I ordered the wrong size."
+5042,agent,2026-03-09T10:06:00Z,"Hi there,
+
+I am sorry, but we are not able to cancel this order because it has already left our warehouse. Once it arrives you are welcome to return it.
+
+Best regards,"
+5043,customer,2026-03-04T09:19:00Z,Please cancel my order #50010. I placed it this morning.
+5043,agent,2026-03-04T10:19:00Z,"Hi there,
+
+I am sorry, but orders can only be cancelled within 1 hour of being placed, and this one is past that point. Once it arrives you are welcome to return it.
+
+Best regards,"
+5044,customer,2026-03-11T09:32:00Z,I placed order #50011 twenty minutes ago by mistake. Please cancel it.
+5044,agent,2026-03-11T10:32:00Z,"Hi there,
+
+I am sorry, but orders can only be cancelled within 1 hour of being placed, and this one is past that point. Once it arrives you are welcome to return it.
+
+Best regards,"
+5044,customer,2026-03-11T11:32:00Z,That makes no sense. I placed the order at 9:10 and wrote to you at 9:30.
+5045,customer,2026-03-06T09:45:00Z,I would like to cancel order #50020 please.
+5045,agent,2026-03-06T10:45:00Z,"Hi there,
+
+Your order has been cancelled as requested and the full amount has been refunded to your original payment method. It can take a few working days to show.
+
+Best regards,"
+5046,customer,2026-03-13T09:58:00Z,I would like to cancel order #50021 please.
+5046,agent,2026-03-13T10:58:00Z,"Hi there,
+
+Your order has been cancelled as requested and the full amount has been refunded to your original payment method. It can take a few working days to show.
+
+Best regards,"
+5047,customer,2026-03-08T09:11:00Z,I would like to cancel order #50022 please.
+5047,agent,2026-03-08T10:11:00Z,"Hi there,
+
+Your order has been cancelled as requested and the full amount has been refunded to your original payment method. It can take a few working days to show.
+
+Best regards,"
+5048,customer,2026-03-03T09:24:00Z,It is taking too long. Please cancel order #50030 and refund me.
+5048,agent,2026-03-03T10:24:00Z,"Hi there,
+
+Thank you for checking in, and apologies for the wait. Your order is already on its way. We do not have an exact delivery date yet, but we have asked the carrier to move it along. You can follow it on the tracking page, which updates once the parcel is close to you.
+
+Let us know if you need anything else.
+
+Best regards,"
+5049,customer,2026-03-10T09:37:00Z,The lamp from order #51000 does not switch on. Can I get a refund?
+5049,agent,2026-03-10T10:37:00Z,"Hi there,
+
+I am sorry the lamp is not working. So we can send a replacement quickly, could you share a short video that shows the lamp plugged in and the switch being pressed?
+
+Best regards,"
+5050,customer,2026-03-05T09:50:00Z,The lamp from order #51001 does not switch on. Can I get a refund?
+5050,agent,2026-03-05T10:50:00Z,"Hi there,
+
+I am sorry the lamp is not working. So we can send a replacement quickly, could you share a short video that shows the lamp plugged in and the switch being pressed?
+
+Best regards,"
+5051,customer,2026-03-12T09:03:00Z,The lamp from order #51002 does not switch on. Can I get a refund?
+5051,agent,2026-03-12T10:03:00Z,"Hi there,
+
+I am sorry the lamp is not working. So we can send a replacement quickly, could you share a short video that shows the lamp plugged in and the switch being pressed?
+
+Best regards,"
+5052,customer,2026-03-07T09:16:00Z,My lamp flickers and then goes off. Order #51010.
+5052,agent,2026-03-07T10:16:00Z,"Hi there,
+
+I am sorry the lamp is not working. So we can send a replacement quickly, could you share a short video that shows the lamp plugged in and the switch being pressed?
+
+Best regards,"
+5052,customer,2026-03-07T11:16:00Z,Video attached.
+5052,agent,2026-03-07T12:16:00Z,"Hi there,
+
+Thank you for the video. I can see the lamp is faulty, so I have arranged a free replacement. You will get a tracking link by email when it ships.
+
+Best regards,"
+5053,customer,2026-03-14T09:29:00Z,The lamp stopped charging after two days. Order #51020. I would like my money back.
+5053,agent,2026-03-14T10:29:00Z,"Hi there,
+
+Sorry about the trouble. Please hold the switch down for ten seconds to reset the lamp, then charge it with the cable from the box for two hours.
+
+Best regards,"
+5053,customer,2026-03-14T11:29:00Z,I tried that. It still does not charge.
+5053,agent,2026-03-14T12:29:00Z,"Hi there,
+
+I am sorry the lamp is not working. So we can send a replacement quickly, could you share a short video that shows the lamp plugged in and the switch being pressed?
+
+Best regards,"
+5053,customer,2026-03-14T13:29:00Z,Here is the video.
+5053,agent,2026-03-14T14:29:00Z,"Hi there,
+
+Thank you for the video. I can see the lamp is faulty, so I have arranged a free replacement. You will get a tracking link by email when it ships.
+
+Best regards,"
+5054,customer,2026-03-09T09:42:00Z,The lamp will not turn on at all. Order #51030.
+5054,agent,2026-03-09T10:42:00Z,"Hi there,
+
+Sorry about the trouble. Please hold the switch down for ten seconds to reset the lamp, then charge it with the cable from the box for two hours.
+
+Best regards,"
+5055,customer,2026-03-04T09:55:00Z,The lamp will not turn on at all. Order #51031.
+5055,agent,2026-03-04T10:55:00Z,"Hi there,
+
+Sorry about the trouble. Please hold the switch down for ten seconds to reset the lamp, then charge it with the cable from the box for two hours.
+
+Best regards,"
+5056,customer,2026-03-11T09:08:00Z,Do you ship to Canada?
+5056,agent,2026-03-11T10:08:00Z,"Hi there,
+
+Yes, we ship to Canada. Delivery takes 7-10 working days.
+
+Best regards,"
+5057,customer,2026-03-06T09:21:00Z,Is the lamp safe to leave on overnight?
+5057,agent,2026-03-06T10:21:00Z,"Hi there,
+
+Yes, it is. The lamp switches itself off after eight hours.
+
+Best regards,"
+5058,customer,2026-03-13T09:34:00Z,Please take me off your mailing list.
+5058,agent,2026-03-13T10:34:00Z,"Hi there,
+
+Thank you so much for your order. Let us know if you need anything else.
+
+Best regards,"
+5059,customer,2026-03-08T09:47:00Z,Can I change the delivery address on order #52000?
+5059,agent,2026-03-08T10:47:00Z,"Hi there,
+
+I have updated the address for you.
+
+Best regards,"
+5060,customer,2026-03-03T09:00:00Z,Do you sell spare cables?
+5060,agent,2026-03-03T10:00:00Z,"Hi there,
+
+Not at the moment, but any cable of the same type will work.
+
+Best regards,"

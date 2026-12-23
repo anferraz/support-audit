@@ -1,0 +1,185 @@
+{
+ "first_reply_contains": "No problem at all. You can return anything within 30 days of",
+ "cases": [
+  {
+   "file": "gorgias-tickets-with-messages.json",
+   "format": "gorgias_api",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 1
+   }
+  },
+  {
+   "file": "gorgias-messages-list.json",
+   "format": "gorgias_api",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 1
+   }
+  },
+  {
+   "file": "gorgias-tickets.jsonl",
+   "format": "gorgias_api",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 1
+   }
+  },
+  {
+   "file": "zendesk-export.json",
+   "format": "zendesk_json",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 1
+   }
+  },
+  {
+   "file": "helpscout-conversations.json",
+   "format": "helpscout_json",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 1
+   }
+  },
+  {
+   "file": "intercom-conversations.json",
+   "format": "intercom_json",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 1
+   }
+  },
+  {
+   "file": "mailbox.mbox",
+   "format": "mbox",
+   "args": [
+    "--agent-domain",
+    "team.example"
+   ],
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 0
+   }
+  },
+  {
+   "file": "transcript.txt",
+   "format": "transcript",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 0
+   }
+  },
+  {
+   "file": "transcript-named.txt",
+   "format": "transcript",
+   "args": [
+    "--agent-names",
+    "Maya Okafor,Priya Nair,Tom Hale"
+   ],
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 0
+   }
+  },
+  {
+   "file": "pasted-replies.txt",
+   "format": "paste",
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 0,
+    "internal_notes": 0
+   }
+  },
+  {
+   "file": "generic-wide.csv",
+   "format": "csv",
+   "args": [
+    "--map",
+    "ticket_id=Case",
+    "--map",
+    "customer_message=Question",
+    "--map",
+    "agent_reply=Answer",
+    "--map",
+    "agent_name=Handled by",
+    "--map",
+    "customer_name=Contact",
+    "--map",
+    "customer_email=Contact email",
+    "--map",
+    "subject=Topic"
+   ],
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 12,
+    "internal_notes": 0
+   }
+  },
+  {
+   "file": "generic-long-semicolon.csv",
+   "format": "csv",
+   "args": [
+    "--map",
+    "body=message",
+    "--map",
+    "role=sender_type",
+    "--map",
+    "author_name=sender",
+    "--map",
+    "ticket_id=conversation_id"
+   ],
+   "expect": {
+    "tickets": 12,
+    "agent_replies": 12,
+    "customer_messages": 13,
+    "internal_notes": 0
+   }
+  }
+ ],
+ "gorgias_ticket_csv": [
+  {
+   "file": "gorgias-ticket-export-a.csv",
+   "tickets": 12,
+   "custom_fields": 7,
+   "has_contact_reason": true
+  },
+  {
+   "file": "gorgias-ticket-export-b.csv",
+   "tickets": 12,
+   "custom_fields": 7,
+   "has_contact_reason": true
+  },
+  {
+   "file": "gorgias-ticket-export-c.csv",
+   "tickets": 12,
+   "custom_fields": 10,
+   "has_contact_reason": true
+  },
+  {
+   "file": "gorgias-ticket-export-d.csv",
+   "tickets": 12,
+   "custom_fields": 1,
+   "has_contact_reason": false
+  }
+ ]
+}

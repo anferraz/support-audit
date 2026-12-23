@@ -1,0 +1,17 @@
+{
+  "platform": "Plain text",
+  "checked": "2026-12-11",
+  "import": "copy_paste",
+  "endpoint": null,
+  "before_import": "Resolve every [FILL] and [CONFIRM] first.",
+  "macros": [
+    {
+      "name": "Login or access problem",
+      "body_text": "Hey [first name],\n\nThanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check your spam folder too.\n\nHit reply if nothing arrives and I'll get you in myself.\n\nCheers,\n[your first name]"
+    },
+    {
+      "name": "Return or refund request",
+      "body_text": "Hey [first name],\n\nSure thing. You're inside our [CONFIRM: refund guarantee, 14 or 30 days] refund period, so I've refunded you in full.\n\nYou'll see it back on your card within 5 business days.\n\nHit reply if it hasn't shown up by then.\n\nCheers,\n[your first name]"
+    }
+  ]
+}

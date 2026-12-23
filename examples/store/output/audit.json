@@ -1,0 +1,976 @@
+{
+  "version": 1,
+  "brand": "Your Store",
+  "business": "ecom",
+  "website": "frontlinesupport.ai",
+  "tickets": 60,
+  "replies": 69,
+  "period": {
+    "first": "2026-03-03",
+    "last": "2026-03-14",
+    "text": "3 to 14 March 2026"
+  },
+  "small_sample": false,
+  "source": "Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact.",
+  "pages": [
+    {
+      "section": "mix",
+      "page": 3,
+      "track": "1. What customers write in about"
+    },
+    {
+      "section": "reused",
+      "page": 4,
+      "track": "2. What is already written"
+    },
+    {
+      "section": "paths",
+      "page": 5,
+      "track": "3. How the team decides"
+    },
+    {
+      "section": "outcomes",
+      "page": 6,
+      "track": "4. Where the answer changes"
+    },
+    {
+      "section": "next",
+      "page": 7,
+      "track": "What to do with this"
+    }
+  ],
+  "page_count": 7,
+  "cover": {
+    "kicker": "Support ticket audit",
+    "title": "What 60 support tickets uncovered at Your Store",
+    "subtitle": "What customers write in about, how much of the answering is already written, how the team arrives at its decisions and where the same request gets a different answer.",
+    "line": "60 tickets answered 3 to 14 March 2026, personal data masked"
+  },
+  "summary": {
+    "title": "Most of Your Store's replies are already written. The requests that cost money get a different answer from one ticket to the next.",
+    "kpis": [
+      {
+        "value": "26 of 60",
+        "label": "tickets ask where an order is"
+      },
+      {
+        "value": "60 of 69",
+        "label": "replies are one of 12 paragraphs the team reuses"
+      },
+      {
+        "value": "20% or 40%",
+        "label": "of the order offered back if the customer keeps the lamp, in 8 tickets"
+      },
+      {
+        "value": "3 outcomes",
+        "label": "for 10 requests to cancel an order"
+      }
+    ],
+    "findings": [
+      {
+        "head": "Nearly half the queue is one question.",
+        "body": "26 of 60 tickets ask where an order is. 4 customers quote a delivery time back, and they quote three different ones.",
+        "detail": "5 customers were writing for the second time.",
+        "section": "mix",
+        "page": 3
+      },
+      {
+        "head": "Most replies are already written.",
+        "body": "60 of 69 replies are a paragraph the team reuses. One went out 15 times.",
+        "detail": "It also went to a customer who asked to cancel, and to 4 customers who asked why tracking showed only a label.",
+        "section": "reused",
+        "page": 4
+      },
+      {
+        "head": "A return goes through up to four steps before a refund.",
+        "body": "An offer to keep the lamp for 20% back, a photo, a last offer of 40%, then a return the customer pays to post.",
+        "detail": "One paragraph offered 20% to 5 customers and 40% to another. 4 customers with a faulty lamp asked for a refund and no reply mentions one.",
+        "section": "paths",
+        "page": 5
+      },
+      {
+        "head": "The same request ends differently.",
+        "body": "Of 10 customers who asked to cancel, 6 were refused, 3 were refunded and 1 got a reply about delivery.",
+        "detail": "The refusals give two cut-offs: 1 hour after ordering, and once shipped.",
+        "section": "outcomes",
+        "page": 6
+      },
+      {
+        "head": "Next step.",
+        "body": "Four decisions for the owner settle the answers that change.",
+        "detail": "",
+        "section": "next",
+        "page": 7
+      }
+    ]
+  },
+  "sections": {
+    "mix": {
+      "title": "Nearly half of the tickets ask where an order is, and the answer is the same paragraph almost every time",
+      "heading": "What 60 tickets were about",
+      "sub": "Tickets by what the customer asked for first",
+      "bars": [
+        {
+          "id": "wismo",
+          "label": "Where is my order",
+          "n": 26,
+          "share": "43.3"
+        },
+        {
+          "id": "return",
+          "label": "Return for a refund",
+          "n": 12,
+          "share": "20"
+        },
+        {
+          "id": "cancel",
+          "label": "Cancel an order",
+          "n": 10,
+          "share": "16.7"
+        },
+        {
+          "id": "fault",
+          "label": "Faulty item",
+          "n": 7,
+          "share": "11.7"
+        },
+        {
+          "id": "other",
+          "label": "Other",
+          "n": 5,
+          "share": "8.3"
+        }
+      ],
+      "note": "",
+      "facts_heading": "Where the delivery tickets start",
+      "facts_sub": "Counted in what customers and the team wrote",
+      "facts": [
+        {
+          "n": 5,
+          "tickets": [
+            "T-0018",
+            "T-0022",
+            "T-0023",
+            "T-0024",
+            "T-0025"
+          ],
+          "head": "customers were writing for the second time",
+          "body": "Each says an earlier message got no answer.",
+          "quote": "“This is my second email about order” [T-0022]"
+        },
+        {
+          "n": 5,
+          "tickets": [
+            "T-0010",
+            "T-0011",
+            "T-0012",
+            "T-0013",
+            "T-0014"
+          ],
+          "head": "customers say tracking shows only a label",
+          "body": "4 were told the order is on its way. 1 got the reply that explains the first carrier scan.",
+          "quote": "“still only says a label was created” [T-0010]"
+        },
+        {
+          "n": 4,
+          "tickets": [
+            "T-0015",
+            "T-0016",
+            "T-0017",
+            "T-0018"
+          ],
+          "head": "customers quote a delivery time back",
+          "body": "They quote three: next day, 2-3 days and 3-5 days.",
+          "quote": "“your site said delivery takes 3-5 days” [T-0015]"
+        }
+      ],
+      "takeaway": "**These tickets start before support.** The delivery time is on the site and the label status is on the tracking page.",
+      "source_extra": "Ticket type is the customer's first request, read ticket by ticket."
+    },
+    "reused": {
+      "title": "60 of 69 replies are one of 12 paragraphs the team reuses, and one of them went out 15 times",
+      "heading": "The paragraphs used most",
+      "bars": [
+        {
+          "id": "P01",
+          "label": "“Your order is already on its way.” [T-0001]",
+          "n": 15,
+          "tickets": [
+            "T-0001",
+            "T-0002",
+            "T-0003",
+            "T-0004",
+            "T-0005",
+            "T-0006",
+            "T-0007",
+            "T-0008",
+            "T-0009",
+            "T-0010",
+            "T-0011",
+            "T-0012",
+            "T-0013",
+            "T-0018",
+            "T-0048"
+          ],
+          "dark": true,
+          "varying": []
+        },
+        {
+          "id": "P02",
+          "label": "“There has been a short delay in packing because of a backlog after the spring sale.” [T-0015]",
+          "n": 9,
+          "tickets": [
+            "T-0015",
+            "T-0016",
+            "T-0017",
+            "T-0019",
+            "T-0020",
+            "T-0021",
+            "T-0022",
+            "T-0023",
+            "T-0024"
+          ],
+          "dark": true,
+          "varying": []
+        },
+        {
+          "id": "P03",
+          "label": "“Would you be open to keeping the lamp” [T-0027] for 20% or 40% back",
+          "n": 6,
+          "tickets": [
+            "T-0027",
+            "T-0028",
+            "T-0029",
+            "T-0030",
+            "T-0031",
+            "T-0032"
+          ],
+          "dark": false,
+          "varying": [
+            {
+              "kind": "percent",
+              "values": [
+                {
+                  "value": "20%",
+                  "n": 5,
+                  "tickets": [
+                    "T-0027",
+                    "T-0028",
+                    "T-0029",
+                    "T-0030",
+                    "T-0032"
+                  ]
+                },
+                {
+                  "value": "40%",
+                  "n": 1,
+                  "tickets": [
+                    "T-0031"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "P04",
+          "label": "“I am sorry the lamp is not working.” [T-0049]",
+          "n": 5,
+          "tickets": [
+            "T-0049",
+            "T-0050",
+            "T-0051",
+            "T-0052",
+            "T-0053"
+          ],
+          "dark": false,
+          "varying": []
+        },
+        {
+          "id": "P05",
+          "label": "“I am sorry the lamp was not right for you.” [T-0032]",
+          "n": 4,
+          "tickets": [
+            "T-0032",
+            "T-0033",
+            "T-0034",
+            "T-0035"
+          ],
+          "dark": false,
+          "varying": []
+        },
+        {
+          "id": "P06",
+          "label": "“Return postage is not prepaid, so please keep the receipt.” [T-0032]",
+          "n": 4,
+          "tickets": [
+            "T-0032",
+            "T-0034",
+            "T-0036",
+            "T-0037"
+          ],
+          "dark": false,
+          "varying": []
+        },
+        {
+          "id": "P07",
+          "label": "“I am sorry, but we are not able to cancel this order because it has already left our warehouse.” [T-0039]",
+          "n": 4,
+          "tickets": [
+            "T-0039",
+            "T-0040",
+            "T-0041",
+            "T-0042"
+          ],
+          "dark": false,
+          "varying": []
+        },
+        {
+          "id": "P08",
+          "label": "“If you would still prefer to return it, just say so.” [T-0032]",
+          "n": 3,
+          "tickets": [
+            "T-0032",
+            "T-0033",
+            "T-0034"
+          ],
+          "dark": false,
+          "varying": []
+        }
+      ],
+      "sub": "Replies that used each one, shown by a line from it. Dark bars went mostly to the biggest ticket type.",
+      "stats": {
+        "replies_reused": 60,
+        "replies": 69,
+        "paragraphs": 12,
+        "tickets_first_reply_reused": 51,
+        "top_type": "wismo",
+        "top_type_tickets": 26,
+        "top_type_first_reply_reused": 23,
+        "rest_paragraphs": 4,
+        "rest_replies": 10,
+        "rest_min": 2,
+        "rest_max": 3
+      },
+      "note": "The keep-the-lamp paragraph went out with 20% five times and with 40% once.",
+      "mismatch_heading": "Same paragraph, different question",
+      "mismatch_sub": "What the customer wrote and what was sent back",
+      "mismatch": [
+        {
+          "customer": "“Please cancel order” ... “and refund me.” [T-0048]",
+          "team": "The 15-reply paragraph: “Your order is already on its way.” [T-0048] It does not mention the cancellation."
+        },
+        {
+          "customer": "“still only says a label was created” [T-0010]",
+          "team": "The same paragraph. A reply that explains the label exists and went to one customer: “the carrier has not scanned the parcel yet” [T-0014]"
+        },
+        {
+          "customer": "“Please take me off your mailing list.” [T-0058]",
+          "team": "“Thank you so much for your order. Let us know if you need anything else.” [T-0058]"
+        }
+      ],
+      "takeaway": "**The delivery tickets need one lookup and a paragraph that already exists.** An AI agent trained on these replies also learns the three on the right.",
+      "source_extra": "A reply counts as reused when at least 80% of its wording matches a reply in another ticket, after names, dates and numbers are removed."
+    },
+    "paths": {
+      "title": "A return is met with 20% to keep the lamp, then a photo, then 40%. A fault gets a replacement after a video, and no refund.",
+      "paths": [
+        {
+          "heading": "A customer wants to return the lamp",
+          "n": 12,
+          "tickets": [
+            "T-0027",
+            "T-0028",
+            "T-0029",
+            "T-0030",
+            "T-0031",
+            "T-0032",
+            "T-0033",
+            "T-0034",
+            "T-0035",
+            "T-0036",
+            "T-0037",
+            "T-0038"
+          ],
+          "steps": [
+            {
+              "label": "Offer 20% or 40% to keep it",
+              "n": 6,
+              "tickets": [
+                "T-0027",
+                "T-0028",
+                "T-0029",
+                "T-0030",
+                "T-0031",
+                "T-0032"
+              ],
+              "count_label": "",
+              "text": "“Would you be open to keeping the lamp and accepting a 20% partial refund” [T-0027]"
+            },
+            {
+              "label": "Ask for a photo of everything",
+              "n": 4,
+              "tickets": [
+                "T-0032",
+                "T-0033",
+                "T-0034",
+                "T-0035"
+              ],
+              "count_label": "",
+              "text": "“please send us a photo of the lamp with everything that came in the box” [T-0032]"
+            },
+            {
+              "label": "Make \"one last offer\" of 40%",
+              "n": 3,
+              "tickets": [
+                "T-0032",
+                "T-0033",
+                "T-0034"
+              ],
+              "count_label": "",
+              "text": "“we can refund 40% of the order and you keep the lamp” [T-0032]"
+            },
+            {
+              "label": "Return it, customer pays postage",
+              "n": 4,
+              "tickets": [
+                "T-0032",
+                "T-0034",
+                "T-0036",
+                "T-0037"
+              ],
+              "count_label": "",
+              "text": "“Return postage is not prepaid, so please keep the receipt.” [T-0032]"
+            }
+          ],
+          "note": "**The order changes.** 3 customers were asked for the photo with no offer first. 2 were sent the return address in the first reply, with no offer and no photo."
+        },
+        {
+          "heading": "A customer reports a fault",
+          "n": 7,
+          "tickets": [
+            "T-0049",
+            "T-0050",
+            "T-0051",
+            "T-0052",
+            "T-0053",
+            "T-0054",
+            "T-0055"
+          ],
+          "steps": [
+            {
+              "label": "Send the reset steps",
+              "n": 3,
+              "tickets": [
+                "T-0053",
+                "T-0054",
+                "T-0055"
+              ],
+              "count_label": "",
+              "text": "“Please hold the switch down for ten seconds to reset the lamp” [T-0053]"
+            },
+            {
+              "label": "Ask for a video",
+              "n": 5,
+              "tickets": [
+                "T-0049",
+                "T-0050",
+                "T-0051",
+                "T-0052",
+                "T-0053"
+              ],
+              "count_label": "",
+              "text": "“could you share a short video that shows the lamp plugged in” [T-0049]"
+            },
+            {
+              "label": "Video in: a free replacement",
+              "n": 2,
+              "tickets": [
+                "T-0052",
+                "T-0053"
+              ],
+              "count_label": "",
+              "text": "“I can see the lamp is faulty, so I have arranged a free replacement.” [T-0052]"
+            },
+            {
+              "label": "Refund: not mentioned",
+              "n": 4,
+              "tickets": [
+                "T-0049",
+                "T-0050",
+                "T-0051",
+                "T-0053"
+              ],
+              "count_label": "4 asked, 0 offered",
+              "text": "“Can I get a refund?” [T-0049]"
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "takeaway": "**How the team arrives at the decision:** whether the customer still wants to return after each offer, and whether a video shows the fault."
+    },
+    "outcomes": {
+      "title": "10 customers asked to cancel an order and got three different outcomes",
+      "groups": [
+        {
+          "heading": "10 requests to cancel, by what the team did",
+          "n": 10,
+          "outcomes": 3,
+          "segments": [
+            {
+              "label": "Refused",
+              "n": 6,
+              "tickets": [
+                "T-0039",
+                "T-0040",
+                "T-0041",
+                "T-0042",
+                "T-0043",
+                "T-0044"
+              ]
+            },
+            {
+              "label": "Cancelled and refunded",
+              "n": 3,
+              "tickets": [
+                "T-0045",
+                "T-0046",
+                "T-0047"
+              ]
+            },
+            {
+              "label": "Reply was about delivery",
+              "n": 1,
+              "tickets": [
+                "T-0048"
+              ]
+            }
+          ],
+          "reasons": {
+            "heading": "Reason given in the 6 refusals",
+            "words_heading": "In the team's words",
+            "n": 6,
+            "rows": [
+              {
+                "label": "Already shipped",
+                "n": 4,
+                "tickets": [
+                  "T-0039",
+                  "T-0040",
+                  "T-0041",
+                  "T-0042"
+                ],
+                "text": "“because it has already left our warehouse” [T-0039]"
+              },
+              {
+                "label": "1-hour window passed",
+                "n": 2,
+                "tickets": [
+                  "T-0043",
+                  "T-0044"
+                ],
+                "text": "“orders can only be cancelled within 1 hour of being placed” [T-0043]"
+              }
+            ]
+          },
+          "note": "One customer refused under the 1-hour window writes: “I placed the order at 9:10 and wrote to you at 9:30.” [T-0044]"
+        },
+        {
+          "heading": "12 requests to return, by the first reply",
+          "n": 12,
+          "outcomes": 5,
+          "segments": [
+            {
+              "label": "20% to keep it",
+              "n": 5,
+              "tickets": [
+                "T-0027",
+                "T-0028",
+                "T-0029",
+                "T-0030",
+                "T-0032"
+              ]
+            },
+            {
+              "label": "Photo request",
+              "n": 3,
+              "tickets": [
+                "T-0033",
+                "T-0034",
+                "T-0035"
+              ]
+            },
+            {
+              "label": "Return address",
+              "n": 2,
+              "tickets": [
+                "T-0036",
+                "T-0037"
+              ]
+            },
+            {
+              "label": "40% to keep it",
+              "n": 1,
+              "tickets": [
+                "T-0031"
+              ]
+            },
+            {
+              "label": "A question",
+              "n": 1,
+              "tickets": [
+                "T-0038"
+              ]
+            }
+          ],
+          "note": ""
+        }
+      ],
+      "narrow_heading": "",
+      "narrow": [],
+      "takeaway": "**The same request gets between three and five different answers here.** A new hire or an AI agent reading these tickets cannot tell which one is the rule."
+    },
+    "next": {
+      "title": "Four decisions settle the answers that change, and the reused replies can come off the team's desk now",
+      "decisions_heading": "Four decisions for the owner",
+      "decisions_sub": "Each one is answered more than one way in these tickets",
+      "decisions": [
+        {
+          "question": "Until when can an order be cancelled?",
+          "shows": "Replies give two cut-offs: 1 hour after ordering, and once shipped. 6 of 10 requests refused, 3 refunded."
+        },
+        {
+          "question": "Who is offered 20% and who is offered 40%?",
+          "shows": "5 tickets at 20%, 4 at 40%. One paragraph offered 20% five times and 40% once. 4 of 12 return requests got no offer."
+        },
+        {
+          "question": "Does a faulty lamp ever get a refund?",
+          "shows": "4 customers asked. No reply to a fault mentions a refund. 2 got a replacement."
+        },
+        {
+          "question": "What does the team offer when an order is late?",
+          "shows": "10% back in one ticket, a 15% code in another."
+        }
+      ],
+      "boxes": [
+        {
+          "heading": "Ready to hand over",
+          "text": "51 of 60 tickets were first answered with a paragraph the team had already written. 23 of them are delivery tickets."
+        },
+        {
+          "heading": "What this audit covers",
+          "text": "The two decision paths with the most tickets, returns and faults."
+        }
+      ],
+      "source_extra": "Made with the free support-voice skill by Frontline."
+    }
+  },
+  "merged": [],
+  "dropped": [],
+  "counts": {
+    "again": {
+      "n": 5,
+      "tickets": [
+        "T-0018",
+        "T-0022",
+        "T-0023",
+        "T-0024",
+        "T-0025"
+      ]
+    },
+    "label": {
+      "n": 5,
+      "tickets": [
+        "T-0010",
+        "T-0011",
+        "T-0012",
+        "T-0013",
+        "T-0014"
+      ]
+    },
+    "label_told_on_its_way": {
+      "n": 4,
+      "tickets": [
+        "T-0010",
+        "T-0011",
+        "T-0012",
+        "T-0013"
+      ]
+    },
+    "label_explained": {
+      "n": 1,
+      "tickets": [
+        "T-0014"
+      ]
+    },
+    "promise": {
+      "n": 4,
+      "tickets": [
+        "T-0015",
+        "T-0016",
+        "T-0017",
+        "T-0018"
+      ]
+    },
+    "keep_20": {
+      "n": 5,
+      "tickets": [
+        "T-0027",
+        "T-0028",
+        "T-0029",
+        "T-0030",
+        "T-0032"
+      ]
+    },
+    "keep_40": {
+      "n": 4,
+      "tickets": [
+        "T-0031",
+        "T-0032",
+        "T-0033",
+        "T-0034"
+      ]
+    },
+    "keep_any": {
+      "n": 8,
+      "tickets": [
+        "T-0027",
+        "T-0028",
+        "T-0029",
+        "T-0030",
+        "T-0031",
+        "T-0032",
+        "T-0033",
+        "T-0034"
+      ]
+    },
+    "return_no_offer": {
+      "n": 4,
+      "tickets": [
+        "T-0035",
+        "T-0036",
+        "T-0037",
+        "T-0038"
+      ]
+    },
+    "return_photo": {
+      "n": 4,
+      "tickets": [
+        "T-0032",
+        "T-0033",
+        "T-0034",
+        "T-0035"
+      ]
+    },
+    "return_final": {
+      "n": 3,
+      "tickets": [
+        "T-0032",
+        "T-0033",
+        "T-0034"
+      ]
+    },
+    "return_address": {
+      "n": 4,
+      "tickets": [
+        "T-0032",
+        "T-0034",
+        "T-0036",
+        "T-0037"
+      ]
+    },
+    "return_first_offer": {
+      "n": 6,
+      "tickets": [
+        "T-0027",
+        "T-0028",
+        "T-0029",
+        "T-0030",
+        "T-0031",
+        "T-0032"
+      ]
+    },
+    "cancel_shipped": {
+      "n": 4,
+      "tickets": [
+        "T-0039",
+        "T-0040",
+        "T-0041",
+        "T-0042"
+      ]
+    },
+    "cancel_window": {
+      "n": 2,
+      "tickets": [
+        "T-0043",
+        "T-0044"
+      ]
+    },
+    "cancel_refused": {
+      "n": 6,
+      "tickets": [
+        "T-0039",
+        "T-0040",
+        "T-0041",
+        "T-0042",
+        "T-0043",
+        "T-0044"
+      ]
+    },
+    "fault_reset": {
+      "n": 3,
+      "tickets": [
+        "T-0053",
+        "T-0054",
+        "T-0055"
+      ]
+    },
+    "fault_video": {
+      "n": 5,
+      "tickets": [
+        "T-0049",
+        "T-0050",
+        "T-0051",
+        "T-0052",
+        "T-0053"
+      ]
+    },
+    "fault_replaced": {
+      "n": 2,
+      "tickets": [
+        "T-0052",
+        "T-0053"
+      ]
+    },
+    "fault_refund_asked": {
+      "n": 4,
+      "tickets": [
+        "T-0049",
+        "T-0050",
+        "T-0051",
+        "T-0053"
+      ]
+    },
+    "fault_refund_in_reply": {
+      "n": 0,
+      "tickets": []
+    },
+    "late_offer": {
+      "n": 2,
+      "tickets": [
+        "T-0025",
+        "T-0026"
+      ]
+    }
+  },
+  "types": {
+    "labels": {
+      "wismo": "Where is my order",
+      "return": "Return for a refund",
+      "cancel": "Cancel an order",
+      "fault": "Faulty item",
+      "other": "Other"
+    },
+    "of": {
+      "T-0001": "wismo",
+      "T-0002": "wismo",
+      "T-0003": "wismo",
+      "T-0004": "wismo",
+      "T-0005": "wismo",
+      "T-0006": "wismo",
+      "T-0007": "wismo",
+      "T-0008": "wismo",
+      "T-0009": "wismo",
+      "T-0010": "wismo",
+      "T-0011": "wismo",
+      "T-0012": "wismo",
+      "T-0013": "wismo",
+      "T-0014": "wismo",
+      "T-0015": "wismo",
+      "T-0016": "wismo",
+      "T-0017": "wismo",
+      "T-0018": "wismo",
+      "T-0019": "wismo",
+      "T-0020": "wismo",
+      "T-0021": "wismo",
+      "T-0022": "wismo",
+      "T-0023": "wismo",
+      "T-0024": "wismo",
+      "T-0025": "wismo",
+      "T-0026": "wismo",
+      "T-0027": "return",
+      "T-0028": "return",
+      "T-0029": "return",
+      "T-0030": "return",
+      "T-0031": "return",
+      "T-0032": "return",
+      "T-0033": "return",
+      "T-0034": "return",
+      "T-0035": "return",
+      "T-0036": "return",
+      "T-0037": "return",
+      "T-0038": "return",
+      "T-0039": "cancel",
+      "T-0040": "cancel",
+      "T-0041": "cancel",
+      "T-0042": "cancel",
+      "T-0043": "cancel",
+      "T-0044": "cancel",
+      "T-0045": "cancel",
+      "T-0046": "cancel",
+      "T-0047": "cancel",
+      "T-0048": "cancel",
+      "T-0049": "fault",
+      "T-0050": "fault",
+      "T-0051": "fault",
+      "T-0052": "fault",
+      "T-0053": "fault",
+      "T-0054": "fault",
+      "T-0055": "fault",
+      "T-0056": "other",
+      "T-0057": "other",
+      "T-0058": "other",
+      "T-0059": "other",
+      "T-0060": "other"
+    }
+  },
+  "numbers": [
+    "0",
+    "1",
+    "1.7",
+    "2",
+    "3",
+    "3.3",
+    "4",
+    "5",
+    "6",
+    "6.7",
+    "7",
+    "8",
+    "8.3",
+    "9",
+    "10",
+    "11.7",
+    "12",
+    "13.3",
+    "14",
+    "15",
+    "16.7",
+    "20",
+    "23",
+    "25",
+    "26",
+    "30",
+    "40",
+    "43.3",
+    "51",
+    "60",
+    "69",
+    "80",
+    "85",
+    "87",
+    "100",
+    "2026"
+  ]
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Your Store ticket audit</title>
+<style>
+@page{size:13.333in 7.5in;margin:0}
+:root{--green:#0e5c3c;--mid:#29ba74;--ink:#111;--g1:#4d4d4d;--g2:#7f7f7f;--g3:#b3b3b3;--g4:#e6e6e6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a1a1a;font-size:11pt;line-height:1.35}
+.s{width:13.333in;height:7.5in;padding:.55in .6in .5in;position:relative;break-after:page;overflow:hidden;background:#fff}
+.s:last-child{break-after:auto}
+.s::before{content:"";position:absolute;left:0;top:0;width:.16in;height:1.15in;background:var(--green)}
+.t{font-weight:700;color:var(--ink);font-size:21pt;line-height:1.2;letter-spacing:-.01em;max-width:11.4in;margin:0 0 .12in}
+.ex{font-size:8.5pt;font-weight:700;color:var(--green);letter-spacing:.06em;text-transform:uppercase;margin:0 0 .04in}
+.exh{font-size:11pt;font-weight:700;color:#1a1a1a;margin:0 0 .02in}
+.exs{font-size:9pt;color:var(--g2);margin:0 0 .12in}
+.exn{font-weight:400;color:var(--g2);font-size:9pt;margin-left:.08in}
+.foot{position:absolute;left:.6in;right:.6in;bottom:.28in;font-size:7.5pt;color:var(--g2);display:flex;justify-content:space-between;gap:.4in;border-top:.75pt solid var(--g3);padding-top:.07in}
+.foot .src{max-width:10.6in}
+.foot .w{white-space:nowrap}
+.foot .w b,.title .bar b{color:var(--green)}
+.track{position:absolute;top:.22in;left:.6in;right:.6in;font-size:7.5pt;color:var(--g2);display:flex;justify-content:space-between;letter-spacing:.04em}
+.track b{color:var(--green)}
+.title{color:var(--ink);padding:.9in .9in .8in 1.1in}
+.title .k{font-size:10pt;font-weight:700;letter-spacing:.02em;color:var(--green)}
+.title h1{font-weight:700;font-size:38pt;line-height:1.1;letter-spacing:-.02em;margin:1in 0 .25in;max-width:9.6in}
+.title p{font-size:15pt;color:var(--g1);max-width:8.5in;margin:0}
+.title .bar{position:absolute;left:1.1in;bottom:.7in;right:.9in;display:flex;justify-content:space-between;gap:.3in;font-size:9.5pt;color:var(--g2);border-top:.75pt solid var(--g3);padding-top:.12in}
+.es{display:grid;grid-template-columns:.42in 1fr;row-gap:.13in;column-gap:.1in;font-size:11pt}
+.es .n{width:.3in;height:.3in;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.es b{color:var(--green)}
+.es .d{color:var(--g1);font-size:.85em;margin-top:.04in}
+table{width:100%;border-collapse:collapse;font-size:9.4pt}
+th{background:#fff;color:var(--ink);border-bottom:2pt solid var(--green);border-top:.75pt solid var(--g3);text-align:left;font-weight:700;padding:.06in .08in;font-size:8.6pt}
+td{border-bottom:.75pt solid var(--g4);padding:.055in .08in;vertical-align:top}
+tr:nth-child(even) td{background:#fafafa}
+td.c,th.c{text-align:center}
+table.mini{font-size:8.7pt}
+table.mini th{font-size:8.2pt}
+table.mini td{padding:.05in .08in}
+.hbar{display:flex;align-items:center;margin:.07in 0;font-size:9.4pt}
+.hbar .l{flex:none;width:2.3in;color:#1a1a1a;padding-right:.08in;line-height:1.2}
+.hbar .b{flex:none;height:.24in;background:var(--green)}
+.hbar .b.lt{background:var(--mid)}
+.hbar .b.gr{background:var(--g3)}
+.hbar .v{margin-left:.08in;font-weight:700;color:var(--green);white-space:nowrap}
+.wide .hbar{font-size:8.7pt;margin:.062in 0}
+.wide .hbar .l{width:3.25in;padding-right:.1in}
+.wide .hbar .b{height:.2in}
+.stack{display:flex;height:.42in;width:100%;margin:.08in 0 .05in}
+.stack div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:9.5pt;font-weight:700;border-right:2px solid #fff;text-align:center;line-height:1.15}
+.legend{display:flex;gap:.05in .2in;font-size:8.4pt;color:var(--g1);flex-wrap:wrap}
+.legend i{display:inline-block;width:.12in;height:.12in;margin-right:.05in;vertical-align:-1px}
+.cols{display:grid;gap:.45in}
+.box{border-top:3pt solid var(--green);padding-top:.1in}
+.box h4{margin:0 0 .06in;font-size:11.5pt;color:var(--ink)}
+.box p{font-size:9.6pt;color:#333;margin:0}
+.so{background:#f2f2f2;border-left:4pt solid var(--green);padding:.12in .16in;font-size:10.5pt;color:var(--ink)}
+.so b{font-weight:700}
+.kpis{display:grid;gap:.3in}
+.kpi{border-top:3pt solid var(--green);padding-top:.08in}
+.kpi b{display:block;font-weight:700;font-size:26pt;color:var(--green);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+.kpi span{font-size:9.4pt;color:var(--g1)}
+.id{color:var(--g2);font-size:.88em;white-space:nowrap}
+.note{font-size:8.8pt;color:var(--g1);margin:0}
+.mut{color:var(--g2)}
+.fact{display:grid;grid-template-columns:.62in 1fr;column-gap:.1in;border-top:.75pt solid var(--g3);padding:.085in 0 .07in}
+.fact .n{font-weight:700;font-size:23pt;color:var(--green);line-height:1;letter-spacing:-.02em}
+.fact h4{margin:0 0 .025in;font-size:10.4pt;color:var(--ink)}
+.fact p{margin:0;font-size:9pt;color:#333}
+.fact p.q{color:var(--g1);margin-top:.03in;font-size:8.8pt}
+.chev{display:flex;gap:.04in;margin:.06in 0 .07in}
+.chev div{flex:1;background:var(--green);color:#fff;font-weight:700;font-size:9.2pt;padding:.09in .24in .09in .3in;display:flex;align-items:center;min-height:.5in;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%,6% 50%)}
+.chev div:first-child{clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}
+.steps{display:grid;gap:.04in;margin:0 0 .12in}
+.steps>div{padding:0 .2in 0 .1in;font-size:8.6pt;color:#333;line-height:1.3}
+.steps b{display:block;font-size:11.5pt;color:var(--green);margin-bottom:.025in}
+.cta{margin-top:.09in;font-size:12pt;color:var(--ink)}
+.cta b,.cta a{color:var(--green);text-decoration:none}
+</style></head><body>
+<section class="s title" data-page="1">
+<div class="fit">
+<div class="k">Support ticket audit</div>
+<h1>What 60 support tickets uncovered at Your Store</h1>
+<p>What customers write in about, how much of the answering is already written, how the team arrives at its decisions and where the same request gets a different answer.</p>
+</div>
+<div class="bar"><span>Your Store</span><span>60 tickets answered 3 to 14 March 2026, personal data masked</span><span>Made with the support-voice skill by Frontline, <b>frontlinesupport.ai</b></span></div>
+</section>
+
+<section class="s" data-page="2">
+<div class="track"><span>Executive summary</span><b>Your Store</b></div>
+<div class="fit">
+<h2 class="t">Most of Your Store's replies are already written. The requests that cost money get a different answer from one ticket to the next.</h2>
+<div class="kpis" style="grid-template-columns:repeat(4,1fr);margin:.16in 0 .3in">
+<div class="kpi"><b>26 of 60</b><span>tickets ask where an order is</span></div>
+<div class="kpi"><b>60 of 69</b><span>replies are one of 12 paragraphs the team reuses</span></div>
+<div class="kpi"><b>20% or 40%</b><span>of the order offered back if the customer keeps the lamp, in 8 tickets</span></div>
+<div class="kpi"><b>3 outcomes</b><span>for 10 requests to cancel an order</span></div>
+</div>
+<div class="es">
+<div class="n">1</div><div><b>Nearly half the queue is one question.</b> 26 of 60 tickets ask where an order is. 4 customers quote a delivery time back, and they quote three different ones.<div class="d">5 customers were writing for the second time. Page 3</div></div>
+<div class="n">2</div><div><b>Most replies are already written.</b> 60 of 69 replies are a paragraph the team reuses. One went out 15 times.<div class="d">It also went to a customer who asked to cancel, and to 4 customers who asked why tracking showed only a label. Page 4</div></div>
+<div class="n">3</div><div><b>A return goes through up to four steps before a refund.</b> An offer to keep the lamp for 20% back, a photo, a last offer of 40%, then a return the customer pays to post.<div class="d">One paragraph offered 20% to 5 customers and 40% to another. 4 customers with a faulty lamp asked for a refund and no reply mentions one. Page 5</div></div>
+<div class="n">4</div><div><b>The same request ends differently.</b> Of 10 customers who asked to cancel, 6 were refused, 3 were refunded and 1 got a reply about delivery.<div class="d">The refusals give two cut-offs: 1 hour after ordering, and once shipped. Page 6</div></div>
+<div class="n">5</div><div><b>Next step.</b> Four decisions for the owner settle the answers that change.<div class="d">Page 7</div></div>
+</div>
+</div>
+<div class="foot"><span class="src">Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;2</span></div>
+</section>
+
+<section class="s" data-page="3">
+<div class="track"><span>1. What customers write in about</span><b>Your Store</b></div>
+<div class="fit">
+<h2 class="t">Nearly half of the tickets ask where an order is, and the answer is the same paragraph almost every time</h2>
+<div class="cols" style="grid-template-columns:1fr 1.12fr;margin-top:.14in"><div><p class="ex">Exhibit 1</p>
+<p class="exh">What 60 tickets were about</p><p class="exs">Tickets by what the customer asked for first</p>
+<div data-sort="desc"><div class="hbar" data-n="26"><span class="l">Where is my order</span><span class="b " style="width:2.35in"></span><span class="v">26 &nbsp;(43.3%)</span></div><div class="hbar" data-n="12"><span class="l">Return for a refund</span><span class="b gr" style="width:1.08in"></span><span class="v">12 &nbsp;(20%)</span></div><div class="hbar" data-n="10"><span class="l">Cancel an order</span><span class="b gr" style="width:0.90in"></span><span class="v">10 &nbsp;(16.7%)</span></div><div class="hbar" data-n="7"><span class="l">Faulty item</span><span class="b gr" style="width:0.63in"></span><span class="v">7 &nbsp;(11.7%)</span></div><div class="hbar" data-n="5" data-other="1"><span class="l">Other</span><span class="b gr" style="width:0.45in"></span><span class="v">5 &nbsp;(8.3%)</span></div></div></div><div><p class="ex">Exhibit 2</p>
+<p class="exh">Where the delivery tickets start</p><p class="exs">Counted in what customers and the team wrote</p>
+<div data-sort="desc">
+<div class="fact" data-n="5"><div class="n">5</div><div><h4>customers were writing for the second time</h4><p>Each says an earlier message got no answer.</p><p class="q">“This is my second email about order” <span class="id">T-0022</span></p></div></div>
+<div class="fact" data-n="5"><div class="n">5</div><div><h4>customers say tracking shows only a label</h4><p>4 were told the order is on its way. 1 got the reply that explains the first carrier scan.</p><p class="q">“still only says a label was created” <span class="id">T-0010</span></p></div></div>
+<div class="fact" data-n="4"><div class="n">4</div><div><h4>customers quote a delivery time back</h4><p>They quote three: next day, 2-3 days and 3-5 days.</p><p class="q">“your site said delivery takes 3-5 days” <span class="id">T-0015</span></p></div></div>
+</div></div></div>
+<div class="so" style="margin-top:.16in"><b>These tickets start before support.</b> The delivery time is on the site and the label status is on the tracking page.</div>
+</div>
+<div class="foot"><span class="src">Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact. Ticket type is the customer's first request, read ticket by ticket.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;3</span></div>
+</section>
+
+<section class="s" data-page="4">
+<div class="track"><span>2. What is already written</span><b>Your Store</b></div>
+<div class="fit">
+<h2 class="t">60 of 69 replies are one of 12 paragraphs the team reuses, and one of them went out 15 times</h2>
+<div class="cols" style="grid-template-columns:1fr 1fr;gap:.4in;margin-top:.12in"><div><p class="ex">Exhibit 3</p>
+<p class="exh">The paragraphs used most</p><p class="exs">Replies that used each one, shown by a line from it. Dark bars went mostly to the biggest ticket type.</p>
+<div data-sort="desc" class="wide"><div class="hbar" data-n="15"><span class="l">“Your order is already on its way.”</span><span class="b " style="width:2.05in"></span><span class="v">15</span></div><div class="hbar" data-n="9"><span class="l">“There has been a short delay in packing because of a backlog after the spring sale.”</span><span class="b " style="width:1.23in"></span><span class="v">9</span></div><div class="hbar" data-n="6"><span class="l">“Would you be open to keeping the lamp” for 20% or 40% back</span><span class="b lt" style="width:0.82in"></span><span class="v">6</span></div><div class="hbar" data-n="5"><span class="l">“I am sorry the lamp is not working.”</span><span class="b lt" style="width:0.68in"></span><span class="v">5</span></div><div class="hbar" data-n="4"><span class="l">“I am sorry the lamp was not right for you.”</span><span class="b lt" style="width:0.55in"></span><span class="v">4</span></div><div class="hbar" data-n="4"><span class="l">“Return postage is not prepaid, so please keep the receipt.”</span><span class="b lt" style="width:0.55in"></span><span class="v">4</span></div><div class="hbar" data-n="4"><span class="l">“I am sorry, but we are not able to cancel this order because it has already left our warehouse.”</span><span class="b lt" style="width:0.55in"></span><span class="v">4</span></div><div class="hbar" data-n="3"><span class="l">“If you would still prefer to return it, just say so.”</span><span class="b lt" style="width:0.41in"></span><span class="v">3</span></div></div>
+<p class="note" style="margin-top:.1in">4 more paragraphs were each used 2 or 3 times (10 replies). The keep-the-lamp paragraph went out with 20% five times and with 40% once.</p></div><div><p class="ex">Exhibit 4</p>
+<p class="exh">Same paragraph, different question</p><p class="exs">What the customer wrote and what was sent back</p>
+<table><tr><th style="width:44%">The customer wrote</th><th>The team sent</th></tr>
+<tr><td>“Please cancel order” ... “and refund me.” <span class="id">T-0048</span></td><td>The 15-reply paragraph: “Your order is already on its way.” <span class="id">T-0048</span> It does not mention the cancellation.</td></tr>
+<tr><td>“still only says a label was created” <span class="id">T-0010</span></td><td>The same paragraph. A reply that explains the label exists and went to one customer: “the carrier has not scanned the parcel yet” <span class="id">T-0014</span></td></tr>
+<tr><td>“Please take me off your mailing list.” <span class="id">T-0058</span></td><td>“Thank you so much for your order. Let us know if you need anything else.” <span class="id">T-0058</span></td></tr>
+</table></div></div>
+<div class="so" style="margin-top:.2in"><b>The delivery tickets need one lookup and a paragraph that already exists.</b> An AI agent trained on these replies also learns the three on the right.</div>
+</div>
+<div class="foot"><span class="src">Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact. A reply counts as reused when at least 80% of its wording matches a reply in another ticket, after names, dates and numbers are removed.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;4</span></div>
+</section>
+
+<section class="s" data-page="5">
+<div class="track"><span>3. How the team decides</span><b>Your Store</b></div>
+<div class="fit">
+<h2 class="t">A return is met with 20% to keep the lamp, then a photo, then 40%. A fault gets a replacement after a video, and no refund.</h2>
+<div style="height:.1in"></div>
+<p class="ex">Exhibit 5</p>
+<p class="exh">A customer wants to return the lamp <span class="exn">12 tickets. The number under each step is the tickets where it appears.</span></p>
+<div class="chev">
+<div>1. Offer 20% or 40% to keep it</div>
+<div>2. Ask for a photo of everything</div>
+<div>3. Make "one last offer" of 40%</div>
+<div>4. Return it, customer pays postage</div>
+</div>
+<div class="steps" style="grid-template-columns:repeat(4,1fr)">
+<div><b>6 tickets</b>“Would you be open to keeping the lamp and accepting a 20% partial refund” <span class="id">T-0027</span></div>
+<div><b>4 tickets</b>“please send us a photo of the lamp with everything that came in the box” <span class="id">T-0032</span></div>
+<div><b>3 tickets</b>“we can refund 40% of the order and you keep the lamp” <span class="id">T-0032</span></div>
+<div><b>4 tickets</b>“Return postage is not prepaid, so please keep the receipt.” <span class="id">T-0032</span></div>
+</div>
+<p class="note" style="margin:-.04in 0 .16in"><b>The order changes.</b> 3 customers were asked for the photo with no offer first. 2 were sent the return address in the first reply, with no offer and no photo.</p>
+<p class="ex">Exhibit 6</p>
+<p class="exh">A customer reports a fault <span class="exn">7 tickets</span></p>
+<div class="chev">
+<div>1. Send the reset steps</div>
+<div>2. Ask for a video</div>
+<div>3. Video in: a free replacement</div>
+<div>4. Refund: not mentioned</div>
+</div>
+<div class="steps" style="grid-template-columns:repeat(4,1fr)">
+<div><b>3 tickets</b>“Please hold the switch down for ten seconds to reset the lamp” <span class="id">T-0053</span></div>
+<div><b>5 tickets</b>“could you share a short video that shows the lamp plugged in” <span class="id">T-0049</span></div>
+<div><b>2 tickets</b>“I can see the lamp is faulty, so I have arranged a free replacement.” <span class="id">T-0052</span></div>
+<div><b>4 asked, 0 offered</b>“Can I get a refund?” <span class="id">T-0049</span></div>
+</div>
+<div class="so" style="margin-top:.02in"><b>How the team arrives at the decision:</b> whether the customer still wants to return after each offer, and whether a video shows the fault.</div>
+</div>
+<div class="foot"><span class="src">Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;5</span></div>
+</section>
+
+<section class="s" data-page="6">
+<div class="track"><span>4. Where the answer changes</span><b>Your Store</b></div>
+<div class="fit" style="zoom:1.06">
+<h2 class="t">10 customers asked to cancel an order and got three different outcomes</h2>
+<div class="cols" style="grid-template-columns:1fr 1fr;gap:.42in;margin-top:.1in"><div><p class="ex">Exhibit 7</p>
+<p class="exh">10 requests to cancel, by what the team did</p>
+<div class="stack" data-sort="desc" style="width:5.80in">
+<div data-n="6" style="width:3.480in;background:#0e5c3c;color:#fff">6</div>
+<div data-n="3" style="width:1.740in;background:#29ba74;color:#fff">3</div>
+<div data-n="1" style="width:0.580in;background:#9ad2b0;color:#111">1</div>
+</div>
+<div class="legend" style="max-width:5.80in"><span><i style="background:#0e5c3c"></i>Refused 6</span><span><i style="background:#29ba74"></i>Cancelled and refunded 3</span><span><i style="background:#9ad2b0"></i>Reply was about delivery 1</span></div>
+<table class="mini" data-sort="desc" style="margin-top:.12in"><tr><th style="width:38%">Reason given in the 6 refusals</th><th class="c" style="width:11%">Tickets</th><th>In the team's words</th></tr>
+<tr data-n="4"><td>Already shipped</td><td class="c">4</td><td>“because it has already left our warehouse” <span class="id">T-0039</span></td></tr>
+<tr data-n="2"><td>1-hour window passed</td><td class="c">2</td><td>“orders can only be cancelled within 1 hour of being placed” <span class="id">T-0043</span></td></tr>
+</table>
+<p class="note" style="margin:.07in 0 .14in">One customer refused under the 1-hour window writes: “I placed the order at 9:10 and wrote to you at 9:30.” <span class="id">T-0044</span></p></div><div><p class="ex">Exhibit 8</p>
+<p class="exh">12 requests to return, by the first reply</p>
+<div class="stack" data-sort="desc" style="width:5.80in">
+<div data-n="5" style="width:2.417in;background:#0e5c3c;color:#fff">5</div>
+<div data-n="3" style="width:1.450in;background:#29ba74;color:#fff">3</div>
+<div data-n="2" style="width:0.967in;background:#9ad2b0;color:#111">2</div>
+<div data-n="1" style="width:0.483in;background:#4d4d4d;color:#fff">1</div>
+<div data-n="1" style="width:0.483in;background:#8c8c8c;color:#fff">1</div>
+</div>
+<div class="legend" style="max-width:5.80in"><span><i style="background:#0e5c3c"></i>20% to keep it 5</span><span><i style="background:#29ba74"></i>Photo request 3</span><span><i style="background:#9ad2b0"></i>Return address 2</span><span><i style="background:#4d4d4d"></i>40% to keep it 1</span><span><i style="background:#8c8c8c"></i>A question 1</span></div>
+<div style="height:.14in"></div></div></div><div class="so" style="margin-top:.22in"><b>The same request gets between three and five different answers here.</b> A new hire or an AI agent reading these tickets cannot tell which one is the rule.</div>
+</div>
+<div class="foot"><span class="src">Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;6</span></div>
+</section>
+
+<section class="s" data-page="7">
+<div class="track"><span>What to do with this</span><b>Your Store</b></div>
+<div class="fit">
+<h2 class="t">Four decisions settle the answers that change, and the reused replies can come off the team's desk now</h2>
+<div class="cols" style="grid-template-columns:1.28fr 1fr;margin-top:.14in"><div><p class="ex">Exhibit 9</p>
+<p class="exh">Four decisions for the owner</p><p class="exs">Each one is answered more than one way in these tickets</p>
+<table><tr><th style="width:4%"></th><th style="width:40%">Decide once</th><th>What the tickets show today</th></tr>
+<tr><td><b>1</b></td><td><b>Until when can an order be cancelled?</b></td><td>Replies give two cut-offs: 1 hour after ordering, and once shipped. 6 of 10 requests refused, 3 refunded.</td></tr>
+<tr><td><b>2</b></td><td><b>Who is offered 20% and who is offered 40%?</b></td><td>5 tickets at 20%, 4 at 40%. One paragraph offered 20% five times and 40% once. 4 of 12 return requests got no offer.</td></tr>
+<tr><td><b>3</b></td><td><b>Does a faulty lamp ever get a refund?</b></td><td>4 customers asked. No reply to a fault mentions a refund. 2 got a replacement.</td></tr>
+<tr><td><b>4</b></td><td><b>What does the team offer when an order is late?</b></td><td>10% back in one ticket, a 15% code in another.</td></tr>
+</table></div><div><div class="box"><h4>Ready to hand over</h4><p>51 of 60 tickets were first answered with a paragraph the team had already written. 23 of them are delivery tickets.</p></div>
+<div class="box" style="margin-top:.2in"><h4>What this audit covers</h4><p>The two decision paths with the most tickets, returns and faults.</p></div>
+<div class="so" style="margin-top:.26in"><b>Frontline can run this queue for you.</b> Frontline turns a brand's tickets into the rules an AI agent follows, connects it to the order data and answers the queue. Your team only gets the escalations.<div class="cta">Book a 20-minute call: <b><a href="https://cal.com/ferraz/introcall">cal.com/ferraz/introcall</a></b><br><a href="https://frontlinesupport.ai">frontlinesupport.ai</a></div></div></div></div>
+</div>
+<div class="foot"><span class="src">Source: 60 Your Store support tickets answered 3 to 14 March 2026, with 69 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact. Made with the free support-voice skill by Frontline.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;7</span></div>
+</section>
+</body></html>

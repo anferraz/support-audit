@@ -1,0 +1,15 @@
+{
+  "business": "Business name",
+  "macros": [
+    {
+      "id": "wismo",
+      "type": "wismo",
+      "title": "Where is my order",
+      "tickets": 14,
+      "replies": 14,
+      "source_refs": ["T-0008", "T-0028"],
+      "body": "Hi {customer_first_name},\n\nThanks for getting in touch. I've checked your order and it's on its way. Standard delivery takes [CONFIRM: delivery time].\n\nHere's your tracking link: {tracking_url}\n\nJust reply here if it hasn't arrived by then.\n\nBest,\n{agent_first_name}",
+      "confirm": ["[CONFIRM: delivery time]"]
+    }
+  ]
+}

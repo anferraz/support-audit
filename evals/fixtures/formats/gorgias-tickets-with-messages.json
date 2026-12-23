@@ -1,0 +1,822 @@
+[
+ {
+  "id": 418200,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Return request",
+  "created_datetime": "2026-11-01T08:00:00+00:00",
+  "customer": {
+   "id": 5457,
+   "email": "yuki.trevelyan17@mail.example",
+   "name": "Yuki Trevelyan"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "maya@team.example",
+   "name": "Maya Okafor"
+  },
+  "tags": [
+   {
+    "name": "return-refund"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900001,
+    "ticket_id": 418200,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Return request",
+    "body_text": "Hi, the Kelp Cleanser isn't right for my skin and I'd like to return it. Order #SM48000. What do I need to do?\n\nThanks,\nYuki",
+    "body_html": "<div>Hi, the Kelp Cleanser isn't right for my skin and I'd like to return it. Order #SM48000. What do I need to do?</div><div>Thanks,<br>Yuki</div>",
+    "stripped_text": "Hi, the Kelp Cleanser isn't right for my skin and I'd like to return it. Order #SM48000. What do I need to do?\n\nThanks,\nYuki",
+    "sender": {
+     "id": 5457,
+     "email": "yuki.trevelyan17@mail.example",
+     "name": "Yuki Trevelyan",
+     "firstname": "Yuki",
+     "lastname": "Trevelyan"
+    },
+    "created_datetime": "2026-11-01T08:00:00+00:00"
+   },
+   {
+    "id": 900002,
+    "ticket_id": 418200,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Return request",
+    "body_text": "Hi Yuki,\n\nNo problem at all. You can return anything within 30 days of delivery, opened or not.\n\nI've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you and you'll see the refund back on your card within 5 business days.\n\nLet me know if you need anything else.\n\nBest,\nMaya",
+    "body_html": "<div>Hi Yuki,</div><div>No problem at all. You can return anything within 30 days of delivery, opened or not.</div><div>I've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you and you'll see the refund back on your card within 5 business days.</div><div>Let me know if you need anything else.</div><div>Best,<br>Maya</div>",
+    "stripped_text": "Hi Yuki,\n\nNo problem at all. You can return anything within 30 days of delivery, opened or not.\n\nI've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you and you'll see the refund back on your card within 5 business days.\n\nLet me know if you need anything else.\n\nBest,\nMaya",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-01T08:00:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418213,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Cancel my subscription",
+  "created_datetime": "2026-11-04T09:07:00+00:00",
+  "customer": {
+   "id": 5470,
+   "email": "rosalind.haddad18@mail.example",
+   "name": "Rosalind Haddad"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "priya@team.example",
+   "name": "Priya Nair"
+  },
+  "tags": [
+   {
+    "name": "cancel-subscription"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900003,
+    "ticket_id": 418213,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Cancel my subscription",
+    "body_text": "Please cancel my subscription for the Sea Fennel Serum. I have too much at home. Account email rosalind.haddad18@mail.example.\n\nRosalind",
+    "body_html": "<div>Please cancel my subscription for the Sea Fennel Serum. I have too much at home. Account email rosalind.haddad18@mail.example.</div><div>Rosalind</div>",
+    "stripped_text": "Please cancel my subscription for the Sea Fennel Serum. I have too much at home. Account email rosalind.haddad18@mail.example.\n\nRosalind",
+    "sender": {
+     "id": 5470,
+     "email": "rosalind.haddad18@mail.example",
+     "name": "Rosalind Haddad",
+     "firstname": "Rosalind",
+     "lastname": "Haddad"
+    },
+    "created_datetime": "2026-11-04T09:07:00+00:00"
+   },
+   {
+    "id": 900004,
+    "ticket_id": 418213,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Cancel my subscription",
+    "body_text": "Hi Rosalind,\n\nI've cancelled your subscription today, so there won't be any more charges.\n\nThanks for being with us. Let me know if I can help with anything else.\n\nBest,\nPriya",
+    "body_html": "<div>Hi Rosalind,</div><div>I've cancelled your subscription today, so there won't be any more charges.</div><div>Thanks for being with us. Let me know if I can help with anything else.</div><div>Best,<br>Priya</div>",
+    "stripped_text": "Hi Rosalind,\n\nI've cancelled your subscription today, so there won't be any more charges.\n\nThanks for being with us. Let me know if I can help with anything else.\n\nBest,\nPriya",
+    "sender": {
+     "id": 70,
+     "email": "priya@team.example",
+     "name": "Priya Nair",
+     "firstname": "Priya",
+     "lastname": "Nair"
+    },
+    "created_datetime": "2026-11-04T09:07:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418226,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Where is my order?",
+  "created_datetime": "2026-11-07T10:14:00+00:00",
+  "customer": {
+   "id": 5483,
+   "email": "emeka.solberg19@mail.example",
+   "name": "Emeka Solberg"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "maya@team.example",
+   "name": "Maya Okafor"
+  },
+  "tags": [
+   {
+    "name": "wismo"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900005,
+    "ticket_id": 418226,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Where is my order?",
+    "body_text": "Hi, I ordered the Tidewater Moisturiser on the 2nd and it still hasn't arrived. My order number is #SM48074. Can you tell me where it is?\n\nThanks,\nEmeka Solberg",
+    "body_html": "<div>Hi, I ordered the Tidewater Moisturiser on the 2nd and it still hasn't arrived. My order number is #SM48074. Can you tell me where it is?</div><div>Thanks,<br>Emeka Solberg</div>",
+    "stripped_text": "Hi, I ordered the Tidewater Moisturiser on the 2nd and it still hasn't arrived. My order number is #SM48074. Can you tell me where it is?\n\nThanks,\nEmeka Solberg",
+    "sender": {
+     "id": 5483,
+     "email": "emeka.solberg19@mail.example",
+     "name": "Emeka Solberg",
+     "firstname": "Emeka",
+     "lastname": "Solberg"
+    },
+    "created_datetime": "2026-11-07T10:14:00+00:00"
+   },
+   {
+    "id": 900006,
+    "ticket_id": 418226,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Where is my order?",
+    "body_text": "Hi Emeka,\n\nThanks for getting in touch. I've checked order #SM48074 and it left our studio on Monday. Standard delivery takes 3-5 business days, so it should be with you by Friday.\n\nHere's your tracking link: https://track.courier.example/t/20565826\n\nIf it hasn't arrived by then, just reply to this email and I'll send a replacement.\n\nBest,\nMaya",
+    "body_html": "<div>Hi Emeka,</div><div>Thanks for getting in touch. I've checked order #SM48074 and it left our studio on Monday. Standard delivery takes 3-5 business days, so it should be with you by Friday.</div><div>Here's your tracking link: https://track.courier.example/t/20565826</div><div>If it hasn't arrived by then, just reply to this email and I'll send a replacement.</div><div>Best,<br>Maya</div>",
+    "stripped_text": "Hi Emeka,\n\nThanks for getting in touch. I've checked order #SM48074 and it left our studio on Monday. Standard delivery takes 3-5 business days, so it should be with you by Friday.\n\nHere's your tracking link: https://track.courier.example/t/20565826\n\nIf it hasn't arrived by then, just reply to this email and I'll send a replacement.\n\nBest,\nMaya",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-07T10:14:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418239,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Arrived broken",
+  "created_datetime": "2026-11-10T11:21:00+00:00",
+  "customer": {
+   "id": 5496,
+   "email": "carys.gallagher20@mail.example",
+   "name": "Carys Gallagher"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "tom@team.example",
+   "name": "Tom Hale"
+  },
+  "tags": [
+   {
+    "name": "damaged-or-wrong"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900007,
+    "ticket_id": 418239,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Arrived broken",
+    "body_text": "My Samphire Eye Balm arrived cracked and it has leaked all over the box. Order #SM48111. Photos attached.\n\nCarys Gallagher\n555-0163",
+    "body_html": "<div>My Samphire Eye Balm arrived cracked and it has leaked all over the box. Order #SM48111. Photos attached.</div><div>Carys Gallagher<br>555-0163</div>",
+    "stripped_text": "My Samphire Eye Balm arrived cracked and it has leaked all over the box. Order #SM48111. Photos attached.\n\nCarys Gallagher\n555-0163",
+    "sender": {
+     "id": 5496,
+     "email": "carys.gallagher20@mail.example",
+     "name": "Carys Gallagher",
+     "firstname": "Carys",
+     "lastname": "Gallagher"
+    },
+    "created_datetime": "2026-11-10T11:21:00+00:00"
+   },
+   {
+    "id": 900008,
+    "ticket_id": 418239,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Arrived broken",
+    "body_text": "Hello Carys,\n\nThank you for reaching out. We apologize for any inconvenience caused by the damaged item. We are sorry for the trouble.\n\nKindly return the item to us so that we may inspect it. Once received, a replacement will be dispatched. Please be advised that this can take 5-7 business days.\n\nKind regards,\nTom\nSupport Team",
+    "body_html": "<div>Hello Carys,</div><div>Thank you for reaching out. We apologize for any inconvenience caused by the damaged item. We are sorry for the trouble.</div><div>Kindly return the item to us so that we may inspect it. Once received, a replacement will be dispatched. Please be advised that this can take 5-7 business days.</div><div>Kind regards,<br>Tom<br>Support Team</div>",
+    "stripped_text": "Hello Carys,\n\nThank you for reaching out. We apologize for any inconvenience caused by the damaged item. We are sorry for the trouble.\n\nKindly return the item to us so that we may inspect it. Once received, a replacement will be dispatched. Please be advised that this can take 5-7 business days.\n\nKind regards,\nTom\nSupport Team",
+    "sender": {
+     "id": 70,
+     "email": "tom@team.example",
+     "name": "Tom Hale",
+     "firstname": "Tom",
+     "lastname": "Hale"
+    },
+    "created_datetime": "2026-11-10T11:21:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418252,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Order not arrived",
+  "created_datetime": "2026-11-13T12:28:00+00:00",
+  "customer": {
+   "id": 5509,
+   "email": "mateo.crowhurst21@mail.example",
+   "name": "Mateo Crowhurst"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "maya@team.example",
+   "name": "Maya Okafor"
+  },
+  "tags": [
+   {
+    "name": "wismo"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900009,
+    "ticket_id": 418252,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Order not arrived",
+    "body_text": "Where is my order #SM48148? The tracking number 1Z999AA120567652 hasn't updated in five days. Please call me on (617) 555-0109 if that's easier.\n\nMateo",
+    "body_html": "<div>Where is my order #SM48148? The tracking number 1Z999AA120567652 hasn't updated in five days. Please call me on (617) 555-0109 if that's easier.</div><div>Mateo</div>",
+    "stripped_text": "Where is my order #SM48148? The tracking number 1Z999AA120567652 hasn't updated in five days. Please call me on (617) 555-0109 if that's easier.\n\nMateo",
+    "sender": {
+     "id": 5509,
+     "email": "mateo.crowhurst21@mail.example",
+     "name": "Mateo Crowhurst",
+     "firstname": "Mateo",
+     "lastname": "Crowhurst"
+    },
+    "created_datetime": "2026-11-13T12:28:00+00:00"
+   },
+   {
+    "id": 900010,
+    "ticket_id": 418252,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": false,
+    "subject": "Order not arrived",
+    "body_text": "Checked with the warehouse. Mateo Crowhurst confirmed by phone on (617) 555-0109.",
+    "body_html": "<div>Checked with the warehouse. Mateo Crowhurst confirmed by phone on (617) 555-0109.</div>",
+    "stripped_text": "Checked with the warehouse. Mateo Crowhurst confirmed by phone on (617) 555-0109.",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-13T12:28:01+00:00"
+   },
+   {
+    "id": 900011,
+    "ticket_id": 418252,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Order not arrived",
+    "body_text": "Hi Mateo,\n\nI'm sorry your order is taking longer than it should. I've looked at the tracking and the parcel is with the courier now. Delivery usually takes 3-5 business days from dispatch.\n\nI'll check on it again on Thursday. If it still hasn't moved, I'll send a new one the same day.\n\nLet me know if anything else comes up.\n\nBest,\nMaya",
+    "body_html": "<div>Hi Mateo,</div><div>I'm sorry your order is taking longer than it should. I've looked at the tracking and the parcel is with the courier now. Delivery usually takes 3-5 business days from dispatch.</div><div>I'll check on it again on Thursday. If it still hasn't moved, I'll send a new one the same day.</div><div>Let me know if anything else comes up.</div><div>Best,<br>Maya</div>",
+    "stripped_text": "Hi Mateo,\n\nI'm sorry your order is taking longer than it should. I've looked at the tracking and the parcel is with the courier now. Delivery usually takes 3-5 business days from dispatch.\n\nI'll check on it again on Thursday. If it still hasn't moved, I'll send a new one the same day.\n\nLet me know if anything else comes up.\n\nBest,\nMaya",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-13T12:28:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418265,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Change delivery address",
+  "created_datetime": "2026-11-16T13:35:00+00:00",
+  "customer": {
+   "id": 5522,
+   "email": "ingrid.okonkwo22@mail.example",
+   "name": "Ingrid Okonkwo"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "priya@team.example",
+   "name": "Priya Nair"
+  },
+  "tags": [
+   {
+    "name": "order-change"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900012,
+    "ticket_id": 418265,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Change delivery address",
+    "body_text": "I put the wrong address on order #SM48185. It should go to 47 Mill Court, Portland, OR 97214. Can you change it?\n\nIngrid",
+    "body_html": "<div>I put the wrong address on order #SM48185. It should go to 47 Mill Court, Portland, OR 97214. Can you change it?</div><div>Ingrid</div>",
+    "stripped_text": "I put the wrong address on order #SM48185. It should go to 47 Mill Court, Portland, OR 97214. Can you change it?\n\nIngrid",
+    "sender": {
+     "id": 5522,
+     "email": "ingrid.okonkwo22@mail.example",
+     "name": "Ingrid Okonkwo",
+     "firstname": "Ingrid",
+     "lastname": "Okonkwo"
+    },
+    "created_datetime": "2026-11-16T13:35:00+00:00"
+   },
+   {
+    "id": 900013,
+    "ticket_id": 418265,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Change delivery address",
+    "body_text": "Hi Ingrid,\n\nThanks for letting me know so quickly. I've corrected the address and your order will ship today.\n\nJust reply here if you spot anything else.\n\nBest,\nPriya",
+    "body_html": "<div>Hi Ingrid,</div><div>Thanks for letting me know so quickly. I've corrected the address and your order will ship today.</div><div>Just reply here if you spot anything else.</div><div>Best,<br>Priya</div>",
+    "stripped_text": "Hi Ingrid,\n\nThanks for letting me know so quickly. I've corrected the address and your order will ship today.\n\nJust reply here if you spot anything else.\n\nBest,\nPriya",
+    "sender": {
+     "id": 70,
+     "email": "priya@team.example",
+     "name": "Priya Nair",
+     "firstname": "Priya",
+     "lastname": "Nair"
+    },
+    "created_datetime": "2026-11-16T13:35:01+00:00"
+   },
+   {
+    "id": 900014,
+    "ticket_id": 418265,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Change delivery address",
+    "body_text": "Thank you Priya, that's great.\n\nIngrid",
+    "body_html": "<div>Thank you Priya, that's great.</div><div>Ingrid</div>",
+    "stripped_text": "Thank you Priya, that's great.\n\nIngrid",
+    "sender": {
+     "id": 5522,
+     "email": "ingrid.okonkwo22@mail.example",
+     "name": "Ingrid Okonkwo",
+     "firstname": "Ingrid",
+     "lastname": "Okonkwo"
+    },
+    "created_datetime": "2026-11-16T13:35:02+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418278,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Tracking not updating",
+  "created_datetime": "2026-11-19T14:42:00+00:00",
+  "customer": {
+   "id": 5535,
+   "email": "declan.beaumont23@mail.example",
+   "name": "Declan Beaumont"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "tom@team.example",
+   "name": "Tom Hale"
+  },
+  "tags": [
+   {
+    "name": "wismo"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900015,
+    "ticket_id": 418278,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Tracking not updating",
+    "body_text": "Hello, my parcel says delivered but nothing is here. Order #SM48222, shipped to 54 Tannery Row, Asheville, NC 28801. Can you check?\n\nDeclan Beaumont",
+    "body_html": "<div>Hello, my parcel says delivered but nothing is here. Order #SM48222, shipped to 54 Tannery Row, Asheville, NC 28801. Can you check?</div><div>Declan Beaumont</div>",
+    "stripped_text": "Hello, my parcel says delivered but nothing is here. Order #SM48222, shipped to 54 Tannery Row, Asheville, NC 28801. Can you check?\n\nDeclan Beaumont",
+    "sender": {
+     "id": 5535,
+     "email": "declan.beaumont23@mail.example",
+     "name": "Declan Beaumont",
+     "firstname": "Declan",
+     "lastname": "Beaumont"
+    },
+    "created_datetime": "2026-11-19T14:42:00+00:00"
+   },
+   {
+    "id": 900016,
+    "ticket_id": 418278,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Tracking not updating",
+    "body_text": "Hello Declan,\n\nThank you for reaching out. Your order has been dispatched and is in transit. Please be advised that delivery takes 5-7 business days.\n\nYou can track the parcel here: https://track.courier.example/t/20569478\n\nPlease do not hesitate to contact us if you require further assistance.\n\nKind regards,\nTom\nSupport Team",
+    "body_html": "<div>Hello Declan,</div><div>Thank you for reaching out. Your order has been dispatched and is in transit. Please be advised that delivery takes 5-7 business days.</div><div>You can track the parcel here: https://track.courier.example/t/20569478</div><div>Please do not hesitate to contact us if you require further assistance.</div><div>Kind regards,<br>Tom<br>Support Team</div>",
+    "stripped_text": "Hello Declan,\n\nThank you for reaching out. Your order has been dispatched and is in transit. Please be advised that delivery takes 5-7 business days.\n\nYou can track the parcel here: https://track.courier.example/t/20569478\n\nPlease do not hesitate to contact us if you require further assistance.\n\nKind regards,\nTom\nSupport Team",
+    "sender": {
+     "id": 70,
+     "email": "tom@team.example",
+     "name": "Tom Hale",
+     "firstname": "Tom",
+     "lastname": "Hale"
+    },
+    "created_datetime": "2026-11-19T14:42:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418291,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Delivery status",
+  "created_datetime": "2026-11-22T15:49:00+00:00",
+  "customer": {
+   "id": 5548,
+   "email": "soraya.oduya24@mail.example",
+   "name": "Soraya Oduya"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "maya@team.example",
+   "name": "Maya Okafor"
+  },
+  "tags": [
+   {
+    "name": "wismo"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900017,
+    "ticket_id": 418291,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Delivery status",
+    "body_text": "I'm still waiting on order #SM48259. When will it arrive? My email is soraya.oduya24@mail.example in case you need it.",
+    "body_html": "<div>I'm still waiting on order #SM48259. When will it arrive? My email is soraya.oduya24@mail.example in case you need it.</div>",
+    "stripped_text": "I'm still waiting on order #SM48259. When will it arrive? My email is soraya.oduya24@mail.example in case you need it.",
+    "sender": {
+     "id": 5548,
+     "email": "soraya.oduya24@mail.example",
+     "name": "Soraya Oduya",
+     "firstname": "Soraya",
+     "lastname": "Oduya"
+    },
+    "created_datetime": "2026-11-22T15:49:00+00:00"
+   },
+   {
+    "id": 900018,
+    "ticket_id": 418291,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Delivery status",
+    "body_text": "Hi Soraya,\n\nThanks for letting me know. The courier has marked it as delivered, so I've opened a trace with them today. That takes up to 2 business days.\n\nIf they can't find it, I'll send a replacement straight away. Just reply here if it turns up in the meantime.\n\nBest,\nMaya",
+    "body_html": "<div>Hi Soraya,</div><div>Thanks for letting me know. The courier has marked it as delivered, so I've opened a trace with them today. That takes up to 2 business days.</div><div>If they can't find it, I'll send a replacement straight away. Just reply here if it turns up in the meantime.</div><div>Best,<br>Maya</div>",
+    "stripped_text": "Hi Soraya,\n\nThanks for letting me know. The courier has marked it as delivered, so I've opened a trace with them today. That takes up to 2 business days.\n\nIf they can't find it, I'll send a replacement straight away. Just reply here if it turns up in the meantime.\n\nBest,\nMaya",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-22T15:49:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418304,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Damaged item",
+  "created_datetime": "2026-11-25T16:56:00+00:00",
+  "customer": {
+   "id": 5561,
+   "email": "wendell.whitlock25@mail.example",
+   "name": "Wendell Whitlock"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "priya@team.example",
+   "name": "Priya Nair"
+  },
+  "tags": [
+   {
+    "name": "damaged-or-wrong"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900019,
+    "ticket_id": 418304,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Damaged item",
+    "body_text": "You sent me the wrong item. I ordered the Kelp Cleanser and got something else. Order #SM48296.\n\nRegards,\nWendell",
+    "body_html": "<div>You sent me the wrong item. I ordered the Kelp Cleanser and got something else. Order #SM48296.</div><div>Regards,<br>Wendell</div>",
+    "stripped_text": "You sent me the wrong item. I ordered the Kelp Cleanser and got something else. Order #SM48296.\n\nRegards,\nWendell",
+    "sender": {
+     "id": 5561,
+     "email": "wendell.whitlock25@mail.example",
+     "name": "Wendell Whitlock",
+     "firstname": "Wendell",
+     "lastname": "Whitlock"
+    },
+    "created_datetime": "2026-11-25T16:56:00+00:00"
+   },
+   {
+    "id": 900020,
+    "ticket_id": 418304,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Damaged item",
+    "body_text": "Hi Wendell,\n\nI'm really sorry about this. I've arranged a replacement and it ships today. You'll have it within 3 business days.\n\nYou don't need to return the broken one. Let me know when the new one arrives.\n\nBest,\nPriya",
+    "body_html": "<div>Hi Wendell,</div><div>I'm really sorry about this. I've arranged a replacement and it ships today. You'll have it within 3 business days.</div><div>You don't need to return the broken one. Let me know when the new one arrives.</div><div>Best,<br>Priya</div>",
+    "stripped_text": "Hi Wendell,\n\nI'm really sorry about this. I've arranged a replacement and it ships today. You'll have it within 3 business days.\n\nYou don't need to return the broken one. Let me know when the new one arrives.\n\nBest,\nPriya",
+    "sender": {
+     "id": 70,
+     "email": "priya@team.example",
+     "name": "Priya Nair",
+     "firstname": "Priya",
+     "lastname": "Nair"
+    },
+    "created_datetime": "2026-11-25T16:56:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418317,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Wrong product sent",
+  "created_datetime": "2026-11-01T08:03:00+00:00",
+  "customer": {
+   "id": 5574,
+   "email": "beatrix.tanaka26@mail.example",
+   "name": "Beatrix Tanaka"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "maya@team.example",
+   "name": "Maya Okafor"
+  },
+  "tags": [
+   {
+    "name": "damaged-or-wrong"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900021,
+    "ticket_id": 418317,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Wrong product sent",
+    "body_text": "The pump on the Sea Fennel Serum is broken and doesn't work. I bought it two weeks ago, order #SM48333, card ending in 5241.",
+    "body_html": "<div>The pump on the Sea Fennel Serum is broken and doesn't work. I bought it two weeks ago, order #SM48333, card ending in 5241.</div>",
+    "stripped_text": "The pump on the Sea Fennel Serum is broken and doesn't work. I bought it two weeks ago, order #SM48333, card ending in 5241.",
+    "sender": {
+     "id": 5574,
+     "email": "beatrix.tanaka26@mail.example",
+     "name": "Beatrix Tanaka",
+     "firstname": "Beatrix",
+     "lastname": "Tanaka"
+    },
+    "created_datetime": "2026-11-01T08:03:00+00:00"
+   },
+   {
+    "id": 900022,
+    "ticket_id": 418317,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Wrong product sent",
+    "body_text": "Hi Beatrix,\n\nI'm so sorry it arrived like that. That's not the standard we pack to.\n\nI've sent a replacement today by tracked post, and it will be with you within 3 business days. There's no need to send the damaged one back.\n\nLet me know if the new one isn't perfect.\n\nBest,\nMaya",
+    "body_html": "<div>Hi Beatrix,</div><div>I'm so sorry it arrived like that. That's not the standard we pack to.</div><div>I've sent a replacement today by tracked post, and it will be with you within 3 business days. There's no need to send the damaged one back.</div><div>Let me know if the new one isn't perfect.</div><div>Best,<br>Maya</div>",
+    "stripped_text": "Hi Beatrix,\n\nI'm so sorry it arrived like that. That's not the standard we pack to.\n\nI've sent a replacement today by tracked post, and it will be with you within 3 business days. There's no need to send the damaged one back.\n\nLet me know if the new one isn't perfect.\n\nBest,\nMaya",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-01T08:03:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418330,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Question about a product",
+  "created_datetime": "2026-11-04T09:10:00+00:00",
+  "customer": {
+   "id": 5587,
+   "email": "kwame.rahimi27@mail.example",
+   "name": "Kwame Rahimi"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "maya@team.example",
+   "name": "Maya Okafor"
+  },
+  "tags": [
+   {
+    "name": "product-question"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900023,
+    "ticket_id": 418330,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Question about a product",
+    "body_text": "Is the Tidewater Moisturiser safe for sensitive skin? Does it have any fragrance in it?\n\nKwame",
+    "body_html": "<div>Is the Tidewater Moisturiser safe for sensitive skin? Does it have any fragrance in it?</div><div>Kwame</div>",
+    "stripped_text": "Is the Tidewater Moisturiser safe for sensitive skin? Does it have any fragrance in it?\n\nKwame",
+    "sender": {
+     "id": 5587,
+     "email": "kwame.rahimi27@mail.example",
+     "name": "Kwame Rahimi",
+     "firstname": "Kwame",
+     "lastname": "Rahimi"
+    },
+    "created_datetime": "2026-11-04T09:10:00+00:00"
+   },
+   {
+    "id": 900024,
+    "ticket_id": 418330,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Question about a product",
+    "body_text": "Hi Kwame,\n\nGood question. Yes, it's fragrance free and we made it with sensitive skin in mind. The full ingredient list is on the product page.\n\nIf you'd like, tell me what else is in your routine and I'll suggest how to fit it in.\n\nBest,\nMaya",
+    "body_html": "<div>Hi Kwame,</div><div>Good question. Yes, it's fragrance free and we made it with sensitive skin in mind. The full ingredient list is on the product page.</div><div>If you'd like, tell me what else is in your routine and I'll suggest how to fit it in.</div><div>Best,<br>Maya</div>",
+    "stripped_text": "Hi Kwame,\n\nGood question. Yes, it's fragrance free and we made it with sensitive skin in mind. The full ingredient list is on the product page.\n\nIf you'd like, tell me what else is in your routine and I'll suggest how to fit it in.\n\nBest,\nMaya",
+    "sender": {
+     "id": 70,
+     "email": "maya@team.example",
+     "name": "Maya Okafor",
+     "firstname": "Maya",
+     "lastname": "Okafor"
+    },
+    "created_datetime": "2026-11-04T09:10:01+00:00"
+   }
+  ]
+ },
+ {
+  "id": 418343,
+  "channel": "email",
+  "via": "email",
+  "status": "closed",
+  "subject": "Discount code not working",
+  "created_datetime": "2026-11-07T10:17:00+00:00",
+  "customer": {
+   "id": 5600,
+   "email": "odalys.hartigan28@mail.example",
+   "name": "Odalys Hartigan"
+  },
+  "assignee_user": {
+   "id": 70,
+   "email": "priya@team.example",
+   "name": "Priya Nair"
+  },
+  "tags": [
+   {
+    "name": "discount-code"
+   }
+  ],
+  "messages": [
+   {
+    "id": 900025,
+    "ticket_id": 418343,
+    "channel": "email",
+    "via": "email",
+    "from_agent": false,
+    "public": true,
+    "subject": "Discount code not working",
+    "body_text": "The discount code WELCOME10 doesn't work at checkout. Can you help?\n\nOdalys",
+    "body_html": "<div>The discount code WELCOME10 doesn't work at checkout. Can you help?</div><div>Odalys</div>",
+    "stripped_text": "The discount code WELCOME10 doesn't work at checkout. Can you help?\n\nOdalys",
+    "sender": {
+     "id": 5600,
+     "email": "odalys.hartigan28@mail.example",
+     "name": "Odalys Hartigan",
+     "firstname": "Odalys",
+     "lastname": "Hartigan"
+    },
+    "created_datetime": "2026-11-07T10:17:00+00:00"
+   },
+   {
+    "id": 900026,
+    "ticket_id": 418343,
+    "channel": "email",
+    "via": "helpdesk",
+    "from_agent": true,
+    "public": true,
+    "subject": "Discount code not working",
+    "body_text": "Hi Odalys,\n\nThanks for flagging this. That code expired last week. I've created a fresh one for you and it's valid for 7 days.\n\nJust reply here if it doesn't apply at checkout.\n\nBest,\nPriya",
+    "body_html": "<div>Hi Odalys,</div><div>Thanks for flagging this. That code expired last week. I've created a fresh one for you and it's valid for 7 days.</div><div>Just reply here if it doesn't apply at checkout.</div><div>Best,<br>Priya</div>",
+    "stripped_text": "Hi Odalys,\n\nThanks for flagging this. That code expired last week. I've created a fresh one for you and it's valid for 7 days.\n\nJust reply here if it doesn't apply at checkout.\n\nBest,\nPriya",
+    "sender": {
+     "id": 70,
+     "email": "priya@team.example",
+     "name": "Priya Nair",
+     "firstname": "Priya",
+     "lastname": "Nair"
+    },
+    "created_datetime": "2026-11-07T10:17:01+00:00"
+   }
+  ]
+ }
+]

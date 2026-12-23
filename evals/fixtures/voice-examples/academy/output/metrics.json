@@ -1,0 +1,1315 @@
+{
+  "replies": 23,
+  "tickets": 23,
+  "holdout_tickets": 5,
+  "small_sample": false,
+  "language": "en",
+  "languages": {
+    "en": 23
+  },
+  "other_language_replies": 0,
+  "agents": {
+    "Bex": 14,
+    "Joss": 9
+  },
+  "dominant_agent": null,
+  "length": {
+    "median_words": 38,
+    "p10_words": 34,
+    "p90_words": 57,
+    "mean_words": 41.7,
+    "mean_sentence_words": 9.3,
+    "cap_words": 60
+  },
+  "ticket_types": [
+    {
+      "id": "access_login",
+      "label": "Login or access problem",
+      "tickets": 9,
+      "replies": 9,
+      "refs": [
+        "T-0007",
+        "T-0009",
+        "T-0013",
+        "T-0015",
+        "T-0016",
+        "T-0017",
+        "T-0025",
+        "T-0026",
+        "T-0027"
+      ]
+    },
+    {
+      "id": "return_refund",
+      "label": "Return or refund request",
+      "tickets": 8,
+      "replies": 8,
+      "refs": [
+        "T-0001",
+        "T-0002",
+        "T-0008",
+        "T-0011",
+        "T-0019",
+        "T-0020",
+        "T-0021",
+        "T-0022"
+      ]
+    },
+    {
+      "id": "product_question",
+      "label": "Product or pre-sale question",
+      "tickets": 2,
+      "replies": 2,
+      "refs": [
+        "T-0004",
+        "T-0012"
+      ]
+    },
+    {
+      "id": "billing",
+      "label": "Billing problem or double charge",
+      "tickets": 2,
+      "replies": 2,
+      "refs": [
+        "T-0006",
+        "T-0024"
+      ]
+    },
+    {
+      "id": "discount_code",
+      "label": "Discount code or promotion",
+      "tickets": 2,
+      "replies": 2,
+      "refs": [
+        "T-0014",
+        "T-0023"
+      ]
+    }
+  ],
+  "type_stats": {
+    "access_login": {
+      "label": "Login or access problem",
+      "replies": 9,
+      "median_words": 46
+    },
+    "return_refund": {
+      "label": "Return or refund request",
+      "replies": 8,
+      "median_words": 48
+    },
+    "product_question": {
+      "label": "Product or pre-sale question",
+      "replies": 2,
+      "median_words": 37
+    },
+    "billing": {
+      "label": "Billing problem or double charge",
+      "replies": 2,
+      "median_words": 34
+    },
+    "discount_code": {
+      "label": "Discount code or promotion",
+      "replies": 2,
+      "median_words": 37
+    }
+  },
+  "ticket_type_of": {
+    "T-0001": "return_refund",
+    "T-0002": "return_refund",
+    "T-0004": "product_question",
+    "T-0006": "billing",
+    "T-0007": "access_login",
+    "T-0008": "return_refund",
+    "T-0009": "access_login",
+    "T-0011": "return_refund",
+    "T-0012": "product_question",
+    "T-0013": "access_login",
+    "T-0014": "discount_code",
+    "T-0015": "access_login",
+    "T-0016": "access_login",
+    "T-0017": "access_login",
+    "T-0019": "return_refund",
+    "T-0020": "return_refund",
+    "T-0021": "return_refund",
+    "T-0022": "return_refund",
+    "T-0023": "discount_code",
+    "T-0024": "billing",
+    "T-0025": "access_login",
+    "T-0026": "access_login",
+    "T-0027": "access_login"
+  },
+  "metrics": {
+    "greeting.hey_name_excl": {
+      "id": "greeting.hey_name_excl",
+      "label": "Greeting: Hey {first name}!",
+      "group": "greeting",
+      "n": 14,
+      "N": 23,
+      "share": 0.609,
+      "confidence": "medium",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "Hey [NAME]!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "Hey [NAME]!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14
+      }
+    },
+    "signoff.closing.cheers": {
+      "id": "signoff.closing.cheers",
+      "label": "Closing phrase: Cheers,",
+      "group": "signoff",
+      "n": 23,
+      "N": 23,
+      "share": 1.0,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "Cheers,",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Cheers,",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 9
+      }
+    },
+    "signoff.signature.first_name_only": {
+      "id": "signoff.signature.first_name_only",
+      "label": "Signature: First name only",
+      "group": "signoff",
+      "n": 23,
+      "N": 23,
+      "share": 1.0,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "Cheers, Bex",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Cheers, Joss",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 9
+      }
+    },
+    "emoji.none": {
+      "id": "emoji.none",
+      "label": "No emoji",
+      "group": "punctuation",
+      "n": 23,
+      "N": 23,
+      "share": 1.0,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "No worries at all!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Sure thing.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "Great question!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0006",
+          "quote": "No problem!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 9
+      }
+    },
+    "exclaim.some": {
+      "id": "exclaim.some",
+      "label": "At least one exclamation mark",
+      "group": "punctuation",
+      "n": 14,
+      "N": 23,
+      "share": 0.609,
+      "confidence": "medium",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "Hey [NAME]!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "Hey [NAME]!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14
+      }
+    },
+    "apology.none": {
+      "id": "apology.none",
+      "label": "No apology",
+      "group": "apology",
+      "n": 17,
+      "N": 23,
+      "share": 0.739,
+      "confidence": "medium",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "No worries at all!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Sure thing.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "Great question!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0006",
+          "quote": "No problem!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 9,
+        "Joss": 8
+      }
+    },
+    "contractions.used": {
+      "id": "contractions.used",
+      "label": "Uses contractions (I'm, we'll, don't)",
+      "group": "wording",
+      "n": 23,
+      "N": 23,
+      "share": 1.0,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "It assumes you've never touched a loom and walks you through your first scarf in 6 lessons.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0006",
+          "quote": "I've attached the invoice to this email with the details you gave me.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 9
+      }
+    },
+    "person.i": {
+      "id": "person.i",
+      "label": "Writes as \"I\"",
+      "group": "wording",
+      "n": 21,
+      "N": 23,
+      "share": 0.913,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "I've processed yours now.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0006",
+          "quote": "I've attached the invoice to this email with the details you gave me.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0007",
+          "quote": "I've reset your password and sent a new login link, which works for 24 hours.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 13,
+        "Joss": 8
+      }
+    },
+    "closing_offer.present": {
+      "id": "closing_offer.present",
+      "label": "Ends by inviting a reply",
+      "group": "structure",
+      "n": 20,
+      "N": 23,
+      "share": 0.87,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "If you ever want to try the beginner course instead, hit reply and I'll point you to the right one.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0007",
+          "quote": "Hit reply if you get stuck.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "Hit reply if you want help picking yarn for it.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0006",
+          "quote": "Hit reply if anything on it needs changing.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 6
+      }
+    },
+    "next_step.dated": {
+      "id": "next_step.dated",
+      "label": "Names a day or a number of days",
+      "group": "structure",
+      "n": 9,
+      "N": 9,
+      "share": 1.0,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0011",
+          "quote": "It'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0024",
+          "quote": "I've refunded the extra $149.00 and it'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 6,
+        "Joss": 3
+      }
+    },
+    "signoff.agent_name": {
+      "id": "signoff.agent_name",
+      "label": "Signs off with an agent's name",
+      "group": "signoff",
+      "n": 23,
+      "N": 23,
+      "share": 1.0,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "Cheers, Bex",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Cheers, Joss",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 9
+      }
+    },
+    "bp.promise_with_time": {
+      "id": "bp.promise_with_time",
+      "label": "Promises something and says when",
+      "group": "bp",
+      "n": 7,
+      "N": 7,
+      "share": 1.0,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 4,
+        "Joss": 3
+      }
+    },
+    "greeting.hey_name_comma": {
+      "id": "greeting.hey_name_comma",
+      "label": "Greeting: Hey {first name},",
+      "group": "greeting",
+      "n": 9,
+      "N": 23,
+      "share": 0.391,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0002",
+          "quote": "Hey [NAME],",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0007",
+          "quote": "Hey [NAME],",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Joss": 9
+      }
+    },
+    "exclaim.none": {
+      "id": "exclaim.none",
+      "label": "No exclamation marks",
+      "group": "punctuation",
+      "n": 9,
+      "N": 23,
+      "share": 0.391,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0002",
+          "quote": "Sure thing.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0007",
+          "quote": "Sorry for the runaround.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0012",
+          "quote": "Good question.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0015",
+          "quote": "Thanks for the heads up.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Joss": 9
+      }
+    },
+    "closing_offer.absent": {
+      "id": "closing_offer.absent",
+      "label": "Ends without inviting a reply",
+      "group": "structure",
+      "n": 3,
+      "N": 23,
+      "share": 0.13,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0002",
+          "quote": "Sure thing.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0020",
+          "quote": "Sure thing.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Joss": 3
+      }
+    },
+    "apology.once": {
+      "id": "apology.once",
+      "label": "One apology",
+      "group": "apology",
+      "n": 6,
+      "N": 23,
+      "share": 0.261,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0007",
+          "quote": "Sorry for the runaround.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0013",
+          "quote": "Ugh, sorry the videos are playing up!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0014",
+          "quote": "Sorry about that!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0024",
+          "quote": "So sorry about that!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Joss": 1,
+        "Bex": 5
+      }
+    },
+    "apology.any": {
+      "id": "apology.any",
+      "label": "Apologises at least once",
+      "group": "apology",
+      "n": 6,
+      "N": 23,
+      "share": 0.261,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0007",
+          "quote": "Sorry for the runaround.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0013",
+          "quote": "Ugh, sorry the videos are playing up!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0014",
+          "quote": "Sorry about that!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0024",
+          "quote": "So sorry about that!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Joss": 1,
+        "Bex": 5
+      }
+    },
+    "thanks_open.present": {
+      "id": "thanks_open.present",
+      "label": "First sentence thanks the customer",
+      "group": "structure",
+      "n": 6,
+      "N": 23,
+      "share": 0.261,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0009",
+          "quote": "Thanks for flagging this!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0015",
+          "quote": "Thanks for the heads up.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 2,
+        "Joss": 4
+      }
+    },
+    "bp.delay_sorry_without_thanks": {
+      "id": "bp.delay_sorry_without_thanks",
+      "label": "Apologises for a wait and does not thank the customer for it",
+      "group": "bp",
+      "n": 1,
+      "N": 1,
+      "share": 1.0,
+      "confidence": "low",
+      "examples": [],
+      "by_agent": {
+        "Bex": 1
+      }
+    },
+    "bp.promise_without_time": {
+      "id": "bp.promise_without_time",
+      "label": "Promises an update or an action with no day or time",
+      "group": "bp",
+      "n": 0,
+      "N": 7,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "bp.refusal_with_alternative": {
+      "id": "bp.refusal_with_alternative",
+      "label": "Says no and offers something else",
+      "group": "bp",
+      "n": 0,
+      "N": 0,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "bp.refusal_without_alternative": {
+      "id": "bp.refusal_without_alternative",
+      "label": "Says no and offers nothing else",
+      "group": "bp",
+      "n": 0,
+      "N": 0,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "bp.delay_sorry_with_thanks": {
+      "id": "bp.delay_sorry_with_thanks",
+      "label": "Apologises for a wait and thanks the customer for their patience",
+      "group": "bp",
+      "n": 0,
+      "N": 1,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "bp.asks_for_given_detail": {
+      "id": "bp.asks_for_given_detail",
+      "label": "Asks for an order number or email the customer already gave",
+      "group": "bp",
+      "n": 0,
+      "N": 14,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "signoff.no_agent_name": {
+      "id": "signoff.no_agent_name",
+      "label": "Sign-off has no agent's name",
+      "group": "signoff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "bp.password_in_reply": {
+      "id": "bp.password_in_reply",
+      "label": "Sends a password in the reply",
+      "group": "bp",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "bp.stock_service_phrase": {
+      "id": "bp.stock_service_phrase",
+      "label": "Uses \"apologize for any inconvenience\" or \"unfortunately\"",
+      "group": "bp",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "bp.long_paragraph": {
+      "id": "bp.long_paragraph",
+      "label": "Has a paragraph over 60 words",
+      "group": "bp",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "person.we_only": {
+      "id": "person.we_only",
+      "label": "Writes as \"we\" only, never \"I\"",
+      "group": "wording",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.apologize_for_any_inconvenience": {
+      "id": "stiff.apologize_for_any_inconvenience",
+      "label": "Uses \"apologize for any inconvenience\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.as_per": {
+      "id": "stiff.as_per",
+      "label": "Uses \"as per\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.at_this_time": {
+      "id": "stiff.at_this_time",
+      "label": "Uses \"at this time\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.dear_customer": {
+      "id": "stiff.dear_customer",
+      "label": "Uses \"dear customer\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.do_not_hesitate": {
+      "id": "stiff.do_not_hesitate",
+      "label": "Uses \"do not hesitate\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.kindly": {
+      "id": "stiff.kindly",
+      "label": "Uses \"kindly\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.per_our_policy": {
+      "id": "stiff.per_our_policy",
+      "label": "Uses \"per our policy\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.please_be_advised": {
+      "id": "stiff.please_be_advised",
+      "label": "Uses \"please be advised\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.reach_out": {
+      "id": "stiff.reach_out",
+      "label": "Uses \"reach out\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.rest_assured": {
+      "id": "stiff.rest_assured",
+      "label": "Uses \"rest assured\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.unfortunately": {
+      "id": "stiff.unfortunately",
+      "label": "Uses \"unfortunately\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.valued_customer": {
+      "id": "stiff.valued_customer",
+      "label": "Uses \"valued customer\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stiff.we_are_unable_to": {
+      "id": "stiff.we_are_unable_to",
+      "label": "Uses \"we are unable to\"",
+      "group": "stiff",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "length.at_or_under_60": {
+      "id": "length.at_or_under_60",
+      "label": "Reply is 60 words or fewer",
+      "group": "length",
+      "n": 23,
+      "N": 23,
+      "share": 1.0,
+      "confidence": "high",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "No worries at all!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Sure thing.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0004",
+          "quote": "Great question!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0006",
+          "quote": "No problem!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 14,
+        "Joss": 9
+      },
+      "typical_replies": [
+        {
+          "ref": "T-0004",
+          "words": 38
+        },
+        {
+          "ref": "T-0011",
+          "words": 39
+        },
+        {
+          "ref": "T-0014",
+          "words": 37
+        },
+        {
+          "ref": "T-0023",
+          "words": 37
+        }
+      ]
+    },
+    "length.over_150": {
+      "id": "length.over_150",
+      "label": "Reply is over 150 words",
+      "group": "length",
+      "n": 0,
+      "N": 23,
+      "share": 0.0,
+      "confidence": "high",
+      "examples": []
+    },
+    "stock.your_card_within_5": {
+      "id": "stock.your_card_within_5",
+      "label": "Recurring phrase: \"your card within 5\"",
+      "group": "stock",
+      "n": 9,
+      "N": 23,
+      "share": 0.391,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0011",
+          "quote": "It'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0024",
+          "quote": "I've refunded the extra $149.00 and it'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 6,
+        "Joss": 3
+      }
+    },
+    "stock.within_5_business_days": {
+      "id": "stock.within_5_business_days",
+      "label": "Recurring phrase: \"within 5 business days\"",
+      "group": "stock",
+      "n": 9,
+      "N": 23,
+      "share": 0.391,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0011",
+          "quote": "It'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0024",
+          "quote": "I've refunded the extra $149.00 and it'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 6,
+        "Joss": 3
+      }
+    },
+    "stock.back_on_your_card": {
+      "id": "stock.back_on_your_card",
+      "label": "Recurring phrase: \"back on your card\"",
+      "group": "stock",
+      "n": 9,
+      "N": 23,
+      "share": 0.391,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0011",
+          "quote": "It'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0024",
+          "quote": "I've refunded the extra $149.00 and it'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 6,
+        "Joss": 3
+      }
+    },
+    "stock.you_ll_see_it_back": {
+      "id": "stock.you_ll_see_it_back",
+      "label": "Recurring phrase: \"you'll see it back\"",
+      "group": "stock",
+      "n": 7,
+      "N": 23,
+      "share": 0.304,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 4,
+        "Joss": 3
+      }
+    },
+    "stock.resent_your_login_details": {
+      "id": "stock.resent_your_login_details",
+      "label": "Recurring phrase: \"resent your login details\"",
+      "group": "stock",
+      "n": 6,
+      "N": 23,
+      "share": 0.261,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0009",
+          "quote": "I've just resent your login details.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0015",
+          "quote": "I've resent your login details to this address.",
+          "agent": "Joss"
+        }
+      ],
+      "by_agent": {
+        "Bex": 2,
+        "Joss": 4
+      }
+    },
+    "stock.day_money_back_guarantee": {
+      "id": "stock.day_money_back_guarantee",
+      "label": "Recurring phrase: \"day money back guarantee\"",
+      "group": "stock",
+      "n": 5,
+      "N": 23,
+      "share": 0.217,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0011",
+          "quote": "I've refunded the $149.00 just now under our 14-day money-back guarantee.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 5
+      }
+    },
+    "type.access_login.apology": {
+      "id": "type.access_login.apology",
+      "label": "Login or access problem: reply apologises",
+      "group": "type",
+      "n": 3,
+      "N": 9,
+      "share": 0.333,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0007",
+          "quote": "Sorry for the runaround.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0013",
+          "quote": "Ugh, sorry the videos are playing up!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Joss": 1,
+        "Bex": 2
+      }
+    },
+    "type.access_login.dated": {
+      "id": "type.access_login.dated",
+      "label": "Login or access problem: reply names a day or a number of days",
+      "group": "type",
+      "n": 0,
+      "N": 9,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "type.return_refund.apology": {
+      "id": "type.return_refund.apology",
+      "label": "Return or refund request: reply apologises",
+      "group": "type",
+      "n": 0,
+      "N": 8,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "type.return_refund.dated": {
+      "id": "type.return_refund.dated",
+      "label": "Return or refund request: reply names a day or a number of days",
+      "group": "type",
+      "n": 8,
+      "N": 8,
+      "share": 1.0,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0001",
+          "quote": "You'll see it back on your card within 5 business days.",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0002",
+          "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+          "agent": "Joss"
+        },
+        {
+          "ref": "T-0011",
+          "quote": "It'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 5,
+        "Joss": 3
+      }
+    },
+    "type.product_question.apology": {
+      "id": "type.product_question.apology",
+      "label": "Product or pre-sale question: reply apologises",
+      "group": "type",
+      "n": 0,
+      "N": 2,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "type.product_question.dated": {
+      "id": "type.product_question.dated",
+      "label": "Product or pre-sale question: reply names a day or a number of days",
+      "group": "type",
+      "n": 0,
+      "N": 2,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    },
+    "type.billing.apology": {
+      "id": "type.billing.apology",
+      "label": "Billing problem or double charge: reply apologises",
+      "group": "type",
+      "n": 1,
+      "N": 2,
+      "share": 0.5,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0024",
+          "quote": "So sorry about that!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 1
+      }
+    },
+    "type.billing.dated": {
+      "id": "type.billing.dated",
+      "label": "Billing problem or double charge: reply names a day or a number of days",
+      "group": "type",
+      "n": 1,
+      "N": 2,
+      "share": 0.5,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0024",
+          "quote": "I've refunded the extra $149.00 and it'll be back on your card within 5 business days.",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 1
+      }
+    },
+    "type.discount_code.apology": {
+      "id": "type.discount_code.apology",
+      "label": "Discount code or promotion: reply apologises",
+      "group": "type",
+      "n": 2,
+      "N": 2,
+      "share": 1.0,
+      "confidence": "low",
+      "examples": [
+        {
+          "ref": "T-0014",
+          "quote": "Sorry about that!",
+          "agent": "Bex"
+        },
+        {
+          "ref": "T-0023",
+          "quote": "Sorry about that!",
+          "agent": "Bex"
+        }
+      ],
+      "by_agent": {
+        "Bex": 2
+      }
+    },
+    "type.discount_code.dated": {
+      "id": "type.discount_code.dated",
+      "label": "Discount code or promotion: reply names a day or a number of days",
+      "group": "type",
+      "n": 0,
+      "N": 2,
+      "share": 0.0,
+      "confidence": "low",
+      "examples": []
+    }
+  }
+}

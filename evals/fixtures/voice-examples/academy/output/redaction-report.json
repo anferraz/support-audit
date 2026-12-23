@@ -1,0 +1,33 @@
+{
+  "stats": {
+    "tickets": 28,
+    "messages": 59,
+    "customer_messages": 31,
+    "agent_messages": 28,
+    "internal_dropped": 3,
+    "withheld": 0
+  },
+  "masked": {
+    "EMAIL": 8,
+    "PHONE": 2,
+    "CARD_LAST4": 3,
+    "ORDER_NO": 8,
+    "NAME": 64
+  },
+  "masked_by_role": {
+    "customer": {
+      "ORDER_NO": 8,
+      "NAME": 36,
+      "CARD_LAST4": 3,
+      "EMAIL": 8,
+      "PHONE": 2
+    },
+    "agent": {
+      "NAME": 28
+    },
+    "field": {}
+  },
+  "unsure_distinct": 0,
+  "mask_agents": false,
+  "auto_kept": []
+}

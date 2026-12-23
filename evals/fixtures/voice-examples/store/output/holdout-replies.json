@@ -1,0 +1,24 @@
+{
+  "replies": [
+    {
+      "id": "T-0002",
+      "reply": "Hi {customer_first_name},\n\nThat's done. I've cancelled your Sea Fennel Serum subscription today, so there won't be any more charges.\n\nIf you'd like to restart it later, just reply to this email and I'll set it up in a minute.\n\nBest,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0005",
+      "reply": "Hi {customer_first_name},\n\nThanks for getting in touch. I've looked at the tracking for order #{order_number} and the parcel is with the courier now. Standard delivery takes 3-5 business days from dispatch.\n\nI'll check on it again on Thursday. If it still hasn't moved, I'll send a replacement the same day.\n\nJust reply here if it turns up in the meantime.\n\nBest,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0019",
+      "reply": "Hi {customer_first_name},\n\nNo problem at all. Our return window is 30 days from delivery, so you're well within it, and you don't pay for postage.\n\nHere's your prepaid return label: {return_label_url}\n\nOnce the parcel is scanned by the courier, I'll refund you and you'll see it back on your card within 5 business days.\n\nLet me know if you need anything else.\n\nBest,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0037",
+      "reply": "Hi {customer_first_name},\n\nThanks for your message. Your order shipped on [CONFIRM: dispatch day] and is on its way. Standard delivery takes 3-5 business days.\n\nYou can follow it here: {tracking_url}\n\nLet me know if it hasn't arrived by [CONFIRM: day] and I'll sort it out.\n\nBest,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0044",
+      "reply": "Hi {customer_first_name},\n\nYes, that's possible. I've paused your refill subscription for two months, so the renewal on the 14th won't go through and you won't be charged until [CONFIRM: restart date].\n\nIf you'd like it back sooner, just reply to this email and I'll restart it in a minute.\n\nBest,\n{agent_first_name}"
+    }
+  ]
+}

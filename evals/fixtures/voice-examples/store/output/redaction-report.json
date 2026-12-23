@@ -1,0 +1,43 @@
+{
+  "stats": {
+    "tickets": 50,
+    "messages": 105,
+    "customer_messages": 55,
+    "agent_messages": 50,
+    "internal_dropped": 5,
+    "withheld": 0
+  },
+  "masked": {
+    "EMAIL": 11,
+    "URL": 9,
+    "PHONE": 7,
+    "CARD_LAST4": 4,
+    "ORDER_NO": 39,
+    "TRACKING_NO": 4,
+    "ADDRESS": 18,
+    "NAME": 118,
+    "UNSURE": 1
+  },
+  "masked_by_role": {
+    "customer": {
+      "ORDER_NO": 36,
+      "NAME": 68,
+      "EMAIL": 11,
+      "PHONE": 7,
+      "TRACKING_NO": 4,
+      "ADDRESS": 18,
+      "CARD_LAST4": 4
+    },
+    "agent": {
+      "NAME": 50,
+      "URL": 9,
+      "ORDER_NO": 3
+    },
+    "field": {
+      "UNSURE": 1
+    }
+  },
+  "unsure_distinct": 1,
+  "mask_agents": false,
+  "auto_kept": []
+}

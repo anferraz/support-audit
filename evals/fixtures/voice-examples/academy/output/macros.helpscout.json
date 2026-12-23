@@ -1,0 +1,19 @@
+{
+  "platform": "Help Scout",
+  "checked": "2026-12-11",
+  "import": "api",
+  "endpoint": "POST /v2/mailboxes/{mailboxId}/saved-replies",
+  "before_import": "Resolve every [FILL] and [CONFIRM] first. Not confirmed: What a variable with no value and no fallback renders as. Whether the `text` field of the saved-reply API is HTML: the reference example uses <br /> in `text` and line breaks in `chatText`, and the JSON follows that example. `conversation.subject` is not available in saved replies (S16).",
+  "macros": [
+    {
+      "name": "Login or access problem",
+      "text": "Hey {%customer.firstName,fallback=there%},<br /><br />Thanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check your spam folder too.<br /><br />Hit reply if nothing arrives and I'll get you in myself.<br /><br />Cheers,<br />{%user.firstName%}",
+      "chatText": "Hey {%customer.firstName,fallback=there%},\n\nThanks for the heads up. I've resent your login details to this address. Give it 10 minutes and check your spam folder too.\n\nHit reply if nothing arrives and I'll get you in myself.\n\nCheers,\n{%user.firstName%}"
+    },
+    {
+      "name": "Return or refund request",
+      "text": "Hey {%customer.firstName,fallback=there%},<br /><br />Sure thing. You're inside our [CONFIRM: refund guarantee, 14 or 30 days] refund period, so I've refunded you in full.<br /><br />You'll see it back on your card within 5 business days.<br /><br />Hit reply if it hasn't shown up by then.<br /><br />Cheers,<br />{%user.firstName%}",
+      "chatText": "Hey {%customer.firstName,fallback=there%},\n\nSure thing. You're inside our [CONFIRM: refund guarantee, 14 or 30 days] refund period, so I've refunded you in full.\n\nYou'll see it back on your card within 5 business days.\n\nHit reply if it hasn't shown up by then.\n\nCheers,\n{%user.firstName%}"
+    }
+  ]
+}

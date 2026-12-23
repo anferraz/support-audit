@@ -1,0 +1,24 @@
+{
+  "replies": [
+    {
+      "id": "T-0003",
+      "reply": "Hey {customer_first_name}!\n\nSorry about that! That newsletter code has run out. I've made you a new one for Loom Setup Masterclass and sent it to this address.\n\nHit reply if checkout still complains.\n\nCheers,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0005",
+      "reply": "Hey {customer_first_name}!\n\nSo sorry about that! The checkout took the payment twice. I've refunded the extra $149.00 and it'll be back on your card within 5 business days.\n\nHit reply if you don't see it by then.\n\nCheers,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0010",
+      "reply": "Hey {customer_first_name}!\n\nGreat question! Yes, Rigid Heddle Basics assumes you've never touched a loom. You get 6 lessons, the pattern files and a yarn guide, and it walks you through your first scarf.\n\nHit reply if you'd like a look at the first lesson before you buy.\n\nCheers,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0018",
+      "reply": "Hey {customer_first_name}!\n\nThanks for flagging this! I've reset your password and resent your login details to this address. Give it 10 minutes and check your spam folder too.\n\nHit reply if nothing arrives and I'll sort it.\n\nCheers,\n{agent_first_name}"
+    },
+    {
+      "id": "T-0028",
+      "reply": "Hey {customer_first_name}!\n\nGreat question! Rigid Heddle Basics starts from zero, so it's a good fit if you've never used a loom. You get 6 lessons, the pattern files and a yarn guide.\n\nHit reply if you want help picking yarn for it.\n\nCheers,\n{agent_first_name}"
+    }
+  ]
+}

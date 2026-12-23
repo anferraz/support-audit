@@ -1,0 +1,28 @@
+{
+  "business": "Your Store",
+  "macros": [
+    {"id": "ok", "type": "wismo", "title": "Where is my order",
+     "body": "Hi {customer_first_name},\n\nThanks for getting in touch. Standard delivery takes [CONFIRM: delivery time].\n\nBest,\n{agent_first_name}"},
+    {"id": "unknown-token", "type": "wismo", "title": "Unknown token",
+     "body": "Hi {customer_firstname},\n\nYour order is on its way.\n\nBest,\n{agent_first_name}"},
+    {"id": "platform-syntax", "type": "wismo", "title": "Platform syntax in the source",
+     "body": "Hi {{ticket.customer.firstname}},\n\nYour order is on its way.\n\nBest,\n{agent_first_name}"},
+    {"id": "wrong-window", "type": "return_refund", "title": "Window differs from the policy",
+     "body": "Hi {customer_first_name},\n\nYou can return anything within 14 days of delivery.\n\nBest,\n{agent_first_name}"},
+    {"id": "invented-fact", "type": "return_refund", "title": "A number no reply states",
+     "body": "Hi {customer_first_name},\n\nWe charge a 15% restocking fee and refunds take 21 days.\n\nBest,\n{agent_first_name}"},
+    {"id": "pii", "type": "wismo", "title": "Personal data left in",
+     "body": "Hi Dana,\n\nYour order #SM48213 is on its way to 12 Alder Street. Email dana.whitlock10@mail.example if it is late.\n\nBest,\n{agent_first_name}"},
+    {"id": "threat", "type": "dispute", "title": "Threat and accusation",
+     "body": "Hi {customer_first_name},\n\nA chargeback is fraud and we will take legal action. A dispute fee of [CONFIRM: fee] applies.\n\nBest,\n{agent_first_name}"},
+    {"id": "blame", "type": "return_refund", "title": "Blames the customer",
+     "body": "Hi {customer_first_name},\n\nAs clearly stated on our site, you should have read the policy.\n\nBest,\n{agent_first_name}"},
+    {"id": "too-few", "type": "dispute", "title": "Type with one reply",
+     "body": "Hi {customer_first_name},\n\nI'm sorry nobody answered you sooner.\n\nBest,\n{agent_first_name}"},
+    {"id": "draft-left", "type": "wismo", "title": "Draft note left in",
+     "body": "Hi {customer_first_name},\n\n[DRAFT: write the answer]\n\nBest,\n{agent_first_name}"},
+    {"id": "empty", "type": "wismo", "title": "Empty", "body": ""},
+    {"id": "review-ask", "type": "wismo", "title": "Asks for a review",
+     "body": "Hi {customer_first_name},\n\nGlad it arrived. Please leave us a 5-star review.\n\nBest,\n{agent_first_name}"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "how": "Write a reply to each customer message using the voice guide and save them to holdout-replies.json as {\"replies\": [{\"id\": ..., \"reply\": ...}]}. Then run holdout.py reveal, which adds the real replies.",
+  "questions": [
+    {
+      "id": "T-0003",
+      "subject": "Discount code question",
+      "customer": "My discount code from the newsletter won't apply at checkout for Loom Setup Masterclass. It says invalid.\n\n[NAME]"
+    },
+    {
+      "id": "T-0005",
+      "subject": "Charged twice for the course",
+      "customer": "I was charged twice for Tapestry Weaving Foundations. Two payments of $149.00. Order [ORDER_NO]. Please refund one.\n\n[NAME]"
+    },
+    {
+      "id": "T-0010",
+      "subject": "Question before I buy",
+      "customer": "Is Rigid Heddle Basics suitable if I've never used a loom? What's included?\n\nThanks,\n[NAME]"
+    },
+    {
+      "id": "T-0018",
+      "subject": "Can't log in",
+      "customer": "I bought Loom Setup Masterclass yesterday and I can't log in. The password reset link doesn't work. I paid with [EMAIL].\n\n[NAME]"
+    },
+    {
+      "id": "T-0028",
+      "subject": "Question before I buy",
+      "customer": "Is Rigid Heddle Basics suitable if I've never used a loom? What's included?\n\nThanks,\n[NAME]"
+    }
+  ]
+}

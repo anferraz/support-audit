@@ -1,0 +1,25 @@
+{
+  "name": "support-voice",
+  "owner": {
+    "name": "Antonio Ferraz"
+  },
+  "metadata": {
+    "description": "Support ticket audit skill for Claude: give it an export of your support tickets and get a PDF of what they show, with every number counted from the tickets and every quote exact.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "support-voice",
+      "source": "./",
+      "description": "Give it an export of your support tickets. Get a ticket audit PDF: what customers write in about, the paragraphs your team reuses, how refund and return decisions are reached, and where the same request got different answers.",
+      "category": "productivity",
+      "keywords": [
+        "customer-support",
+        "ticket-audit",
+        "gorgias",
+        "zendesk",
+        "ecommerce"
+      ]
+    }
+  ]
+}

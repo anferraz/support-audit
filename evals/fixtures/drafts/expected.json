@@ -1,0 +1,11 @@
+{
+  "dir": "evals/fixtures/voice-examples/store/output",
+  "cases": [
+    {"file": "stiff.txt", "status": "fail",
+     "rules": ["draft.closing", "draft.double_apology", "draft.exclamation", "draft.greeting", "draft.length", "draft.phrase_not_used", "draft.signature"]},
+    {"file": "on-voice.txt", "status": "pass", "rules": []}
+  ],
+  "rewrite": [
+    {"original": "stiff.txt", "rewrite": "on-voice.txt", "status": "pass", "rules": []}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "how": "Write a reply to each customer message using the voice guide and save them to holdout-replies.json as {\"replies\": [{\"id\": ..., \"reply\": ...}]}. Then run holdout.py reveal, which adds the real replies.",
+  "questions": [
+    {
+      "id": "T-0002",
+      "subject": "Cancel my subscription",
+      "customer": "Please cancel my subscription for the Sea Fennel Serum. I have too much at home. Account email [EMAIL].\n\n[NAME]"
+    },
+    {
+      "id": "T-0005",
+      "subject": "Order not arrived",
+      "customer": "Where is my order #[ORDER_NO]? The tracking number [TRACKING_NO] hasn't updated in five days. Please call me on [PHONE] if that's easier.\n\n[NAME]"
+    },
+    {
+      "id": "T-0019",
+      "subject": "Can I return this?",
+      "customer": "Can I send back the Tidewater Moisturiser? It arrived last week. Do I have to pay for postage? My address is [ADDRESS] if you need to send a label.\n\n[NAME]"
+    },
+    {
+      "id": "T-0037",
+      "subject": "Delivery status",
+      "customer": "I'm still waiting on order #[ORDER_NO]. When will it arrive? My email is [EMAIL] in case you need it."
+    },
+    {
+      "id": "T-0044",
+      "subject": "Pause subscription",
+      "customer": "I want to pause my refill subscription for a couple of months. Is that possible? My next renewal is on the 14th.\n\nThanks,\n[NAME]"
+    }
+  ]
+}

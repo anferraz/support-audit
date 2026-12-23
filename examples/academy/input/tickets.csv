@@ -1,0 +1,217 @@
+ticket_id,role,created_at,body
+5001,customer,2026-03-10T09:13:00Z,I cannot log in to the course.
+5001,agent,2026-03-10T10:13:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5002,customer,2026-03-05T09:26:00Z,My password does not work.
+5002,agent,2026-03-05T10:26:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5003,customer,2026-03-12T09:39:00Z,I paid yesterday and never got a login.
+5003,agent,2026-03-12T10:39:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5004,customer,2026-03-07T09:52:00Z,The login page says my email is not recognised.
+5004,agent,2026-03-07T10:52:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5005,customer,2026-03-14T09:05:00Z,How do I get into the lessons?
+5005,agent,2026-03-14T10:05:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5006,customer,2026-03-09T09:18:00Z,I cannot log in to the course.
+5006,agent,2026-03-09T10:18:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5007,customer,2026-03-04T09:31:00Z,My password does not work.
+5007,agent,2026-03-04T10:31:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5008,customer,2026-03-11T09:44:00Z,I paid yesterday and never got a login.
+5008,agent,2026-03-11T10:44:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5009,customer,2026-03-06T09:57:00Z,The login page says my email is not recognised.
+5009,agent,2026-03-06T10:57:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5010,customer,2026-03-13T09:10:00Z,I still cannot get in. This is the third time I am asking.
+5010,agent,2026-03-13T10:10:00Z,"Hi there,
+
+Thanks for reaching out. Your login is the email you used at checkout. I have sent a new password link to that address, and it works for 24 hours. Once you are in, the lessons are under My Courses.
+
+Talk soon,"
+5011,customer,2026-03-08T09:23:00Z,The videos in module two will not load.
+5011,agent,2026-03-08T10:23:00Z,"Hi there,
+
+Thanks for flagging it. The videos in module two are back up now.
+
+Talk soon,"
+5012,customer,2026-03-03T09:36:00Z,I lost access after my card was renewed.
+5012,agent,2026-03-03T10:36:00Z,"Hi there,
+
+I have switched your access back on.
+
+Talk soon,"
+5013,customer,2026-03-10T09:49:00Z,I would like a refund. The course is not what I expected.
+5013,agent,2026-03-10T10:49:00Z,"Hi there,
+
+I am sorry to hear that. Before I process anything, may I ask what is not working for you? Many members find that a call with a coach helps, and I can book one for you this week.
+
+Talk soon,"
+5014,customer,2026-03-05T09:02:00Z,"Please refund me, I do not have the time for this."
+5014,agent,2026-03-05T10:02:00Z,"Hi there,
+
+I am sorry to hear that. Before I process anything, may I ask what is not working for you? Many members find that a call with a coach helps, and I can book one for you this week.
+
+Talk soon,"
+5015,customer,2026-03-12T09:15:00Z,Can I get my money back? I am not getting results.
+5015,agent,2026-03-12T10:15:00Z,"Hi there,
+
+I am sorry to hear that. Before I process anything, may I ask what is not working for you? Many members find that a call with a coach helps, and I can book one for you this week.
+
+Talk soon,"
+5016,customer,2026-03-07T09:28:00Z,I want a refund please. I joined last week.
+5016,agent,2026-03-07T10:28:00Z,"Hi there,
+
+I am sorry to hear that. Before I process anything, may I ask what is not working for you? Many members find that a call with a coach helps, and I can book one for you this week.
+
+Talk soon,"
+5016,customer,2026-03-07T11:28:00Z,"No thank you, I just want the refund."
+5016,agent,2026-03-07T12:28:00Z,"Hi there,
+
+I am sorry the course was not for you. You are inside the 14 days, so I have refunded your payment in full. It can take a few working days to show.
+
+Talk soon,"
+5017,customer,2026-03-14T09:41:00Z,I joined three days ago and it is not for me. Please refund my payment.
+5017,agent,2026-03-14T10:41:00Z,"Hi there,
+
+I am sorry the course was not for you. You are inside the 14 days, so I have refunded your payment in full. It can take a few working days to show.
+
+Talk soon,"
+5018,customer,2026-03-09T09:54:00Z,I joined five days ago and it is not for me. Please refund my payment.
+5018,agent,2026-03-09T10:54:00Z,"Hi there,
+
+I am sorry the course was not for you. You are inside the 14 days, so I have refunded your payment in full. It can take a few working days to show.
+
+Talk soon,"
+5019,customer,2026-03-04T09:07:00Z,I joined ten days ago and it is not for me. Please refund my payment.
+5019,agent,2026-03-04T10:07:00Z,"Hi there,
+
+I am sorry the course was not for you. You are inside the 14 days, so I have refunded your payment in full. It can take a few working days to show.
+
+Talk soon,"
+5020,customer,2026-03-11T09:20:00Z,I would like to cancel and get a refund. I joined last month.
+5020,agent,2026-03-11T10:20:00Z,"Hi there,
+
+Thank you for your message. Our refund window is 14 days from the day you joined, and your purchase is past that, so I am not able to refund it. What I can do is book you a call with a coach to get you unstuck.
+
+Talk soon,"
+5021,customer,2026-03-06T09:33:00Z,I would like to cancel and get a refund. I joined three weeks ago.
+5021,agent,2026-03-06T10:33:00Z,"Hi there,
+
+Thank you for your message. Our refund window is 14 days from the day you joined, and your purchase is past that, so I am not able to refund it. What I can do is book you a call with a coach to get you unstuck.
+
+Talk soon,"
+5022,customer,2026-03-13T09:46:00Z,Please refund me. I bought the course six weeks ago and have not opened it.
+5022,agent,2026-03-13T10:46:00Z,"Hi there,
+
+Thank you for your message. Refunds are available for 30 days after purchase, and your purchase is past that, so I am not able to refund it. I can book you a call with a coach to help you get started.
+
+Talk soon,"
+5023,customer,2026-03-08T09:59:00Z,I joined five weeks ago and I want my money back. I never used it.
+5023,agent,2026-03-08T10:59:00Z,"Hi there,
+
+I am sorry it was not for you. I have refunded your payment in full as a one-time exception.
+
+Talk soon,"
+5024,customer,2026-03-03T09:12:00Z,"In lesson four, which template do I start with?"
+5024,agent,2026-03-03T10:12:00Z,"Hi there,
+
+Start with the first template in the lesson four folder.
+
+Talk soon,"
+5025,customer,2026-03-10T09:25:00Z,Is the hook lesson before or after the editing lesson?
+5025,agent,2026-03-10T10:25:00Z,"Hi there,
+
+The hook lesson comes first.
+
+Talk soon,"
+5026,customer,2026-03-05T09:38:00Z,Where is the worksheet for lesson six?
+5026,agent,2026-03-05T10:38:00Z,"Hi there,
+
+The worksheet is under the video, in Downloads.
+
+Talk soon,"
+5027,customer,2026-03-12T09:51:00Z,Does the posting schedule apply to short videos too?
+5027,agent,2026-03-12T10:51:00Z,"Hi there,
+
+Yes, it applies to short videos as well.
+
+Talk soon,"
+5028,customer,2026-03-07T09:04:00Z,Lesson three mentions a checklist. Where is it?
+5028,agent,2026-03-07T10:04:00Z,"Hi there,
+
+The checklist is under the video, in Downloads.
+
+Talk soon,"
+5029,customer,2026-03-14T09:17:00Z,Can I skip module one if I already post daily?
+5029,agent,2026-03-14T10:17:00Z,"Hi there,
+
+You can, but the first module sets up the rest.
+
+Talk soon,"
+5030,customer,2026-03-09T09:30:00Z,Which lesson covers thumbnails?
+5030,agent,2026-03-09T10:30:00Z,"Hi there,
+
+Thumbnails are in lesson nine.
+
+Talk soon,"
+5031,customer,2026-03-04T09:43:00Z,I was charged twice this month.
+5031,agent,2026-03-04T10:43:00Z,"Hi there,
+
+I can see the second charge and have reversed it.
+
+Talk soon,"
+5032,customer,2026-03-11T09:56:00Z,Can I get an invoice for my payment?
+5032,agent,2026-03-11T10:56:00Z,"Hi there,
+
+Your invoice is attached.
+
+Talk soon,"
+5033,customer,2026-03-06T09:09:00Z,Can I move to the monthly plan?
+5033,agent,2026-03-06T10:09:00Z,"Hi there,
+
+I have moved you to the monthly plan from your next payment.
+
+Talk soon,"
+5034,customer,2026-03-13T09:22:00Z,Do you have an affiliate programme?
+5034,agent,2026-03-13T10:22:00Z,"Hi there,
+
+Not yet. We will announce it in the community when we do.
+
+Talk soon,"
+5035,customer,2026-03-08T09:35:00Z,Thank you for the live session yesterday.
+5035,agent,2026-03-08T10:35:00Z,"Hi there,
+
+Glad you enjoyed it.
+
+Talk soon,"

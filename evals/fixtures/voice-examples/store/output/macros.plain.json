@@ -1,0 +1,37 @@
+{
+  "platform": "Plain text",
+  "checked": "2026-12-11",
+  "import": "copy_paste",
+  "endpoint": null,
+  "before_import": "Resolve every [FILL] and [CONFIRM] first.",
+  "macros": [
+    {
+      "name": "Where is my order",
+      "body_text": "Hi [first name],\n\nThanks for getting in touch. I've checked order #[order number] and it's on its way. Standard delivery takes [CONFIRM: delivery time, 3-5 or 5-7 business days].\n\nHere's your tracking link: [tracking link]\n\nIf it hasn't arrived by then, just reply to this email and I'll send a replacement.\n\nBest,\n[your first name]"
+    },
+    {
+      "name": "Return or refund request",
+      "body_text": "Hi [first name],\n\nNo problem at all. You can return anything within 30 days of delivery, opened or not.\n\nI've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you, and you'll see it back on your card within [CONFIRM: how long a refund takes to arrive, 5 or 10 business days].\n\nLet me know if you need anything else.\n\nBest,\n[your first name]"
+    },
+    {
+      "name": "Damaged, faulty or wrong item",
+      "body_text": "Hi [first name],\n\nI'm so sorry it arrived like that. That's not the standard we pack to.\n\nI've sent a replacement today by tracked post, and it will be with you within 3 business days. [CONFIRM: damaged item, keep or send back]\n\nLet me know if the new one isn't perfect.\n\nBest,\n[your first name]"
+    },
+    {
+      "name": "Discount code or promotion",
+      "body_text": "Hi [first name],\n\nThanks for flagging this. [FILL: why the code didn't work, for example it expired or only works on a first order]\n\nI've made you a new one that works on any order: [FILL: new code]. It's valid for 7 days.\n\nJust reply here if it doesn't apply at checkout.\n\nBest,\n[your first name]"
+    },
+    {
+      "name": "Product or pre-sale question",
+      "body_text": "Hi [first name],\n\nGood question. [FILL: the answer, in one or two sentences] The full ingredient list is on the product page.\n\nIf you'd like, tell me what else is in your routine and I'll suggest how to fit it in.\n\nBest,\n[your first name]"
+    },
+    {
+      "name": "Billing problem or double charge",
+      "body_text": "Hi [first name],\n\nI'm sorry about that. You're right, the payment went through twice. I've refunded the second charge of [FILL: amount] today.\n\nYou'll see the refund back on your card within [CONFIRM: how long a refund takes to arrive, 5 or 10 business days]. Just reply here if it hasn't shown up by then.\n\nBest,\n[your first name]"
+    },
+    {
+      "name": "Cancel or pause a subscription",
+      "body_text": "Hi [first name],\n\nThat's done. I've cancelled your subscription and you won't be charged again.\n\nIf you'd like to restart it later, just reply to this email and I'll set it up.\n\nBest,\n[your first name]"
+    }
+  ]
+}

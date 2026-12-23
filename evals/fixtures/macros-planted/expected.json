@@ -1,0 +1,40 @@
+{
+  "dir": "evals/fixtures/voice-examples/store/output",
+  "profile": "evals/fixtures/voice-examples/store/input/profile.json",
+  "errors": {
+    "ok": [],
+    "unknown-token": ["macro.unknown_token"],
+    "platform-syntax": ["macro.platform_syntax_in_source"],
+    "wrong-window": ["macro.unsupported_fact", "macro.window_differs_from_policy"],
+    "invented-fact": ["macro.unsupported_fact"],
+    "pii": ["macro.pii"],
+    "threat": ["macro.banned.accusation", "macro.banned.dispute_fee", "macro.banned.legal_threat", "macro.too_few_replies"],
+    "blame": ["macro.banned.blame"],
+    "too-few": ["macro.too_few_replies"],
+    "draft-left": ["macro.draft_left"],
+    "empty": ["macro.empty_body"],
+    "review-ask": ["macro.banned.review_request"]
+  },
+  "platform_text": [
+    {"platform": "gorgias", "text": "Hi {{ticket.customer.firstname}}, from {{current_user.firstname}}", "rules": []},
+    {"platform": "gorgias", "text": "Hi {{customer.first_name}},", "rules": ["macro.bad_variable"]},
+    {"platform": "gorgias", "text": "Hi {{ticket.customer.first_name}},", "rules": ["macro.bad_variable"]},
+    {"platform": "gorgias", "text": "Order {{ticket.customer.integrations.shopify.orders[0].name}}", "rules": ["macro.bad_variable"]},
+    {"platform": "gorgias", "text": "Hi {%customer.firstName%},", "rules": ["macro.wrong_syntax"]},
+    {"platform": "gorgias", "text": "Hi {customer_first_name},", "rules": ["macro.neutral_token_left"]},
+    {"platform": "zendesk", "text": "Hi {{ticket.requester.first_name}}, ticket {{ticket.id}}, {{current_user.first_name}}", "rules": []},
+    {"platform": "zendesk", "text": "Hi {{ticket.customer.firstname}},", "rules": ["macro.bad_variable"]},
+    {"platform": "zendesk", "text": "Hi {{ticket.requester.firstname}},", "rules": ["macro.bad_variable"]},
+    {"platform": "helpscout", "text": "Hi {%customer.firstName,fallback=there%}, {%user.firstName%} #{%conversation.number%}", "rules": []},
+    {"platform": "helpscout", "text": "Hi {%customer.firstName,fallback=friend%},", "rules": []},
+    {"platform": "helpscout", "text": "Hi {%customer.first_name%},", "rules": ["macro.bad_variable"]},
+    {"platform": "helpscout", "text": "Re: {%conversation.subject%}", "rules": ["macro.bad_variable"]},
+    {"platform": "helpscout", "text": "Hi {{ticket.requester.first_name}},", "rules": ["macro.wrong_syntax"]},
+    {"platform": "intercom", "text": "Hi {{first_name|fallback:\"there\"}},", "rules": []},
+    {"platform": "intercom", "text": "Hi {{ first_name | fallback:\"friend\" }},", "rules": []},
+    {"platform": "intercom", "text": "Hi {{first_name}},", "rules": ["macro.bad_variable"]},
+    {"platform": "intercom", "text": "Hi {{user.name}},", "rules": ["macro.bad_variable"]},
+    {"platform": "plain", "text": "Hi [first name], from [your first name]", "rules": []},
+    {"platform": "plain", "text": "Hi {{ticket.customer.firstname}},", "rules": ["macro.wrong_syntax"]}
+  ]
+}

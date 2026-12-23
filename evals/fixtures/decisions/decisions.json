@@ -1,0 +1,171 @@
+{
+  "how": "Read each ticket in full. Set decision to one value from decisions_vocabulary, or \"other: what\". List only conditions the ticket text shows, from conditions_vocabulary or \"other: what\". agent_reason_quote is the agent's stated reason, copied exactly from that ticket's agent reply, or \"\" if none was given. customer_quote is the customer's words that show the situation, copied exactly, or \"\". exception is true only when the agent says this is an exception. A ticket with two decisions gets two records. A ticket with none gets decision \"none\". matched and reason_sentences are hints from the script. Save as decisions.json, then run decisions.py tally.",
+  "decisions_vocabulary": {
+    "refund_full": "Full refund",
+    "refund_partial": "Partial refund",
+    "refund_refused": "Refund refused",
+    "replacement": "Replacement sent",
+    "exchange": "Exchange",
+    "store_credit": "Store credit",
+    "discount": "Discount or goodwill code",
+    "escalated": "Passed to a manager or another team",
+    "request_refused": "Other request refused",
+    "none": "No decision in this ticket"
+  },
+  "conditions_vocabulary": {
+    "within_window": "Inside the return window",
+    "outside_window": "Outside the return window",
+    "item_unopened": "Item unopened",
+    "item_opened": "Item opened",
+    "item_used": "Item used",
+    "item_damaged": "Item arrived damaged",
+    "item_faulty": "Item faulty or stopped working",
+    "wrong_item": "Wrong item sent",
+    "item_missing": "Parcel lost or never arrived",
+    "late_delivery": "Delivery late",
+    "not_as_described": "Not as described",
+    "changed_mind": "Customer changed their mind",
+    "did_not_suit": "Did not suit or fit the customer",
+    "reaction": "Customer reports a reaction to the product",
+    "duplicate_charge": "Charged twice",
+    "forgot_to_cancel": "Forgot to cancel a subscription",
+    "subscription": "Subscription order",
+    "one_off": "One-off order",
+    "digital_product": "Digital product or course",
+    "repeat_contact": "Customer has written in before about this",
+    "mentions_bank": "Customer mentions their bank, a chargeback or a dispute",
+    "loyal_customer": "Customer says they have ordered before",
+    "first_order": "Customer says it is their first order"
+  },
+  "records": [
+    {
+      "ticket": "T-0001",
+      "decision": "refund_refused",
+      "conditions": [
+        "outside_window",
+        "changed_mind"
+      ],
+      "exception": false,
+      "agent_reason_quote": "because it's outside our 30-day return window",
+      "customer_quote": "I changed my mind about the Sea Fennel Serum"
+    },
+    {
+      "ticket": "T-0002",
+      "decision": "refund_refused",
+      "conditions": [
+        "outside_window",
+        "changed_mind"
+      ],
+      "exception": false,
+      "agent_reason_quote": "since the order is more than 30 days old",
+      "customer_quote": "I changed my mind."
+    },
+    {
+      "ticket": "T-0003",
+      "decision": "store_credit",
+      "conditions": [
+        "outside_window",
+        "changed_mind"
+      ],
+      "exception": true,
+      "agent_reason_quote": "as a one-time exception I've added the full amount as store credit to your account",
+      "customer_quote": "I changed my mind about the moisturiser."
+    },
+    {
+      "ticket": "T-0004",
+      "decision": "refund_full",
+      "conditions": [
+        "outside_window",
+        "changed_mind"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": "I've changed my mind on the eye balm. I ordered it two months ago."
+    },
+    {
+      "ticket": "T-0005",
+      "decision": "refund_full",
+      "conditions": [
+        "outside_window",
+        "item_damaged"
+      ],
+      "exception": false,
+      "agent_reason_quote": "because it arrived damaged, even though it's been longer than 30 days",
+      "customer_quote": "arrived damaged, the lid was cracked"
+    },
+    {
+      "ticket": "T-0006",
+      "decision": "refund_full",
+      "conditions": [
+        "outside_window",
+        "item_damaged"
+      ],
+      "exception": false,
+      "agent_reason_quote": "since the bottle arrived damaged",
+      "customer_quote": "My serum arrived damaged"
+    },
+    {
+      "ticket": "T-0007",
+      "decision": "replacement",
+      "conditions": [
+        "within_window",
+        "item_damaged"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": "the cleanser arrived damaged yesterday"
+    },
+    {
+      "ticket": "T-0008",
+      "decision": "replacement",
+      "conditions": [
+        "within_window",
+        "item_damaged"
+      ],
+      "exception": false,
+      "agent_reason_quote": "so you're not left without it",
+      "customer_quote": "the eye balm arrived damaged"
+    },
+    {
+      "ticket": "T-0009",
+      "decision": "refund_partial",
+      "conditions": [
+        "subscription",
+        "forgot_to_cancel"
+      ],
+      "exception": true,
+      "agent_reason_quote": "As a one-time exception I've refunded half of this month's charge",
+      "customer_quote": "I forgot to cancel my subscription"
+    },
+    {
+      "ticket": "T-0010",
+      "decision": "escalated",
+      "conditions": [
+        "item_missing",
+        "repeat_contact",
+        "mentions_bank"
+      ],
+      "exception": false,
+      "agent_reason_quote": "because this is the third time you've contacted us",
+      "customer_quote": "If I don't hear back today I'm going to my bank."
+    },
+    {
+      "ticket": "T-0011",
+      "decision": "none",
+      "conditions": [],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0014",
+      "decision": "discount",
+      "conditions": [
+        "late_delivery"
+      ],
+      "exception": false,
+      "agent_reason_quote": "since your order took longer than it should have",
+      "customer_quote": "My order took three weeks to arrive."
+    }
+  ]
+}

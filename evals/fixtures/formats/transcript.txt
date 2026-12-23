@@ -1,0 +1,158 @@
+Customer: Hi, the Kelp Cleanser isn't right for my skin and I'd like to return it. Order #SM48000. What do I need to do?
+
+Thanks,
+Yuki
+Agent (Maya): Hi Yuki,
+
+No problem at all. You can return anything within 30 days of delivery, opened or not.
+
+I've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you and you'll see the refund back on your card within 5 business days.
+
+Let me know if you need anything else.
+
+Best,
+Maya
+---
+Customer: Please cancel my subscription for the Sea Fennel Serum. I have too much at home. Account email rosalind.haddad18@mail.example.
+
+Rosalind
+Agent (Priya): Hi Rosalind,
+
+I've cancelled your subscription today, so there won't be any more charges.
+
+Thanks for being with us. Let me know if I can help with anything else.
+
+Best,
+Priya
+---
+Customer: Hi, I ordered the Tidewater Moisturiser on the 2nd and it still hasn't arrived. My order number is #SM48074. Can you tell me where it is?
+
+Thanks,
+Emeka Solberg
+Agent (Maya): Hi Emeka,
+
+Thanks for getting in touch. I've checked order #SM48074 and it left our studio on Monday. Standard delivery takes 3-5 business days, so it should be with you by Friday.
+
+Here's your tracking link: https://track.courier.example/t/20565826
+
+If it hasn't arrived by then, just reply to this email and I'll send a replacement.
+
+Best,
+Maya
+---
+Customer: My Samphire Eye Balm arrived cracked and it has leaked all over the box. Order #SM48111. Photos attached.
+
+Carys Gallagher
+555-0163
+Agent (Tom): Hello Carys,
+
+Thank you for reaching out. We apologize for any inconvenience caused by the damaged item. We are sorry for the trouble.
+
+Kindly return the item to us so that we may inspect it. Once received, a replacement will be dispatched. Please be advised that this can take 5-7 business days.
+
+Kind regards,
+Tom
+Support Team
+---
+Customer: Where is my order #SM48148? The tracking number 1Z999AA120567652 hasn't updated in five days. Please call me on (617) 555-0109 if that's easier.
+
+Mateo
+Agent (Maya): Hi Mateo,
+
+I'm sorry your order is taking longer than it should. I've looked at the tracking and the parcel is with the courier now. Delivery usually takes 3-5 business days from dispatch.
+
+I'll check on it again on Thursday. If it still hasn't moved, I'll send a new one the same day.
+
+Let me know if anything else comes up.
+
+Best,
+Maya
+---
+Customer: I put the wrong address on order #SM48185. It should go to 47 Mill Court, Portland, OR 97214. Can you change it?
+
+Ingrid
+Agent (Priya): Hi Ingrid,
+
+Thanks for letting me know so quickly. I've corrected the address and your order will ship today.
+
+Just reply here if you spot anything else.
+
+Best,
+Priya
+Customer: Thank you Priya, that's great.
+
+Ingrid
+---
+Customer: Hello, my parcel says delivered but nothing is here. Order #SM48222, shipped to 54 Tannery Row, Asheville, NC 28801. Can you check?
+
+Declan Beaumont
+Agent (Tom): Hello Declan,
+
+Thank you for reaching out. Your order has been dispatched and is in transit. Please be advised that delivery takes 5-7 business days.
+
+You can track the parcel here: https://track.courier.example/t/20569478
+
+Please do not hesitate to contact us if you require further assistance.
+
+Kind regards,
+Tom
+Support Team
+---
+Customer: I'm still waiting on order #SM48259. When will it arrive? My email is soraya.oduya24@mail.example in case you need it.
+Agent (Maya): Hi Soraya,
+
+Thanks for letting me know. The courier has marked it as delivered, so I've opened a trace with them today. That takes up to 2 business days.
+
+If they can't find it, I'll send a replacement straight away. Just reply here if it turns up in the meantime.
+
+Best,
+Maya
+---
+Customer: You sent me the wrong item. I ordered the Kelp Cleanser and got something else. Order #SM48296.
+
+Regards,
+Wendell
+Agent (Priya): Hi Wendell,
+
+I'm really sorry about this. I've arranged a replacement and it ships today. You'll have it within 3 business days.
+
+You don't need to return the broken one. Let me know when the new one arrives.
+
+Best,
+Priya
+---
+Customer: The pump on the Sea Fennel Serum is broken and doesn't work. I bought it two weeks ago, order #SM48333, card ending in 5241.
+Agent (Maya): Hi Beatrix,
+
+I'm so sorry it arrived like that. That's not the standard we pack to.
+
+I've sent a replacement today by tracked post, and it will be with you within 3 business days. There's no need to send the damaged one back.
+
+Let me know if the new one isn't perfect.
+
+Best,
+Maya
+---
+Customer: Is the Tidewater Moisturiser safe for sensitive skin? Does it have any fragrance in it?
+
+Kwame
+Agent (Maya): Hi Kwame,
+
+Good question. Yes, it's fragrance free and we made it with sensitive skin in mind. The full ingredient list is on the product page.
+
+If you'd like, tell me what else is in your routine and I'll suggest how to fit it in.
+
+Best,
+Maya
+---
+Customer: The discount code WELCOME10 doesn't work at checkout. Can you help?
+
+Odalys
+Agent (Priya): Hi Odalys,
+
+Thanks for flagging this. That code expired last week. I've created a fresh one for you and it's valid for 7 days.
+
+Just reply here if it doesn't apply at checkout.
+
+Best,
+Priya

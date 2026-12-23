@@ -1,0 +1,147 @@
+{
+  "conflicts": 2,
+  "topics": [
+    {
+      "id": "return_window",
+      "topic": "return_window",
+      "label": "Return or refund window",
+      "values": [
+        {
+          "value": "14 days",
+          "n": 5,
+          "refs": [
+            "T-0001",
+            "T-0008",
+            "T-0011",
+            "T-0019",
+            "T-0021"
+          ],
+          "agents": {
+            "Bex": 5
+          },
+          "examples": [
+            {
+              "ref": "T-0001",
+              "quote": "We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.",
+              "agent": "Bex"
+            },
+            {
+              "ref": "T-0008",
+              "quote": "We have a 14-day money-back guarantee and you're inside it, so I've refunded you in full.",
+              "agent": "Bex"
+            },
+            {
+              "ref": "T-0011",
+              "quote": "I've refunded the $149.00 just now under our 14-day money-back guarantee.",
+              "agent": "Bex"
+            }
+          ]
+        },
+        {
+          "value": "30 days",
+          "n": 3,
+          "refs": [
+            "T-0002",
+            "T-0020",
+            "T-0022"
+          ],
+          "agents": {
+            "Joss": 3
+          },
+          "examples": [
+            {
+              "ref": "T-0002",
+              "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+              "agent": "Joss"
+            },
+            {
+              "ref": "T-0020",
+              "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+              "agent": "Joss"
+            },
+            {
+              "ref": "T-0022",
+              "quote": "Refunds are available within 30 days of purchase, and you're well inside that.",
+              "agent": "Joss"
+            }
+          ]
+        }
+      ],
+      "conflict": true
+    },
+    {
+      "id": "access_length",
+      "topic": "access_length",
+      "label": "How long course or product access lasts",
+      "values": [
+        {
+          "value": "lifetime",
+          "n": 2,
+          "refs": [
+            "T-0009",
+            "T-0016"
+          ],
+          "agents": {
+            "Bex": 2
+          },
+          "examples": [
+            {
+              "ref": "T-0009",
+              "quote": "You get lifetime access to the course, so there's no rush.",
+              "agent": "Bex"
+            },
+            {
+              "ref": "T-0016",
+              "quote": "You get lifetime access to the course, so there's no rush.",
+              "agent": "Bex"
+            }
+          ]
+        },
+        {
+          "value": "12 months",
+          "n": 1,
+          "refs": [
+            "T-0007"
+          ],
+          "agents": {
+            "Joss": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0007",
+              "quote": "You keep access to the course for 12 months from purchase, so you've got plenty of time.",
+              "agent": "Joss"
+            }
+          ]
+        }
+      ],
+      "conflict": true
+    },
+    {
+      "id": "refund_processing_time",
+      "topic": "refund_processing_time",
+      "label": "How long a refund takes to arrive",
+      "values": [
+        {
+          "value": "5 business days",
+          "n": 1,
+          "refs": [
+            "T-0024"
+          ],
+          "agents": {
+            "Bex": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0024",
+              "quote": "I've refunded the extra $149.00 and it'll be back on your card within 5 business days.",
+              "agent": "Bex"
+            }
+          ]
+        }
+      ],
+      "conflict": false
+    }
+  ],
+  "replies_read": 23
+}

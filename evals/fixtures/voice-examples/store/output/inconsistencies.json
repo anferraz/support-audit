@@ -1,0 +1,280 @@
+{
+  "conflicts": 4,
+  "topics": [
+    {
+      "id": "refund_processing_time",
+      "topic": "refund_processing_time",
+      "label": "How long a refund takes to arrive",
+      "values": [
+        {
+          "value": "5 business days",
+          "n": 9,
+          "refs": [
+            "T-0001",
+            "T-0016",
+            "T-0022",
+            "T-0023",
+            "T-0026",
+            "T-0033",
+            "T-0040",
+            "T-0042",
+            "T-0048"
+          ],
+          "agents": {
+            "Maya": 5,
+            "Priya": 4
+          },
+          "examples": [
+            {
+              "ref": "T-0001",
+              "quote": "Once the parcel is scanned by the courier, I'll refund you and you'll see the refund back on your card within 5 business days.",
+              "agent": "Maya"
+            },
+            {
+              "ref": "T-0016",
+              "quote": "I've refunded the duplicate payment just now, and it will appear on your statement within 5 business days.",
+              "agent": "Priya"
+            },
+            {
+              "ref": "T-0022",
+              "quote": "Your refund will be back on your card within 5 business days of us receiving it.",
+              "agent": "Priya"
+            }
+          ]
+        },
+        {
+          "value": "10 business days",
+          "n": 1,
+          "refs": [
+            "T-0017"
+          ],
+          "agents": {
+            "Tom": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0017",
+              "quote": "Please be advised that a refund can take up to 10 business days to appear on your statement.",
+              "agent": "Tom"
+            }
+          ]
+        }
+      ],
+      "conflict": true
+    },
+    {
+      "id": "return_window",
+      "topic": "return_window",
+      "label": "Return or refund window",
+      "values": [
+        {
+          "value": "30 days",
+          "n": 7,
+          "refs": [
+            "T-0001",
+            "T-0022",
+            "T-0026",
+            "T-0030",
+            "T-0042",
+            "T-0048",
+            "T-0050"
+          ],
+          "agents": {
+            "Maya": 4,
+            "Priya": 3
+          },
+          "examples": [
+            {
+              "ref": "T-0001",
+              "quote": "You can return anything within 30 days of delivery, opened or not.",
+              "agent": "Maya"
+            },
+            {
+              "ref": "T-0022",
+              "quote": "You have 30 days from delivery to return it, so there's plenty of time.",
+              "agent": "Priya"
+            },
+            {
+              "ref": "T-0026",
+              "quote": "We accept returns within 30 days of delivery.",
+              "agent": "Priya"
+            }
+          ]
+        },
+        {
+          "value": "14 days",
+          "n": 1,
+          "refs": [
+            "T-0017"
+          ],
+          "agents": {
+            "Tom": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0017",
+              "quote": "As per our policy, returns are accepted within 14 days of delivery.",
+              "agent": "Tom"
+            }
+          ]
+        }
+      ],
+      "conflict": true,
+      "policy_on_file": "30 days",
+      "differs_from_policy": [
+        "14 days"
+      ]
+    },
+    {
+      "id": "shipping_time",
+      "topic": "shipping_time",
+      "label": "Delivery time",
+      "values": [
+        {
+          "value": "3-5 business days",
+          "n": 4,
+          "refs": [
+            "T-0018",
+            "T-0032",
+            "T-0043",
+            "T-0046"
+          ],
+          "agents": {
+            "Maya": 2,
+            "Priya": 2
+          },
+          "examples": [
+            {
+              "ref": "T-0018",
+              "quote": "Delivery usually takes 3-5 business days from dispatch.",
+              "agent": "Maya"
+            },
+            {
+              "ref": "T-0032",
+              "quote": "Standard delivery takes 3-5 business days.",
+              "agent": "Priya"
+            },
+            {
+              "ref": "T-0043",
+              "quote": "Delivery usually takes 3-5 business days from dispatch.",
+              "agent": "Maya"
+            }
+          ]
+        },
+        {
+          "value": "5-7 business days",
+          "n": 3,
+          "refs": [
+            "T-0007",
+            "T-0014",
+            "T-0024"
+          ],
+          "agents": {
+            "Tom": 3
+          },
+          "examples": [
+            {
+              "ref": "T-0007",
+              "quote": "Please be advised that delivery takes 5-7 business days.",
+              "agent": "Tom"
+            },
+            {
+              "ref": "T-0014",
+              "quote": "Delivery normally takes 5-7 business days, and we apologize for any inconvenience this may have caused.",
+              "agent": "Tom"
+            },
+            {
+              "ref": "T-0024",
+              "quote": "Please be advised that delivery takes 5-7 business days.",
+              "agent": "Tom"
+            }
+          ]
+        }
+      ],
+      "conflict": true
+    },
+    {
+      "id": "return_shipping_cost",
+      "topic": "return_shipping_cost",
+      "label": "Who pays for return shipping",
+      "values": [
+        {
+          "value": "business pays",
+          "n": 5,
+          "refs": [
+            "T-0001",
+            "T-0026",
+            "T-0030",
+            "T-0048",
+            "T-0050"
+          ],
+          "agents": {
+            "Maya": 4,
+            "Priya": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0001",
+              "quote": "I've attached a prepaid return label, so there's no cost to you.",
+              "agent": "Maya"
+            },
+            {
+              "ref": "T-0026",
+              "quote": "I've emailed you a prepaid label for the return.",
+              "agent": "Priya"
+            },
+            {
+              "ref": "T-0030",
+              "quote": "Here's your prepaid return label: [URL]",
+              "agent": "Maya"
+            }
+          ]
+        },
+        {
+          "value": "customer pays",
+          "n": 1,
+          "refs": [
+            "T-0017"
+          ],
+          "agents": {
+            "Tom": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0017",
+              "quote": "Unfortunately return shipping is at your own expense.",
+              "agent": "Tom"
+            }
+          ]
+        }
+      ],
+      "conflict": true
+    },
+    {
+      "id": "cancellation_notice",
+      "topic": "cancellation_notice",
+      "label": "Notice needed to cancel or change before renewal",
+      "values": [
+        {
+          "value": "5 days",
+          "n": 1,
+          "refs": [
+            "T-0027"
+          ],
+          "agents": {
+            "Tom": 1
+          },
+          "examples": [
+            {
+              "ref": "T-0027",
+              "quote": "Please be advised that changes must be made at least 5 days before the renewal date.",
+              "agent": "Tom"
+            }
+          ]
+        }
+      ],
+      "conflict": false
+    }
+  ],
+  "replies_read": 45
+}

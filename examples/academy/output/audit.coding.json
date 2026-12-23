@@ -1,0 +1,260 @@
+{
+  "brand": "Your Academy",
+  "business": "course",
+  "types": {
+    "labels": {
+      "access": "Cannot log in or lost access",
+      "refund": "Refund request",
+      "lesson": "Question about a lesson",
+      "billing": "Billing",
+      "other": "Other"
+    },
+    "of": {
+      "T-0001": "access",
+      "T-0002": "access",
+      "T-0003": "access",
+      "T-0004": "access",
+      "T-0005": "access",
+      "T-0006": "access",
+      "T-0007": "access",
+      "T-0008": "access",
+      "T-0009": "access",
+      "T-0010": "access",
+      "T-0011": "access",
+      "T-0012": "access",
+      "T-0013": "refund",
+      "T-0014": "refund",
+      "T-0015": "refund",
+      "T-0016": "refund",
+      "T-0017": "refund",
+      "T-0018": "refund",
+      "T-0019": "refund",
+      "T-0020": "refund",
+      "T-0021": "refund",
+      "T-0022": "refund",
+      "T-0023": "refund",
+      "T-0024": "lesson",
+      "T-0025": "lesson",
+      "T-0026": "lesson",
+      "T-0027": "lesson",
+      "T-0028": "lesson",
+      "T-0029": "lesson",
+      "T-0030": "lesson",
+      "T-0031": "billing",
+      "T-0032": "billing",
+      "T-0033": "billing",
+      "T-0034": "other",
+      "T-0035": "other"
+    }
+  },
+  "counts": [
+    {
+      "name": "access_link",
+      "pattern": "new password link",
+      "role": "agent",
+      "in": "type:access"
+    },
+    {
+      "name": "refund_call",
+      "pattern": "call with a coach",
+      "role": "agent",
+      "in": "type:refund"
+    },
+    {
+      "name": "refund_done",
+      "tickets": [
+        "T-0016",
+        "T-0017",
+        "T-0018",
+        "T-0019",
+        "T-0023"
+      ]
+    },
+    {
+      "name": "refund_refused",
+      "tickets": [
+        "T-0020",
+        "T-0021",
+        "T-0022"
+      ]
+    },
+    {
+      "name": "window_14",
+      "pattern": "14 days",
+      "role": "agent"
+    },
+    {
+      "name": "window_30",
+      "pattern": "30 days",
+      "role": "agent"
+    },
+    {
+      "name": "refused_14",
+      "tickets": [
+        "T-0020",
+        "T-0021"
+      ]
+    },
+    {
+      "name": "refused_30",
+      "tickets": [
+        "T-0022"
+      ]
+    },
+    {
+      "name": "refund_late_done",
+      "tickets": [
+        "T-0023"
+      ]
+    },
+    {
+      "name": "refund_in_window",
+      "tickets": [
+        "T-0016",
+        "T-0017",
+        "T-0018",
+        "T-0019"
+      ]
+    }
+  ],
+  "evidence": [],
+  "summary": {
+    "title": "A third of Your Academy's tickets are members who cannot log in, and the refund window is 14 days in 6 replies and 30 days in 1.",
+    "kpis": [
+      {
+        "value": "12 of 35",
+        "label": "tickets are a member who cannot log in"
+      },
+      {
+        "value": "10 of 12",
+        "label": "of them got the same paragraph back"
+      },
+      {
+        "value": "14 or 30",
+        "label": "days to ask for a refund, depending on the reply"
+      }
+    ],
+    "findings": [
+      {
+        "section": "mix",
+        "head": "A third of the queue is access.",
+        "body": "12 of 35 tickets are a member who cannot log in or lost access. 10 got the same paragraph with a new password link.",
+        "detail": ""
+      },
+      {
+        "section": "paths",
+        "head": "A refund request is met with a call before a refund.",
+        "body": "7 of 11 refund requests were offered a call with a coach. 5 were refunded and 3 were refused.",
+        "detail": "The refusals name two windows: 14 days in 2 replies, 30 days in 1. One member past both was refunded."
+      },
+      {
+        "section": "next",
+        "head": "Next step.",
+        "body": "Three decisions for the owner settle the answers that change.",
+        "detail": ""
+      }
+    ]
+  },
+  "mix": {
+    "title": "A third of the tickets are members who cannot log in, and 10 of the 12 got the same paragraph",
+    "note": "One member writes: “This is the third time I am asking.” [T-0010]",
+    "facts": [],
+    "takeaway": ""
+  },
+  "reused": {
+    "title": "",
+    "labels": {},
+    "note": "",
+    "mismatch": [],
+    "takeaway": ""
+  },
+  "paths": {
+    "title": "A refund request is offered a call first. Inside 14 days it is refunded, and past that the answer depends on the reply.",
+    "paths": [
+      {
+        "heading": "A member asks for a refund",
+        "set": "type:refund",
+        "steps": [
+          {
+            "label": "Offer a call with a coach",
+            "set": "refund_call",
+            "text": "“Many members find that a call with a coach helps, and I can book one for you this week.” [T-0013]"
+          },
+          {
+            "label": "Inside 14 days: refund in full",
+            "set": "refund_in_window",
+            "text": "“You are inside the 14 days, so I have refunded your payment in full.” [T-0016]"
+          },
+          {
+            "label": "Past the window: refuse",
+            "set": "refund_refused",
+            "text": "“Our refund window is 14 days from the day you joined” [T-0020]\n“Refunds are available for 30 days after purchase” [T-0022]"
+          },
+          {
+            "label": "Or refund anyway",
+            "set": "refund_late_done",
+            "text": "“I have refunded your payment in full as a one-time exception.” [T-0023]"
+          }
+        ]
+      }
+    ],
+    "takeaway": "**How the team arrives at the decision:** how long ago the member joined. The replies give two answers for how long that is."
+  },
+  "outcomes": {
+    "title": "",
+    "groups": [
+      {
+        "heading": "11 refund requests, by how the ticket ended",
+        "outcomes": {
+          "Refunded": "refund_done",
+          "Offered a call, no answer yet": [
+            "T-0013",
+            "T-0014",
+            "T-0015"
+          ],
+          "Refused": "refund_refused"
+        },
+        "reasons": {
+          "heading": "Window named in the 3 refusals",
+          "rows": [
+            {
+              "label": "14 days",
+              "set": "refused_14",
+              "text": "“Our refund window is 14 days from the day you joined” [T-0020]"
+            },
+            {
+              "label": "30 days",
+              "set": "refused_30",
+              "text": "“Refunds are available for 30 days after purchase” [T-0022]"
+            }
+          ]
+        }
+      }
+    ],
+    "narrow": [],
+    "takeaway": ""
+  },
+  "next": {
+    "title": "Three decisions settle the answers that change",
+    "decisions": [
+      {
+        "question": "Is the refund window 14 days or 30 days?",
+        "shows": "14 days in 6 replies, 30 days in 1."
+      },
+      {
+        "question": "Does a member past the window ever get a refund?",
+        "shows": "3 were refused. 1 was refunded as a one-time exception."
+      },
+      {
+        "question": "Is the call offered before every refund?",
+        "shows": "7 of 11 refund requests were offered a call. 4 were not."
+      }
+    ],
+    "boxes": [
+      {
+        "heading": "What this audit covers",
+        "text": "35 tickets is a small sample. The two request types with the most tickets are covered, access and refunds."
+      }
+    ]
+  }
+}

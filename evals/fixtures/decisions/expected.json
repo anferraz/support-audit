@@ -1,0 +1,7 @@
+{
+  "candidates": ["T-0001", "T-0002", "T-0003", "T-0004", "T-0005", "T-0006", "T-0007", "T-0008", "T-0009", "T-0010", "T-0011", "T-0014"],
+  "not_candidates": {"T-0012": "no decision words", "T-0013": "held out for the side-by-side test"},
+  "planted_conflict": "Outside the return window + Customer changed their mind",
+  "planted_conflict_decisions": ["Refund refused", "Full refund", "Store credit"],
+  "unanimous": ["Inside the return window + Item arrived damaged", "Outside the return window + Item arrived damaged"]
+}

@@ -1,0 +1,128 @@
+{
+  "platform": "Zendesk",
+  "checked": "2026-12-11",
+  "import": "api",
+  "endpoint": "POST /api/v2/macros",
+  "before_import": "Resolve every [FILL] and [CONFIRM] first. Not confirmed: The `| default:` filter in macros. Order and tracking placeholders depend on custom fields or an integration and are left as [FILL] notes. The value format of `comment_value_html` is not specified, so the JSON uses `comment_value` with plain text.",
+  "macros": [
+    {
+      "macro": {
+        "title": "Where is my order",
+        "active": false,
+        "description": "Written from 15 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nThanks for getting in touch. I've checked order #[FILL: order number] and it's on its way. Standard delivery takes [CONFIRM: delivery time, 3-5 or 5-7 business days].\n\nHere's your tracking link: [FILL: tracking link]\n\nIf it hasn't arrived by then, just reply to this email and I'll send a replacement.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "macro": {
+        "title": "Return or refund request",
+        "active": false,
+        "description": "Written from 8 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nNo problem at all. You can return anything within 30 days of delivery, opened or not.\n\nI've attached a prepaid return label, so there's no cost to you. Once the parcel is scanned by the courier, I'll refund you, and you'll see it back on your card within [CONFIRM: how long a refund takes to arrive, 5 or 10 business days].\n\nLet me know if you need anything else.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "macro": {
+        "title": "Damaged, faulty or wrong item",
+        "active": false,
+        "description": "Written from 6 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nI'm so sorry it arrived like that. That's not the standard we pack to.\n\nI've sent a replacement today by tracked post, and it will be with you within 3 business days. [CONFIRM: damaged item, keep or send back]\n\nLet me know if the new one isn't perfect.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "macro": {
+        "title": "Discount code or promotion",
+        "active": false,
+        "description": "Written from 4 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nThanks for flagging this. [FILL: why the code didn't work, for example it expired or only works on a first order]\n\nI've made you a new one that works on any order: [FILL: new code]. It's valid for 7 days.\n\nJust reply here if it doesn't apply at checkout.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "macro": {
+        "title": "Product or pre-sale question",
+        "active": false,
+        "description": "Written from 3 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nGood question. [FILL: the answer, in one or two sentences] The full ingredient list is on the product page.\n\nIf you'd like, tell me what else is in your routine and I'll suggest how to fit it in.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "macro": {
+        "title": "Billing problem or double charge",
+        "active": false,
+        "description": "Written from 3 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nI'm sorry about that. You're right, the payment went through twice. I've refunded the second charge of [FILL: amount] today.\n\nYou'll see the refund back on your card within [CONFIRM: how long a refund takes to arrive, 5 or 10 business days]. Just reply here if it hasn't shown up by then.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    },
+    {
+      "macro": {
+        "title": "Cancel or pause a subscription",
+        "active": false,
+        "description": "Written from 3 past replies. Review before activating.",
+        "actions": [
+          {
+            "field": "comment_value",
+            "value": "Hi {{ticket.requester.first_name}},\n\nThat's done. I've cancelled your subscription and you won't be charged again.\n\nIf you'd like to restart it later, just reply to this email and I'll set it up.\n\nBest,\n{{current_user.first_name}}"
+          },
+          {
+            "field": "comment_mode_is_public",
+            "value": true
+          }
+        ]
+      }
+    }
+  ]
+}

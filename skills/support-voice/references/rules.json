@@ -1,0 +1,979 @@
+{
+  "best_practices": [
+    {
+      "gap": "Promises an update or an action and gives no day or time",
+      "id": "time_on_promise",
+      "metric": "bp.promise_without_time",
+      "min_share": 0.2,
+      "practice": "When a reply promises something (an update, a call, a refund, a delivery), say when: a day, a date or a number of days.",
+      "sources": [
+        "B3",
+        "B4"
+      ],
+      "weight": 3
+    },
+    {
+      "gap": "Says no and offers nothing else",
+      "id": "alternative_on_refusal",
+      "metric": "bp.refusal_without_alternative",
+      "min_share": 0.2,
+      "practice": "When the answer is no, say in the same reply what the customer can do instead.",
+      "sources": [
+        "B5"
+      ],
+      "weight": 3
+    },
+    {
+      "gap": "Asks for an order number or email the customer already gave",
+      "id": "no_repeat_questions",
+      "metric": "bp.asks_for_given_detail",
+      "min_share": 0.2,
+      "practice": "Do not ask for a detail the customer already gave in the ticket. Look it up, or say which detail is missing and why.",
+      "sources": [
+        "B7"
+      ],
+      "weight": 3
+    },
+    {
+      "gap": "Sends a password in the reply",
+      "id": "no_passwords",
+      "metric": "bp.password_in_reply",
+      "min_n": 1,
+      "min_share": 0.0,
+      "practice": "Send a password reset link, never a password.",
+      "sources": [
+        "B9"
+      ],
+      "weight": 3
+    },
+    {
+      "gap": "Reply is not signed by a person",
+      "id": "sign_name",
+      "metric": "signoff.no_agent_name",
+      "min_share": 0.5,
+      "practice": "Sign each reply with the agent's first name, for example \"Best, {first name}\". If the helpdesk already shows the agent's name in the From line, check that first: this counts the reply text only.",
+      "sources": [
+        "B1"
+      ],
+      "weight": 2
+    },
+    {
+      "gap": "Writes only as \"we\", never \"I\"",
+      "id": "first_person",
+      "metric": "person.we_only",
+      "min_share": 0.3,
+      "practice": "Let the agent say \"I\" for what they did and will do (\"I've refunded\", \"I'll check\"). Keep \"we\" for the business's rules.",
+      "sources": [
+        "B2"
+      ],
+      "weight": 2
+    },
+    {
+      "gap": "Apologises for a wait without thanking the customer for it",
+      "id": "thanks_for_patience",
+      "metric": "bp.delay_sorry_without_thanks",
+      "min_share": 0.3,
+      "practice": "When the customer waited, thank them for their patience. An apology can stay, but the thanks does more.",
+      "sources": [
+        "B6"
+      ],
+      "weight": 1
+    },
+    {
+      "gap": "Uses \"apologize for any inconvenience\" or \"unfortunately\"",
+      "id": "plain_phrases",
+      "metric": "bp.stock_service_phrase",
+      "min_share": 0.2,
+      "practice": "Name the actual problem and what is being done, instead of \"we apologize for any inconvenience\". Lead with what can be done, instead of \"unfortunately\".",
+      "sources": [
+        "B5"
+      ],
+      "weight": 1
+    },
+    {
+      "gap": "Has a paragraph over 60 words",
+      "id": "short_paragraphs",
+      "metric": "bp.long_paragraph",
+      "min_share": 0.2,
+      "practice": "Put the answer first and keep paragraphs short, so a customer who scans still finds it. The 60-word line is this tool's choice, not the source's.",
+      "sources": [
+        "B8"
+      ],
+      "weight": 1
+    }
+  ],
+  "bp_checked": "2026-12-23",
+  "bp_phrases": {
+    "alternative": [
+      "\\bhowever\\b",
+      "\\binstead\\b",
+      "\\balternative(ly)?\\b",
+      "\\bwhat (i|we) can do\\b",
+      "\\b(you're|you are) welcome to\\b",
+      "\\b(we|i) (can|could) (offer|arrange|send|help you|set up|give|provide|process|remove|refund|replace|extend|add|book)\\b",
+      "\\b(we'd|we would|i'd|i would) (love|like|be happy|be glad) to (offer|arrange|send|help)\\b",
+      "\\b(another|other) options?\\b",
+      "\\bonce (it|the order|your order|the item|the parcel|it's) (arrives|is delivered|has arrived)\\b",
+      "\\byou (can|may|could) (still|also|instead|request|return|use|try|book|contact|reach)\\b",
+      "\\bas a (replacement|gesture|goodwill)\\b",
+      "\\b(free|complimentary) (access|replacement|upgrade)\\b",
+      "\\bin the meantime\\b"
+    ],
+    "asks_email": [
+      "\\b(confirm|provide|share|send|let (us|me) know|what is|what's|reply with|need|give us|tell us)\\b.{0,40}\\bemail( address)?\\b"
+    ],
+    "asks_order": [
+      "\\b(confirm|provide|share|send|let (us|me) know|what is|what's|reply with|need|give us|tell us)\\b.{0,40}\\border (number|#|no\\b|id\\b)"
+    ],
+    "delay_apology": [
+      "\\b(sorry|apologi[sz]e|apologies)\\b.{0,60}\\b(delay|wait|waiting|keeping you|late|slow|took|long|sooner|response)\\b",
+      "\\b(delay|wait|waiting|delayed response)\\b.{0,30}\\b(sorry|apologi[sz]e|apologies)\\b"
+    ],
+    "patience_thanks": [
+      "\\bthank(s| you)\\b.{0,25}\\bfor (your )?(patience|waiting|bearing with|understanding|being patient)\\b",
+      "\\bappreciate (your|you) (patience|waiting|being patient)\\b"
+    ],
+    "promise": [
+      "\\b(we'll|we will|i'll|i will|we're going to|i'm going to)\\b",
+      "\\byou(?:'ll| will) (receive|be notified|get|hear|see)\\b",
+      "\\b(get back to you|be in touch|follow up with you|reach out to you|contact you)\\b",
+      "\\bwill be (in touch|sent|shipped|processed|refunded|contacted|notified|updated)\\b",
+      "\\bonce (we|it|the|they|our|your|this)\\b.{0,60}\\b(you will|you'll|we will|we'll|will be|i will|i'll)\\b"
+    ],
+    "refusal": [
+      "\\b(we|i)(?: are|'re| am|'m| were| was)? (unable|not able) to (?!find\\b|locate\\b|see\\b|reach\\b|get back\\b|reply\\b|respond\\b|answer\\b)",
+      "\\bunfortunately\\b[^.]{0,60}\\b((does not|doesn'?t) include|(is|are) not included|isn'?t included)\\b",
+      "\\b(we|i) (can't|cannot|can not|won't be able to)\\b",
+      "\\bno longer able to\\b",
+      "\\bnot (possible|eligible)\\b",
+      "\\b(we|i) (don't|do not) (currently )?(offer|provide|allow|accept|ship)\\b",
+      "\\b(has|have) been declined\\b",
+      "\\bwill not be (issued|refunded|approved|possible)\\b"
+    ],
+    "stock_service": [
+      "\\b(apologi[sz]e|apologies|sorry) for (any|the) inconvenience\\b",
+      "\\bunfortunately\\b"
+    ],
+    "when": [
+      "\\b(within|in|by|before|up to|after|about|around|for|approximately|roughly)\\s+(the\\s+)?(next\\s+)?(approximately |about |around |roughly |up to )?(\\d+|one|two|three|four|five|six|seven|ten|a few|24|48)\\s?((-|–|to)\\s?\\d+\\s?)?(business |working |calendar )?(hours?|days?|weeks?|minutes?)\\b",
+      "\\b\\d+\\s?((-|–|to)\\s?\\d+\\s?)?(business |working )?(hours?|days?|weeks?)\\b",
+      "\\b(on|by|this|next|until|from) (monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tue|wed|thu|fri)\\b",
+      "\\b(today|tomorrow|tonight|this (morning|afternoon|evening|week)|end of (the )?(day|week)|right away|straight away)\\b(?![^.!?\\n]*\\?)",
+      "\\b(on|by|before) (the )?\\d{1,2}(st|nd|rd|th)\\b",
+      "\\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]* \\d{1,2}\\b",
+      "\\b\\d{1,2}(:\\d\\d)? ?(am|pm)\\b"
+    ]
+  },
+  "bp_sources": {
+    "B1": {
+      "cite": "Gao, Rui and Sun, MIS Quarterly 47(3), 2023",
+      "status": "verified",
+      "url": "https://aisel.aisnet.org/misq/vol47/iss3/5"
+    },
+    "B10": {
+      "cite": "Stripe Docs, measuring disputes",
+      "status": "verified",
+      "url": "https://docs.stripe.com/disputes/measuring"
+    },
+    "B11": {
+      "cite": "Stripe, introduction to payment disputes",
+      "status": "verified",
+      "url": "https://stripe.com/ie/guides/introduction-to-payment-disputes"
+    },
+    "B2": {
+      "cite": "Packard, Moore and McFerran, Journal of Marketing Research 55(4), 2018",
+      "status": "verified",
+      "url": "https://www.msi.org/working-papers/how-can-i-help-you-the-impact-of-personal-pronoun-use-in-customerfirm-agent-interactions/"
+    },
+    "B3": {
+      "cite": "Packard and Berger, Journal of Consumer Research, 2021",
+      "status": "verified",
+      "url": "https://knowledge.wharton.upenn.edu/article/how-language-boosts-customer-satisfaction/"
+    },
+    "B4": {
+      "cite": "Atlassian Statuspage blog, 2017",
+      "status": "verified",
+      "url": "https://www.atlassian.com/blog/statuspage/customer-service-email"
+    },
+    "B5": {
+      "cite": "Help Scout, customer service phrases",
+      "status": "verified",
+      "url": "https://www.helpscout.com/blog/customer-service-phrases/"
+    },
+    "B6": {
+      "cite": "You, Yang, Wang and Deng, Journal of Marketing 84(2), 2020",
+      "status": "verified",
+      "url": "https://www.ama.org/2020/03/24/why-you-should-say-thank-you-and-not-sorry-after-most-service-failures/"
+    },
+    "B7": {
+      "cite": "Zendesk CX Trends 2026 press release, 2025",
+      "status": "verified",
+      "url": "https://www.zendesk.com/newsroom/press-releases/contextual-intelligence-becomes-the-new-standard-for-exceptional-customer-experience-in-2026/"
+    },
+    "B8": {
+      "cite": "Nielsen Norman Group, How People Read Online, 2020",
+      "status": "verified",
+      "url": "https://www.nngroup.com/articles/how-people-read-online/"
+    },
+    "B9": {
+      "cite": "OWASP Forgot Password Cheat Sheet",
+      "status": "verified",
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html"
+    }
+  },
+  "checked": "2026-12-11",
+  "fact_topics": [
+    {
+      "all": [
+        "\\b(return|refund|money[- ]back|exchange|send (it|them) back)",
+        "\\b(within|window|policy|guarantee|up to|have \\d+|\\d+[- ]day|from (delivery|purchase|the day)|of (delivery|purchase|receiving|receipt)|after (delivery|purchase))"
+      ],
+      "id": "return_window",
+      "label": "Return or refund window",
+      "none": [
+        "\\b(process|appear|show(s)? up|reach|bank|statement|issued|credited|back (on|in|to) your|take[s]? (up to )?\\d+|business days|working days|warranty|access)\\b"
+      ],
+      "profile_key": "refund_window_days",
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\brefund",
+        "\\b(process|appear|show(s)? up|reach|bank|statement|credited|back (on|in|to) your|take[s]?|see it|land)\\b"
+      ],
+      "id": "refund_processing_time",
+      "label": "How long a refund takes to arrive",
+      "none": [
+        "\\bwarranty\\b"
+      ],
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\b(ship(s|ped|ping|ment)?|deliver(y|ed|ies|s)?|arrive[sd]?|transit|on its way)\\b",
+        "\\b(take[s]?|within|in|usually|typically|normally|expect|allow|between|arrive)\\b"
+      ],
+      "id": "shipping_time",
+      "label": "Delivery time",
+      "none": [
+        "\\b(refund|return|warranty|leaves? our|processing time|packed\\b|replacement|trace\\b)"
+      ],
+      "qualifiers": {
+        "_skip": "\\b(it should|it will|it'll|you'll have it|you will have it|your (parcel|order|package) (should|will|is)|should be (with you|delivered)|will be (with you|delivered))\\b",
+        "express": "\\b(express|expedited|priority|next[- ]day|overnight)\\b",
+        "international": "\\b(international|overseas|outside (the )?(us|uk|eu|country)|abroad|worldwide|customs)\\b"
+      },
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\b(dispatch(ed|es)? within|leaves? our (warehouse|studio)|processing time|pack(ed)? and (ship|sent)|ship(s|ped)? out within|orders? (are |is )?(processed|packed))\\b"
+      ],
+      "id": "dispatch_time",
+      "label": "Time to dispatch an order",
+      "none": [
+        "\\b(refund|return|deliver)"
+      ],
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\breturn",
+        "\\b(label|shipping|postage|post it|send it back|cost)\\b"
+      ],
+      "categories": {
+        "business pays": "\\b(prepaid|pre-paid|free return|free of charge|we('ll| will)? cover|we('ll| will) pay|on us|at no cost|no cost to you|our expense|i('ve| have) attached a (return )?label|here('s| is) (a|your) (prepaid |return )?label)\\b",
+        "customer pays": "\\b(at your (own )?(cost|expense)|you('ll| will)? (need to |have to )?(pay|cover)|customers? (pay|cover|are responsible)|not (covered|refundable|included)|is(n't| not) (covered|free)|your responsibility|deducted from (your|the) refund)\\b"
+      },
+      "id": "return_shipping_cost",
+      "label": "Who pays for return shipping",
+      "none": []
+    },
+    {
+      "all": [
+        "\\brestocking\\b"
+      ],
+      "categories": {
+        "no fee": "\\b(no|without( a| any)?|don't charge( a| any)?|do not charge( a| any)?) restocking\\b"
+      },
+      "id": "restocking_fee",
+      "label": "Restocking fee",
+      "none": [],
+      "value": "(\\d{1,2})\\s?()(%|percent)"
+    },
+    {
+      "all": [
+        "\\b(reply|respond|get back to you|hear (back )?from (us|me)|be in touch|answer)\\b",
+        "\\b(within|in)\\b"
+      ],
+      "id": "response_time",
+      "label": "Promised reply time",
+      "none": [
+        "\\brefund\\b.{0,40}\\b(process|appear)"
+      ],
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\bwarranty\\b"
+      ],
+      "id": "warranty",
+      "label": "Warranty length",
+      "none": [],
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\b(cancel|pause|skip|change)",
+        "\\b(before|at least|prior|notice|ahead)\\b",
+        "\\b(renew|billing|charge|next (order|box|shipment|payment))"
+      ],
+      "id": "cancellation_notice",
+      "label": "Notice needed to cancel or change before renewal",
+      "none": [],
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\baccess\\b",
+        "\\b(lifetime|for life|forever|\\d+ (month|year|day)s?|\\d+-(month|year|day))\\b"
+      ],
+      "categories": {
+        "lifetime": "\\b(lifetime|for life|forever)\\b"
+      },
+      "id": "access_length",
+      "label": "How long course or product access lasts",
+      "none": [
+        "\\b(refund|return|within \\d+ (hours|minutes))\\b"
+      ],
+      "value": "(\\d{1,3}(?:\\s?(?:-|–|to)\\s?\\d{1,3})?)[\\s-]?((?:business |working |calendar )?(?:day|week|month|year|hour)s?)(?![a-z])(?!\\s+ago\\b)(?![\\s-]+(?:client|accelerator|challenge|program|programme|course|bootcamp|sprint|plan|trial|kit)\\b)"
+    },
+    {
+      "all": [
+        "\\bfree (shipping|delivery)\\b",
+        "\\b(over|above|on orders|when you spend|minimum|or more)\\b"
+      ],
+      "id": "free_shipping_threshold",
+      "label": "Free shipping threshold",
+      "none": [
+        "\\breturn\\b"
+      ],
+      "value": "([$€£]\\s?\\d{1,4}(?:\\.\\d{2})?)()()"
+    }
+  ],
+  "formats": [
+    {
+      "bodies": true,
+      "id": "gorgias_api",
+      "name": "Gorgias REST API JSON (messages)",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "status": "verified"
+    },
+    {
+      "bodies": false,
+      "id": "gorgias_tickets_csv",
+      "name": "Gorgias ticket export CSV",
+      "sources": [
+        "S3"
+      ],
+      "status": "verified from real export headers"
+    },
+    {
+      "bodies": true,
+      "id": "gorgias_message_csv",
+      "name": "Gorgias \"Export with message content\" CSV",
+      "sources": [
+        "S3"
+      ],
+      "status": "UNVERIFIED layout"
+    },
+    {
+      "bodies": true,
+      "id": "zendesk_json",
+      "name": "Zendesk JSON export and Ticket Comments API",
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "status": "API verified, export comment fields UNVERIFIED"
+    },
+    {
+      "bodies": true,
+      "id": "helpscout_json",
+      "name": "Help Scout Mailbox API JSON",
+      "sources": [
+        "S13",
+        "S14",
+        "S15"
+      ],
+      "status": "verified"
+    },
+    {
+      "bodies": true,
+      "id": "intercom_json",
+      "name": "Intercom conversation JSON (REST API)",
+      "sources": [
+        "S19"
+      ],
+      "status": "verified, author types partly UNVERIFIED"
+    },
+    {
+      "bodies": true,
+      "id": "intercom_text",
+      "name": "Intercom Inbox text export",
+      "sources": [
+        "S20"
+      ],
+      "status": "UNVERIFIED layout"
+    },
+    {
+      "bodies": true,
+      "id": "mbox",
+      "name": "MBOX mailbox",
+      "sources": [
+        "S24",
+        "S25"
+      ],
+      "status": "parser verified, Takeout format UNVERIFIED"
+    },
+    {
+      "bodies": true,
+      "id": "transcript",
+      "name": "Text with speaker lines",
+      "sources": [],
+      "status": "this tool's own format"
+    },
+    {
+      "bodies": true,
+      "id": "paste",
+      "name": "Pasted replies",
+      "sources": [],
+      "status": "this tool's own format"
+    },
+    {
+      "bodies": true,
+      "id": "csv",
+      "name": "Any CSV with a column mapping",
+      "sources": [],
+      "status": "this tool's own format"
+    }
+  ],
+  "limits": {
+    "bp_min_n": 2,
+    "confidence": {
+      "high_n": 10,
+      "high_share": 0.8,
+      "medium_share": 0.6
+    },
+    "holdout": 5,
+    "long_paragraph_words": 60,
+    "long_reply_words": 150,
+    "max_macros": 10,
+    "min_replies_for_macro": 3,
+    "min_replies_for_policy_fact": 2,
+    "small_sample": 20,
+    "voice_card_max_words": 200
+  },
+  "macro_banned": {
+    "accusation": "\\b(fraud(ulent)?|abus(e|ing)|scam(mer)?|liar|lying|dishonest)\\b",
+    "blame": "\\bas (clearly )?(stated|mentioned|explained)\\b|\\byou (failed|should have|were told|neglected)\\b|\\bper our policy as\\b",
+    "dispute fee": "\\b(fee|charge|penalty)\\b.{0,40}\\b(dispute|chargeback)\\b|\\b(dispute|chargeback)\\b.{0,40}\\b(fee|penalty)\\b",
+    "legal threat": "\\b(legal action|our (lawyer|attorney|solicitor)s?|take you to court|sue\\b|debt collect|collections agency)",
+    "password": "\\b(password|passcode)\\s*\\**\\s*[:=]",
+    "review change": "\\b(updat|chang|edit|remov|delet|take down|taking down|took down|revis|amend|modif|withdr|reconsider|adjust)\\w*\\b(?:(?!\\b(?:outcome|result|status|progress|completion) of\\b).){0,30}?\\b(your|the|my|a|that|this|their|his|her|negative|bad|public|\\d[- ]?star|one[- ]star|two[- ]star)\\s+(?:(?!(?:account|case|refund|application|internal|manual|security|fraud|payment|order|claim|dispute|annual)\\b)\\w+\\s+)?(reviews?|ratings?)\\b(?!\\s+(?:of|process|team|period|is (?:complete|pending|ongoing)))|\\b(your|the|my|their|his|her) (?:(?!(?:account|case|refund|application|internal|manual|security|fraud|payment|order|claim|dispute|annual)\\b)\\w+ )?(reviews?|ratings?)\\b(?!\\s+(?:of|process|team|period)).{0,30}?\\b(removed|updated|changed|deleted|taken down|edited|withdrawn|amended)\\b",
+    "review request": "\\b(leave|write|post|give)\\b.{0,20}\\b(review|5[- ]star|five[- ]star)"
+  },
+  "phrases": {
+    "apology": [
+      "(?<!no need to be )\\bsorry\\b",
+      "(?<!no need to )(?<!don't need to )\\bapologi[sz]e\\b",
+      "\\bapologies\\b",
+      "\\bmy bad\\b",
+      "\\bregret\\b"
+    ],
+    "closing_offer": [
+      "\\blet (me|us) know\\b",
+      "\\banything else\\b",
+      "\\bhere (if|for|to help)\\b",
+      "\\bhappy to help\\b",
+      "\\bjust reply\\b",
+      "\\breply to this (email|message)\\b",
+      "\\bany (other |more |further )?questions\\b",
+      "\\bget in touch\\b",
+      "\\bgive (me|us) a shout\\b",
+      "\\bhit reply\\b"
+    ],
+    "closings": [
+      "best regards",
+      "kind regards",
+      "kindest regards",
+      "warm regards",
+      "best wishes",
+      "all the best",
+      "thanks again",
+      "thanks so much",
+      "thank you so much",
+      "many thanks",
+      "with thanks",
+      "talk soon",
+      "take care",
+      "yours sincerely",
+      "sincerely",
+      "regards",
+      "thank you",
+      "thanks",
+      "cheers",
+      "warmly",
+      "best",
+      "speak soon",
+      "have a great day",
+      "have a lovely day",
+      "have a good one"
+    ],
+    "contraction": [
+      "\\b(i'm|i've|i'll|i'd|we're|we've|we'll|we'd|you're|you've|you'll|you'd|it's|that's|there's|here's|don't|doesn't|didn't|can't|couldn't|won't|wouldn't|isn't|aren't|wasn't|haven't|hasn't|let's)\\b"
+    ],
+    "greetings": [
+      "good morning",
+      "good afternoon",
+      "good evening",
+      "hi there",
+      "hello there",
+      "hey there",
+      "hiya",
+      "hello",
+      "hey",
+      "hi",
+      "dear",
+      "greetings"
+    ],
+    "stiff": {
+      "apologize for any inconvenience": "\\bapologi[sz]e for (any|the) inconvenience\\b|\\bsorry for (any|the) inconvenience\\b",
+      "as per": "\\bas per\\b",
+      "at this time": "\\bat this time\\b",
+      "dear customer": "\\bdear (valued )?customer\\b",
+      "do not hesitate": "\\b(do not|don't) hesitate\\b",
+      "kindly": "\\bkindly\\b",
+      "per our policy": "\\b(per|according to|as stated in) (our|the) policy\\b",
+      "please be advised": "\\bplease be (advised|informed)\\b",
+      "reach out": "\\breach(ing|ed)? out\\b",
+      "rest assured": "\\brest assured\\b",
+      "unfortunately": "\\bunfortunately\\b",
+      "valued customer": "\\bvalued customer\\b",
+      "we are unable to": "\\bwe are unable to\\b|\\bwe're unable to\\b"
+    },
+    "thanks_open": [
+      "^(thanks|thank you|thx|many thanks)\\b"
+    ],
+    "time_commitment": [
+      "\\b(within|in|by|before|up to|allow|takes?|about|around|approximately|roughly)\\s+(the\\s+)?(next\\s+)?(approximately |about |around |roughly |up to |another )?\\d+\\s?(-|–|to)?\\s?\\d*\\s?(business |working |calendar )?(hours?|days?|weeks?)\\b",
+      "(?<!for )(?<!\\d)\\b\\d+\\s?(-|–|to)\\s?\\d+\\s?(business |working |calendar )?(hours?|days?|weeks?)\\b",
+      "\\b(by|until|this|next|before) (monday|tuesday|wednesday|thursday|friday|saturday|sunday)\\b",
+      "\\bby (monday|tuesday|wednesday|thursday|friday|saturday|sunday|tomorrow|end of (the )?(day|week))\\b(?![^.!?\\n]*\\?)",
+      "\\b(will|'ll|should|going to|by|before|until|later|ships?|shipped|arrives?|goes out|go out|be (sent|processed|shipped|delivered|with you|refunded|issued))\\b[^.?!\\n]{0,40}\\b(today|tomorrow|tonight|this (afternoon|evening|week))\\b(?![^.!?\\n]*\\?)"
+    ]
+  },
+  "platforms": {
+    "gorgias": {
+      "also_allowed": [
+        "{{current_user.lastname}}",
+        "{{ticket.assignee_user.name}}",
+        "{{ticket.created_datetime}}",
+        "{{ticket.customer.integrations.shopify.customer.first_name}}",
+        "{{ticket.customer.integrations.shopify.customer.last_name}}",
+        "{{ticket.customer.integrations.shopify.orders[0].id}}",
+        "{{ticket.customer.integrations.shopify.orders[0].total_price}}",
+        "{{ticket.customer.integrations.shopify.orders[0].line_items[0].name}}",
+        "{{ticket.customer.integrations.shopify.orders[0].line_items[0].variant_title}}",
+        "{{ticket.customer.integrations.shopify.customer.default_address.address1}}",
+        "{{ticket.customer.integrations.shopify.customer.default_address.address2}}",
+        "{{ticket.customer.integrations.shopify.customer.default_address.city}}",
+        "{{ticket.customer.integrations.shopify.customer.default_address.zip}}",
+        "{{ticket.customer.integrations.shopify.customer.default_address.province_code}}"
+      ],
+      "endpoint": "POST /api/macros",
+      "fallback": null,
+      "import": "api",
+      "missing_data": "A variable with no data is replaced with a blank space (S4). \"Hi {{ticket.customer.firstname}},\" can render as \"Hi ,\". No fallback syntax is documented.",
+      "name": "Gorgias",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "status": "verified",
+      "syntax": "{{object.field}}",
+      "tokens": {
+        "agent_first_name": "{{current_user.firstname}}",
+        "agent_full_name": "{{current_user.name}}",
+        "business_name": null,
+        "customer_email": "{{ticket.customer.email}}",
+        "customer_first_name": "{{ticket.customer.firstname}}",
+        "customer_full_name": null,
+        "order_number": null,
+        "ticket_id": "{{ticket.id}}",
+        "ticket_subject": "{{ticket.subject}}",
+        "tracking_number": null,
+        "tracking_url": null
+      },
+      "unverified": "Variables for the Shopify order number as the customer sees it, tracking number, tracking link and fulfillment status are not printed on the variables page read (S4). They are left as [FILL] notes. The action title in the JSON (\"Set response text\") is this tool's wording: the API reference shows no example title for setResponseText.",
+      "variable_regex": "\\{\\{[^{}]*\\}\\}"
+    },
+    "helpscout": {
+      "also_allowed": [
+        "{%customer.firstName%}",
+        "{%customer.lastName%}",
+        "{%user.lastName%}",
+        "{%user.email%}",
+        "{%user.jobTitle%}",
+        "{%user.phone%}",
+        "{%mailbox.email%}"
+      ],
+      "endpoint": "POST /v2/mailboxes/{mailboxId}/saved-replies",
+      "fallback": "{%customer.firstName,fallback=there%}",
+      "fallback_regex": "\\{%(customer\\.firstName|customer\\.fullName|customer\\.lastName|user\\.firstName|user\\.fullName),fallback=[^{}%]{1,40}%\\}",
+      "import": "api",
+      "missing_data": "A fallback is written inside the variable: {%customer.firstName,fallback=there%} (S16).",
+      "name": "Help Scout",
+      "sources": [
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "status": "verified",
+      "syntax": "{%object.field%}",
+      "tokens": {
+        "agent_first_name": "{%user.firstName%}",
+        "agent_full_name": "{%user.fullName%}",
+        "business_name": "{%mailbox.name%}",
+        "customer_email": "{%customer.email%}",
+        "customer_first_name": "{%customer.firstName,fallback=there%}",
+        "customer_full_name": "{%customer.fullName%}",
+        "order_number": null,
+        "ticket_id": "{%conversation.number%}",
+        "ticket_subject": null,
+        "tracking_number": null,
+        "tracking_url": null
+      },
+      "unverified": "What a variable with no value and no fallback renders as. Whether the `text` field of the saved-reply API is HTML: the reference example uses <br /> in `text` and line breaks in `chatText`, and the JSON follows that example. `conversation.subject` is not available in saved replies (S16).",
+      "variable_regex": "\\{%[^{}%]*%\\}"
+    },
+    "intercom": {
+      "also_allowed": [],
+      "endpoint": null,
+      "fallback": "{{first_name|fallback:\"there\"}}",
+      "fallback_regex": "\\{\\{ ?first_name ?\\| ?fallback: ?\\\"[^\\\"{}]{1,40}\\\" ?\\}\\}",
+      "import": "copy_paste",
+      "missing_data": "The fallback text is written inside the variable (S21).",
+      "name": "Intercom",
+      "sources": [
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "status": "partly verified",
+      "syntax": "{{attribute|fallback:\"text\"}}",
+      "tokens": {
+        "agent_first_name": null,
+        "agent_full_name": null,
+        "business_name": null,
+        "customer_email": null,
+        "customer_first_name": "{{first_name|fallback:\"there\"}}",
+        "customer_full_name": null,
+        "order_number": null,
+        "ticket_id": null,
+        "ticket_subject": null,
+        "tracking_number": null,
+        "tracking_url": null
+      },
+      "unverified": "Only the first-name variable is printed in Intercom's help pages (S21). Last name, email, teammate name and company are inserted from the attribute picker in the macro editor and are left as [FILL] notes. Creating a macro by API exists in the Preview version only (S23), and the two API references disagree on the attribute key (`first_name` or `user.first_name`), so the output is copy and paste.",
+      "variable_regex": "\\{\\{[^{}]*\\}\\}"
+    },
+    "plain": {
+      "also_allowed": [],
+      "endpoint": null,
+      "fallback": null,
+      "import": "copy_paste",
+      "missing_data": "Fill every square bracket by hand before sending. For Gmail templates and any tool with no variables.",
+      "name": "Plain text",
+      "sources": [],
+      "status": "n/a",
+      "syntax": "[square brackets]",
+      "tokens": {
+        "agent_first_name": "[your first name]",
+        "agent_full_name": "[your name]",
+        "business_name": "[business name]",
+        "customer_email": "[email]",
+        "customer_first_name": "[first name]",
+        "customer_full_name": "[full name]",
+        "order_number": "[order number]",
+        "ticket_id": "[ticket number]",
+        "ticket_subject": "[subject]",
+        "tracking_number": "[tracking number]",
+        "tracking_url": "[tracking link]"
+      },
+      "unverified": "",
+      "variable_regex": "\\[(?:first name|full name|email|your first name|your name|ticket number|subject|business name|order number|tracking number|tracking link)\\]"
+    },
+    "zendesk": {
+      "also_allowed": [
+        "{{ticket.assignee.name}}",
+        "{{ticket.assignee.first_name}}",
+        "{{satisfaction.rating_section}}",
+        "{{satisfaction.rating_url}}"
+      ],
+      "endpoint": "POST /api/v2/macros",
+      "fallback": null,
+      "import": "api",
+      "missing_data": "Placeholders are case-sensitive (S9). Liquid control statements work in a macro's comment action (S10), so a fallback greeting can be written with an if/else block. This tool does not emit one, because no official example of the exact test for an empty first name was found.",
+      "name": "Zendesk",
+      "sources": [
+        "S9",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "status": "verified",
+      "syntax": "{{object.field}}",
+      "tokens": {
+        "agent_first_name": "{{current_user.first_name}}",
+        "agent_full_name": "{{current_user.name}}",
+        "business_name": "{{ticket.account}}",
+        "customer_email": "{{ticket.requester.email}}",
+        "customer_first_name": "{{ticket.requester.first_name}}",
+        "customer_full_name": "{{ticket.requester.name}}",
+        "order_number": null,
+        "ticket_id": "{{ticket.id}}",
+        "ticket_subject": "{{ticket.title}}",
+        "tracking_number": null,
+        "tracking_url": null
+      },
+      "unverified": "The `| default:` filter in macros. Order and tracking placeholders depend on custom fields or an integration and are left as [FILL] notes. The value format of `comment_value_html` is not specified, so the JSON uses `comment_value` with plain text.",
+      "variable_regex": "\\{\\{[^{}]*\\}\\}"
+    }
+  },
+  "review_change": "(?i)\\b(updat|chang|edit|remov|delet|take down|taking down|took down|revis|amend|modif|withdr|reconsider|adjust)\\w*\\b(?:(?!\\b(?:outcome|result|status|progress|completion) of\\b).){0,30}?\\b(your|the|my|a|that|this|their|his|her|negative|bad|public|\\d[- ]?star|one[- ]star|two[- ]star)\\s+(?:(?!(?:account|case|refund|application|internal|manual|security|fraud|payment|order|claim|dispute|annual)\\b)\\w+\\s+)?(reviews?|ratings?)\\b(?!\\s+(?:of|process|team|period|is (?:complete|pending|ongoing)))|\\b(your|the|my|their|his|her) (?:(?!(?:account|case|refund|application|internal|manual|security|fraud|payment|order|claim|dispute|annual)\\b)\\w+ )?(reviews?|ratings?)\\b(?!\\s+(?:of|process|team|period)).{0,30}?\\b(removed|updated|changed|deleted|taken down|edited|withdrawn|amended)\\b",
+  "ticket_types": [
+    {
+      "id": "dispute",
+      "label": "Customer mentions their bank or a dispute",
+      "macro": "holding",
+      "note": "A reply before the bank is involved. Once a dispute is filed with the bank, use the chargeback-reply skill.",
+      "patterns": [
+        "\\bcharge ?back",
+        "\\bdispute[ds]?\\b.{0,40}\\b(charge|payment|transaction|bank|card|paypal)",
+        "\\b(my|the) bank\\b.{0,60}\\b(reverse|dispute|refund|claim|report|block)",
+        "\\b(contact|call|report|go to|speak to|tell)(ed|ing)? (it to )?(my|the) (bank|card (company|issuer|provider)|credit card company)",
+        "\\bpaypal (claim|case|dispute)",
+        "\\bfraud(ulent)? (charge|transaction)",
+        "\\b(open(ed|ing)?|file[ds]?|submit(ted)?|raise[ds]?) (a |an )?(formal )?(case|claim|dispute|resolution)\\b.{0,40}\\b(paypal|stripe|whop|klarna|afterpay|claritypay|bank|card)",
+        "\\b(paypal|whop|klarna|afterpay|claritypay)\\b.{0,30}\\b(case|claim|dispute|resolution)",
+        "\\bdispute\\b.{0,30}\\b(with|through) (my|the) (card issuer|bank|card company)"
+      ]
+    },
+    {
+      "id": "presale_question",
+      "label": "Question before buying",
+      "patterns": [
+        "\\bbefore (purchasing|buying|i buy|i purchase|signing up|i sign up|enrolling|i enroll|proceeding)",
+        "\\b(interested in|looking at) (your|the)\\b.{0,60}\\b(program|programme|course|store|offer|service|coaching|kit)",
+        "\\bwhat('?s| is) the catch\\b",
+        "\\b(added|additional|extra|hidden) (cost|fee|charge)s? (if|when|for|to|on top)\\b",
+        "\\bhow much (do|does|is|are|would|will)\\b",
+        "\\b(get(ting)?|purchas(e|ing)|buy(ing)?|order(ing)?)\\b.{0,20}\\b(a |an )?(replacement|spare|extra|new) (band|strap|part|cable|charger)s?\\b"
+      ]
+    },
+    {
+      "id": "access_login",
+      "label": "Login or access problem",
+      "patterns": [
+        "\\b(can'?t|cannot|unable to|not able to|couldn'?t) (log ?in|login|sign ?in|access|open|get in)",
+        "\\b(password|login|log-in) (reset|link|issue|problem|not working|doesn'?t work)",
+        "\\breset (my )?password",
+        "\\b(no|lost|don'?t have) access\\b",
+        "\\b(course|lesson|module|video|download|file|link)s?\\b.{0,40}\\b(won'?t|not|doesn'?t|isn'?t|can'?t)\\b.{0,20}\\b(load|open|play|work(?!ing out| out)|download|show)",
+        "\\b(didn'?t|never|haven'?t|did not|have not) (get|got|gotten|receive|received) (the |my |an? |any )?(course |account |member )?(login|log-in|access|download|link|welcome email)",
+        "\\b(videos?|lessons?|modules?) .{0,30}(won'?t|not|don'?t|doesn'?t) (load|play|open|work)",
+        "\\bnot letting me (log|sign|get) ?in",
+        "\\bnot letting me (in|access)\\b",
+        "\\baccess (has been |was |got )?(deactivated|removed|revoked|disabled|cut off)",
+        "\\b(pw|password)\\b.{0,30}\\b(wrong|incorrect|not working)",
+        "\\bwhere (are|is|do i find) (the|my) (prompts?|course|lessons?|modules?|videos?|files?|templates?|kit|bonus(es)?)\\b",
+        "\\b(trouble|difficulty|problem|issues?) (logging|signing|getting|accessing) (back )?(in|into|the|my)",
+        "\\b(haven'?t|not|never|didn'?t) (received|got|get) (anything|an email|the email|any email|my info|the info)\\b.{0,25}\\b(to )?(log ?in|login|access)",
+        "\\bforgot (my )?password",
+        "\\bpassword\\b.{0,30}\\b(wrong|incorrect|not working|doesn'?t work|expired)",
+        "\\b(can'?t|cannot|couldn'?t) find (the|my) (course|lesson|login|module|program)",
+        "\\bonly (have|see|got) access\\b",
+        "\\b(reset|login|log-in|access) (link|email)\\b.{0,40}\\b(expired|never came|didn'?t (come|arrive))",
+        "\\b(send|resend)\\b.{0,30}\\b(login|password|reset|access)",
+        "\\b(may|can|could) i (please )?(get|have|receive) (the )?access\\b",
+        "\\b(login )?credentials\\b",
+        "\\blink to (the|my) (product|course|upgrade|program|programme|kit)\\b"
+      ]
+    },
+    {
+      "id": "cancel_order",
+      "label": "Cancel an order",
+      "patterns": [
+        "\\bcancel(l?ing|l?ed|lation)?\\b.{0,25}\\b(an |my |the |this |that |our )?order",
+        "\\bcancel(l?ing|l?ed|lation)? (it|this) (before|now)",
+        "\\bstop (the|my) (order|shipment)",
+        "\\border\\b.{0,30}\\bcancel(l?ed|l?ing|lation)?\\b"
+      ]
+    },
+    {
+      "id": "damaged_or_wrong",
+      "label": "Damaged, faulty or wrong item",
+      "patterns": [
+        "\\b(damaged|broken|cracked|smashed|leak(ed|ing|y)?|faulty|defective|shattered|dented|torn|spoiled|melted)\\b",
+        "\\b(won'?t|will not|doesn'?t|does not|not|isn'?t|stopped|no longer) (charg(e|ing)|turn(ing)? on|power(ing)? on|switch(ing)? on)\\b",
+        "\\bonly (got|received|found|came with) (\\d+|one|two|three|four)\\b",
+        "\\b(starting|started|begun) to (break|crack|peel|fall apart)",
+        "\\bwrong (item|product|size|colou?r|order|one|scent|shade)",
+        "\\b(missing|incomplete) (item|part|piece|product|from (my|the) order)",
+        "\\bnot what i ordered",
+        "\\b(it|item|device|watch|product|alarm|unit|button|charger|cable)\\b.{0,20}\\b(doesn'?t|does not|won'?t|stopped|isn'?t) work(ing)?\\b"
+      ]
+    },
+    {
+      "id": "cancel_subscription",
+      "label": "Cancel or pause a subscription",
+      "patterns": [
+        "\\bcancel(l?ed|l?ing|lation)?\\b.{0,40}\\b(subscription|membership|plan|renewal|auto[- ]?renew|recurring)",
+        "\\b(subscription|membership|plan|renewal)\\b.{0,40}\\b(cancel|stop|end|pause|skip)",
+        "\\b(pause|skip)\\b.{0,30}\\b(delivery|month|shipment|subscription|box)",
+        "\\bunsubscribe from (the |my )?(plan|subscription|membership)",
+        "\\bstop (charging|billing) me"
+      ]
+    },
+    {
+      "id": "billing",
+      "label": "Billing problem or double charge",
+      "patterns": [
+        "\\b(charged|billed) (me )?(twice|two times|double|again|multiple)",
+        "\\bdouble charge",
+        "\\b(unexpected|unauthori[sz]ed|unknown|extra|duplicate) (charge|payment|transaction)",
+        "\\bovercharged\\b",
+        "\\bcharged (the )?(wrong|full) (amount|price)",
+        "\\b(invoice|receipt|vat)\\b.{0,30}\\b(need|send|copy|request|missing)",
+        "\\bpayment (failed|declined|didn'?t go|did not go)",
+        "\\bdouble (payment|charge|billing)s?\\b",
+        "\\b(need|want|send|request|get)\\b.{0,20}\\b(an? |the |my )?(invoice|receipt)\\b"
+      ]
+    },
+    {
+      "id": "return_refund",
+      "label": "Return or refund request",
+      "patterns": [
+        "\\brefund",
+        "\\bmoney back\\b",
+        "\\breturn(s|ed|ing)?\\b",
+        "\\bsend (it|them|this) back",
+        "\\bexchange\\b",
+        "\\bcancel (my |the |this )?order"
+      ],
+      "strong": [
+        "\\b(request|requesting|want|would like|i'd like|asking for|ask for|need|like to request) (a |my |the |for a )?(full |complete |partial )?refund\\b",
+        "\\brefund request\\b",
+        "\\bmoney[- ]back guarantee\\b.{0,80}\\brefund|\\brefund\\b.{0,80}\\bmoney[- ]back guarantee"
+      ]
+    },
+    {
+      "id": "call_booking",
+      "label": "Book, reschedule or chase a call",
+      "patterns": [
+        "\\b(book|booked|booking|schedule|scheduled|reschedule|re-schedule|arrange|set up|missed)\\b.{0,30}\\b(call|meeting|appointment|session|onboarding)s?\\b",
+        "\\b(never|haven'?t|didn'?t|not|no one|nobody)\\b.{0,20}\\b(received|got|had|called|call)\\b.{0,20}\\b(a |any |the |my )?(call|invite)\\b",
+        "\\bwaiting (on|for) (the |a |my |your )?(call|callback|invite)",
+        "\\b(need|want|like) (a |to have a )?(quick )?(phone )?call\\b",
+        "\\b(give|get) me a call\\b",
+        "\\bcall (me )?back\\b",
+        "\\b(will|to|going to|supposed to) call me\\b",
+        "\\b(phone|quick|free|strategy|discovery|coaching|onboarding) call\\b"
+      ]
+    },
+    {
+      "id": "setup_help",
+      "label": "Setup help or next steps",
+      "patterns": [
+        "\\b(help|assist|support)\\b.{0,30}\\b(set ?up|setting up|get (it )?started|getting started|get it set up)",
+        "\\b(next|first) steps?\\b",
+        "\\bhow (do|can|should) i (start|begin|set|connect|get started)",
+        "\\bwalk me through\\b",
+        "\\b(set ?up|connect)\\b.{0,30}\\b(store|site|account|domain|app|integration)\\b"
+      ]
+    },
+    {
+      "id": "wismo",
+      "label": "Where is my order",
+      "patterns": [
+        "\\bwhere('?s| is) my (order|package|parcel|delivery|stuff)",
+        "\\b(hasn'?t|has not|not|never|still not|haven'?t|didn'?t) (yet )?(arrived?|shipped|been delivered|showed up|turned up|left)\\b",
+        "\\b(hasn'?t|has not|not|never|still not|haven'?t|didn'?t) (yet )?(received?|got|gotten) (it|them|my (order|package|parcel|items?|watch|delivery)|the (order|package|parcel|items?|delivery))\\b",
+        "\\bstatus (on|of) (my|the) order",
+        "\\bupdate on (my|the) order",
+        "\\bwhere (are|is) (my|the) (watch|watches|item|items|order|package|stuff|parcel|bands?)",
+        "\\b(get here|arrive|be delivered|receive it|be here)\\b.{0,30}\\b(by|before|in time for) (christmas|tomorrow|the weekend|this weekend|next week|friday|monday)",
+        "\\bwill (i|it|they) (receive|get here|arrive)",
+        "\\bwhere (my|the) (\\w+ )?(watch|watches|order|package|parcel|items?|bands?) (are|is)\\b",
+        "\\b(has not|hasn'?t|not) (been )?moved\\b",
+        "\\b(before|by|for) christmas\\b",
+        "\\btracking\\b",
+        "\\b(order|package|parcel|delivery)\\b.{0,40}\\b(late|delayed|stuck|lost|missing|status|update)",
+        "\\bwhen will (it|my order|my package|my parcel|this) (ship|arrive|be delivered|be shipped|come)",
+        "\\b(says|shows|marked( as)?) delivered\\b"
+      ]
+    },
+    {
+      "id": "order_change",
+      "label": "Change an order or address",
+      "patterns": [
+        "\\b(change|update|edit|correct|wrong|fix)\\b.{0,30}\\b(address|shipping address|delivery address|size|colou?r|order|quantity)",
+        "\\b(add|remove)\\b.{0,30}\\b(to|from) (my|the) order",
+        "\\b(typo|mistake) in (my|the) (address|order|email)"
+      ]
+    },
+    {
+      "id": "discount_code",
+      "label": "Discount code or promotion",
+      "patterns": [
+        "\\b(discount|promo|coupon|voucher|gift) ?(code|card)s?\\b",
+        "\\bcode\\b.{0,30}\\b(not working|doesn'?t work|didn'?t work|invalid|expired|won'?t apply)",
+        "\\b(sale|offer|promotion|black friday)\\b.{0,40}\\b(price|apply|missed|adjust|honou?r)",
+        "\\bprice (match|adjust)"
+      ]
+    },
+    {
+      "first_only": true,
+      "id": "product_question",
+      "label": "Product or pre-sale question",
+      "patterns": [
+        "\\b(is|are|does|do|can|will) (it|this|these|they|the|your)\\b.{0,80}\\?",
+        "\\b(purchase|buy|order|get) (a )?(replacement|spare|extra|new) (band|strap|part|cable|charger)s?\\b",
+        "\\b(ingredient|allerg|vegan|size guide|sizing|dimensions|compatible|suitable|safe for|how (do|should) i use|instructions|restock|back in stock|available in)\\b",
+        "\\b(what|which)\\b.{0,60}\\b(recommend|difference|best for|included)\\b",
+        "\\bhow much\\b",
+        "\\bbefore (purchasing|buying|i buy|i purchase|signing up)",
+        "\\b(added|additional|extra|hidden) (cost|fee|charge)s?\\b",
+        "\\bwhat('?s| is| do) (included|you (guys )?(do|offer))"
+      ]
+    }
+  ],
+  "tokens": {
+    "agent_first_name": "agent's first name",
+    "agent_full_name": "agent's full name",
+    "business_name": "business name",
+    "customer_email": "customer's email",
+    "customer_first_name": "customer's first name",
+    "customer_full_name": "customer's full name",
+    "order_number": "order number",
+    "ticket_id": "ticket number",
+    "ticket_subject": "ticket subject",
+    "tracking_number": "tracking number",
+    "tracking_url": "tracking link"
+  }
+}

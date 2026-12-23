@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Your Academy ticket audit</title>
+<style>
+@page{size:13.333in 7.5in;margin:0}
+:root{--green:#0e5c3c;--mid:#29ba74;--ink:#111;--g1:#4d4d4d;--g2:#7f7f7f;--g3:#b3b3b3;--g4:#e6e6e6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#1a1a1a;font-size:11pt;line-height:1.35}
+.s{width:13.333in;height:7.5in;padding:.55in .6in .5in;position:relative;break-after:page;overflow:hidden;background:#fff}
+.s:last-child{break-after:auto}
+.s::before{content:"";position:absolute;left:0;top:0;width:.16in;height:1.15in;background:var(--green)}
+.t{font-weight:700;color:var(--ink);font-size:21pt;line-height:1.2;letter-spacing:-.01em;max-width:11.4in;margin:0 0 .12in}
+.ex{font-size:8.5pt;font-weight:700;color:var(--green);letter-spacing:.06em;text-transform:uppercase;margin:0 0 .04in}
+.exh{font-size:11pt;font-weight:700;color:#1a1a1a;margin:0 0 .02in}
+.exs{font-size:9pt;color:var(--g2);margin:0 0 .12in}
+.exn{font-weight:400;color:var(--g2);font-size:9pt;margin-left:.08in}
+.foot{position:absolute;left:.6in;right:.6in;bottom:.28in;font-size:7.5pt;color:var(--g2);display:flex;justify-content:space-between;gap:.4in;border-top:.75pt solid var(--g3);padding-top:.07in}
+.foot .src{max-width:10.6in}
+.foot .w{white-space:nowrap}
+.foot .w b,.title .bar b{color:var(--green)}
+.track{position:absolute;top:.22in;left:.6in;right:.6in;font-size:7.5pt;color:var(--g2);display:flex;justify-content:space-between;letter-spacing:.04em}
+.track b{color:var(--green)}
+.title{color:var(--ink);padding:.9in .9in .8in 1.1in}
+.title .k{font-size:10pt;font-weight:700;letter-spacing:.02em;color:var(--green)}
+.title h1{font-weight:700;font-size:38pt;line-height:1.1;letter-spacing:-.02em;margin:1in 0 .25in;max-width:9.6in}
+.title p{font-size:15pt;color:var(--g1);max-width:8.5in;margin:0}
+.title .bar{position:absolute;left:1.1in;bottom:.7in;right:.9in;display:flex;justify-content:space-between;gap:.3in;font-size:9.5pt;color:var(--g2);border-top:.75pt solid var(--g3);padding-top:.12in}
+.es{display:grid;grid-template-columns:.42in 1fr;row-gap:.13in;column-gap:.1in;font-size:11pt}
+.es .n{width:.3in;height:.3in;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.es b{color:var(--green)}
+.es .d{color:var(--g1);font-size:.85em;margin-top:.04in}
+table{width:100%;border-collapse:collapse;font-size:9.4pt}
+th{background:#fff;color:var(--ink);border-bottom:2pt solid var(--green);border-top:.75pt solid var(--g3);text-align:left;font-weight:700;padding:.06in .08in;font-size:8.6pt}
+td{border-bottom:.75pt solid var(--g4);padding:.055in .08in;vertical-align:top}
+tr:nth-child(even) td{background:#fafafa}
+td.c,th.c{text-align:center}
+table.mini{font-size:8.7pt}
+table.mini th{font-size:8.2pt}
+table.mini td{padding:.05in .08in}
+.hbar{display:flex;align-items:center;margin:.07in 0;font-size:9.4pt}
+.hbar .l{flex:none;width:2.3in;color:#1a1a1a;padding-right:.08in;line-height:1.2}
+.hbar .b{flex:none;height:.24in;background:var(--green)}
+.hbar .b.lt{background:var(--mid)}
+.hbar .b.gr{background:var(--g3)}
+.hbar .v{margin-left:.08in;font-weight:700;color:var(--green);white-space:nowrap}
+.wide .hbar{font-size:8.7pt;margin:.062in 0}
+.wide .hbar .l{width:3.25in;padding-right:.1in}
+.wide .hbar .b{height:.2in}
+.stack{display:flex;height:.42in;width:100%;margin:.08in 0 .05in}
+.stack div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:9.5pt;font-weight:700;border-right:2px solid #fff;text-align:center;line-height:1.15}
+.legend{display:flex;gap:.05in .2in;font-size:8.4pt;color:var(--g1);flex-wrap:wrap}
+.legend i{display:inline-block;width:.12in;height:.12in;margin-right:.05in;vertical-align:-1px}
+.cols{display:grid;gap:.45in}
+.box{border-top:3pt solid var(--green);padding-top:.1in}
+.box h4{margin:0 0 .06in;font-size:11.5pt;color:var(--ink)}
+.box p{font-size:9.6pt;color:#333;margin:0}
+.so{background:#f2f2f2;border-left:4pt solid var(--green);padding:.12in .16in;font-size:10.5pt;color:var(--ink)}
+.so b{font-weight:700}
+.kpis{display:grid;gap:.3in}
+.kpi{border-top:3pt solid var(--green);padding-top:.08in}
+.kpi b{display:block;font-weight:700;font-size:26pt;color:var(--green);line-height:1.05;letter-spacing:-.02em;white-space:nowrap}
+.kpi span{font-size:9.4pt;color:var(--g1)}
+.id{color:var(--g2);font-size:.88em;white-space:nowrap}
+.note{font-size:8.8pt;color:var(--g1);margin:0}
+.mut{color:var(--g2)}
+.fact{display:grid;grid-template-columns:.62in 1fr;column-gap:.1in;border-top:.75pt solid var(--g3);padding:.085in 0 .07in}
+.fact .n{font-weight:700;font-size:23pt;color:var(--green);line-height:1;letter-spacing:-.02em}
+.fact h4{margin:0 0 .025in;font-size:10.4pt;color:var(--ink)}
+.fact p{margin:0;font-size:9pt;color:#333}
+.fact p.q{color:var(--g1);margin-top:.03in;font-size:8.8pt}
+.chev{display:flex;gap:.04in;margin:.06in 0 .07in}
+.chev div{flex:1;background:var(--green);color:#fff;font-weight:700;font-size:9.2pt;padding:.09in .24in .09in .3in;display:flex;align-items:center;min-height:.5in;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%,6% 50%)}
+.chev div:first-child{clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}
+.steps{display:grid;gap:.04in;margin:0 0 .12in}
+.steps>div{padding:0 .2in 0 .1in;font-size:8.6pt;color:#333;line-height:1.3}
+.steps b{display:block;font-size:11.5pt;color:var(--green);margin-bottom:.025in}
+.cta{margin-top:.09in;font-size:12pt;color:var(--ink)}
+.cta b,.cta a{color:var(--green);text-decoration:none}
+</style></head><body>
+<section class="s title" data-page="1">
+<div class="fit">
+<div class="k">Support ticket audit</div>
+<h1>What 35 support tickets uncovered at Your Academy</h1>
+<p>What customers write in about, how the team arrives at its decisions and where the same request gets a different answer.</p>
+</div>
+<div class="bar"><span>Your Academy</span><span>35 tickets answered 3 to 14 March 2026, personal data masked</span><span>Made with the support-voice skill by Frontline, <b>frontlinesupport.ai</b></span></div>
+</section>
+
+<section class="s" data-page="2">
+<div class="track"><span>Executive summary</span><b>Your Academy</b></div>
+<div class="fit" style="zoom:1.24">
+<h2 class="t">A third of Your Academy's tickets are members who cannot log in, and the refund window is 14 days in 6 replies and 30 days in 1.</h2>
+<div class="kpis" style="grid-template-columns:repeat(3,1fr);margin:.16in 0 .3in">
+<div class="kpi"><b>12 of 35</b><span>tickets are a member who cannot log in</span></div>
+<div class="kpi"><b>10 of 12</b><span>of them got the same paragraph back</span></div>
+<div class="kpi"><b>14 or 30</b><span>days to ask for a refund, depending on the reply</span></div>
+</div>
+<div class="es">
+<div class="n">1</div><div><b>A third of the queue is access.</b> 12 of 35 tickets are a member who cannot log in or lost access. 10 got the same paragraph with a new password link.<div class="d">Page 3</div></div>
+<div class="n">2</div><div><b>A refund request is met with a call before a refund.</b> 7 of 11 refund requests were offered a call with a coach. 5 were refunded and 3 were refused.<div class="d">The refusals name two windows: 14 days in 2 replies, 30 days in 1. One member past both was refunded. Page 4</div></div>
+<div class="n">3</div><div><b>Next step.</b> Three decisions for the owner settle the answers that change.<div class="d">Page 5</div></div>
+</div>
+</div>
+<div class="foot"><span class="src">Source: 35 Your Academy support tickets answered 3 to 14 March 2026, with 36 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;2</span></div>
+</section>
+
+<section class="s" data-page="3">
+<div class="track"><span>1. What customers write in about</span><b>Your Academy</b></div>
+<div class="fit" style="zoom:1.24">
+<h2 class="t">A third of the tickets are members who cannot log in, and 10 of the 12 got the same paragraph</h2>
+<div style="margin-top:.14in"><p class="ex">Exhibit 1</p>
+<p class="exh">What 35 tickets were about</p><p class="exs">Tickets by what the customer asked for first</p>
+<div data-sort="desc"><div class="hbar" data-n="12"><span class="l">Cannot log in or lost access</span><span class="b " style="width:6.50in"></span><span class="v">12 &nbsp;(34.3%)</span></div><div class="hbar" data-n="11"><span class="l">Refund request</span><span class="b gr" style="width:5.96in"></span><span class="v">11 &nbsp;(31.4%)</span></div><div class="hbar" data-n="7"><span class="l">Question about a lesson</span><span class="b gr" style="width:3.79in"></span><span class="v">7 &nbsp;(20%)</span></div><div class="hbar" data-n="3"><span class="l">Billing</span><span class="b gr" style="width:1.62in"></span><span class="v">3 &nbsp;(8.6%)</span></div><div class="hbar" data-n="2" data-other="1"><span class="l">Other</span><span class="b gr" style="width:1.08in"></span><span class="v">2 &nbsp;(5.7%)</span></div></div>
+<p class="note" style="margin-top:.16in">One member writes: “This is the third time I am asking.” <span class="id">T-0010</span></p></div>
+</div>
+<div class="foot"><span class="src">Source: 35 Your Academy support tickets answered 3 to 14 March 2026, with 36 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact. Ticket type is the customer's first request, read ticket by ticket.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;3</span></div>
+</section>
+
+<section class="s" data-page="4">
+<div class="track"><span>2. How the team decides</span><b>Your Academy</b></div>
+<div class="fit">
+<h2 class="t">A refund request is offered a call first. Inside 14 days it is refunded, and past that the answer depends on the reply.</h2>
+<div style="height:.1in"></div>
+<p class="ex">Exhibit 2</p>
+<p class="exh">A member asks for a refund <span class="exn">11 tickets. The number under each step is the tickets where it appears.</span></p>
+<div class="chev">
+<div>1. Offer a call with a coach</div>
+<div>2. Inside 14 days: refund in full</div>
+<div>3. Past the window: refuse</div>
+<div>4. Or refund anyway</div>
+</div>
+<div class="steps" style="grid-template-columns:repeat(4,1fr)">
+<div><b>7 tickets</b>“Many members find that a call with a coach helps, and I can book one for you this week.” <span class="id">T-0013</span></div>
+<div><b>4 tickets</b>“You are inside the 14 days, so I have refunded your payment in full.” <span class="id">T-0016</span></div>
+<div><b>3 tickets</b>“Our refund window is 14 days from the day you joined” <span class="id">T-0020</span><br>“Refunds are available for 30 days after purchase” <span class="id">T-0022</span></div>
+<div><b>1 ticket</b>“I have refunded your payment in full as a one-time exception.” <span class="id">T-0023</span></div>
+</div>
+<div class="cols" style="grid-template-columns:5.4in 1fr;gap:.42in"><div><p class="ex">Exhibit 3</p>
+<p class="exh">11 refund requests, by how the ticket ended</p>
+<div class="stack" data-sort="desc" style="width:5.40in">
+<div data-n="5" style="width:2.455in;background:#0e5c3c;color:#fff">5</div>
+<div data-n="3" style="width:1.473in;background:#29ba74;color:#fff">3</div>
+<div data-n="3" style="width:1.473in;background:#9ad2b0;color:#111">3</div>
+</div>
+<div class="legend" style="max-width:5.40in"><span><i style="background:#0e5c3c"></i>Refunded 5</span><span><i style="background:#29ba74"></i>Offered a call, no answer yet 3</span><span><i style="background:#9ad2b0"></i>Refused 3</span></div>
+<div style="height:.14in"></div></div><div><table class="mini" data-sort="desc" style="margin-top:.12in"><tr><th style="width:38%">Window named in the 3 refusals</th><th class="c" style="width:11%">Tickets</th><th>In the team's words</th></tr>
+<tr data-n="2"><td>14 days</td><td class="c">2</td><td>“Our refund window is 14 days from the day you joined” <span class="id">T-0020</span></td></tr>
+<tr data-n="1"><td>30 days</td><td class="c">1</td><td>“Refunds are available for 30 days after purchase” <span class="id">T-0022</span></td></tr>
+</table></div></div>
+<div class="so" style="margin-top:.02in"><b>How the team arrives at the decision:</b> how long ago the member joined. The replies give two answers for how long that is.</div>
+</div>
+<div class="foot"><span class="src">Source: 35 Your Academy support tickets answered 3 to 14 March 2026, with 36 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;4</span></div>
+</section>
+
+<section class="s" data-page="5">
+<div class="track"><span>What to do with this</span><b>Your Academy</b></div>
+<div class="fit" style="zoom:1.24">
+<h2 class="t">Three decisions settle the answers that change</h2>
+<div class="cols" style="grid-template-columns:1.28fr 1fr;margin-top:.14in"><div><p class="ex">Exhibit 4</p>
+<p class="exh">Three decisions for the owner</p><p class="exs">Each one is answered more than one way in these tickets</p>
+<table><tr><th style="width:4%"></th><th style="width:40%">Decide once</th><th>What the tickets show today</th></tr>
+<tr><td><b>1</b></td><td><b>Is the refund window 14 days or 30 days?</b></td><td>14 days in 6 replies, 30 days in 1.</td></tr>
+<tr><td><b>2</b></td><td><b>Does a member past the window ever get a refund?</b></td><td>3 were refused. 1 was refunded as a one-time exception.</td></tr>
+<tr><td><b>3</b></td><td><b>Is the call offered before every refund?</b></td><td>7 of 11 refund requests were offered a call. 4 were not.</td></tr>
+</table></div><div><div class="box"><h4>What this audit covers</h4><p>35 tickets is a small sample. The two request types with the most tickets are covered, access and refunds.</p></div>
+<div class="so" style="margin-top:.26in"><b>Frontline can run this queue for you.</b> Frontline turns a brand's tickets into the rules an AI agent follows, connects it to your member and payment data and answers the queue. Your team only gets the escalations.<div class="cta">Book a 20-minute call: <b><a href="https://cal.com/ferraz/introcall">cal.com/ferraz/introcall</a></b><br><a href="https://frontlinesupport.ai">frontlinesupport.ai</a></div></div></div></div>
+</div>
+<div class="foot"><span class="src">Source: 35 Your Academy support tickets answered 3 to 14 March 2026, with 36 team replies. Personal data masked before reading. Counts are from the ticket text and quotes are exact. Made with the free support-voice skill by Frontline.</span><span class="w"><b>frontlinesupport.ai</b>&nbsp;&nbsp;&nbsp;5</span></div>
+</section>
+</body></html>

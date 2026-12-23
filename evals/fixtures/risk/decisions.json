@@ -1,0 +1,117 @@
+{
+  "records": [
+    {
+      "ticket": "T-0001",
+      "decision": "cancellation_refused",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit"
+      ],
+      "exception": false,
+      "agent_reason_quote": "Your order has already shipped, so we can't cancel it now",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0001",
+      "decision": "return_offered",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0002",
+      "decision": "cancellation_refused",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0003",
+      "decision": "order_cancelled",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit",
+        "mentions_bank"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": "I will file a chargeback with my bank"
+    },
+    {
+      "ticket": "T-0003",
+      "decision": "refund_full",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit",
+        "mentions_bank"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0004",
+      "decision": "order_cancelled",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit",
+        "mentions_bank"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": "opening a dispute with my bank"
+    },
+    {
+      "ticket": "T-0004",
+      "decision": "refund_full",
+      "conditions": [
+        "cancel_request",
+        "order_in_transit",
+        "mentions_bank"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0006",
+      "decision": "refund_full",
+      "conditions": [
+        "refund_request",
+        "legal_threat"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": "my lawyer will be in touch"
+    },
+    {
+      "ticket": "T-0007",
+      "decision": "refund_refused",
+      "conditions": [
+        "refund_request",
+        "changed_mind"
+      ],
+      "exception": false,
+      "agent_reason_quote": "because it was a final sale",
+      "customer_quote": ""
+    },
+    {
+      "ticket": "T-0009",
+      "decision": "evidence_requested",
+      "conditions": [
+        "item_faulty"
+      ],
+      "exception": false,
+      "agent_reason_quote": "",
+      "customer_quote": ""
+    }
+  ]
+}

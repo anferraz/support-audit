@@ -1,0 +1,34 @@
+# Evals
+
+Deterministic checks for the scripts, run against invented tickets.
+
+```bash
+python3 evals/run_evals.py
+```
+
+| Group | Fixtures | What must hold |
+|---|---|---|
+| `rules.json` in sync | | The generated file equals `scripts/make_rules.py` output, and every platform variable in it is printed in `macro-variables.md` |
+| Input formats | `fixtures/formats/`, 12 files | The same 12 tickets in every layout parse to the same counts. Reply text survives, HTML is stripped, quoted earlier emails are cut, the internal note is not public, the bot message is dropped, and the summary prints no ticket content |
+| Gorgias ticket CSV | `gorgias-ticket-export-{a,b,c,d}.csv` | Four header layouts, taken from the header rows of real exports, with 1 to 10 custom-field columns in different orders. Fields are read by name. Alone, each gives a ticket mix and exit code 3. Joined with message JSON, the fields attach by ticket ID |
+| Planted personal data | `fixtures/pii/` | 38 planted strings must be gone from the redacted file, the report and the console: emails, phones in four formats, a card number and a last-four fragment, order, reference and tracking numbers, a street address with an apartment, a ZIP code and a UK postcode, a date of birth, an IP address, an IBAN, an SSN-shaped number, full names, names that are in no name field, a first name that is also an ordinary word, an agent surname, a link's domain, and the text of an internal note. 19 strings must survive: prices, day counts, dates, a percentage, weekdays, the product and business names passed with `--keep`, the agent's first name, and ordinary sentences that begin with a capital letter |
+| Probes | in the runner | 12 single sentences, each with what must go and what must stay |
+| Fail closed | in the runner | A masking step that misses one message leads to that message being withheld whole and not counted. Empty input, unknown JSON and customer-only text write nothing |
+| Macro variable syntax | `fixtures/macros-planted/` | 20 strings of platform text: each documented variable passes on its own platform and fails on the others. 12 planted macros fail with exactly the expected rule: unknown token, platform syntax in the source file, a window that differs from the policy on file, an invented fact, personal data, a threat with a fee and an accusation, blame, too few replies, a draft note, an empty body, a review request. Built files for all five platforms contain only allowlisted variables and the expected JSON shape |
+| Voice guide evidence | both examples | Every rule has an evidence line, and both guides pass. 12 tampered copies each fail with the right rule: a changed count, a raised confidence level, an altered quote, a quote from the wrong ticket, a customer's words quoted as the team's, quotes removed, a rule with no evidence, an invented metric, a table row with no metric, a draft note, a quote with no ticket, personal data |
+| Inconsistencies | both examples | The expected conflicts are found with the expected values. One agent's replies alone give no conflict. A policy on file that matches is not a conflict, and one that differs is. 7 sentence probes |
+| Small sample | `fixtures/small-sample/` | 6 pasted replies: every metric is low, no holdout, no macro candidates, and a guide that does not say "small sample" fails |
+| Check and rewrite | `fixtures/drafts/`, `fixtures/rewrite/` | A stiff draft fails with the expected rules and counts, and the rewrite passes. 8 rewrite pairs: a changed amount, a changed window, a dropped date, an added promise, a dropped variable, a changed link, and two pairs that must pass |
+| How the team decides | `fixtures/decisions/`, 14 tickets | `decisions.py candidates` finds the 12 tickets with decision words and skips the plain question and the held-out ticket. A draft left as `[DRAFT]` does not tally. The filled `decisions.json` tallies to `decisions.expected.md` byte for byte, with the planted conflict (outside the window, changed their mind: refused, refunded, store credit) under "Same situation, different decision" and two unanimous situations. 6 tampered copies of `decisions.md` fail: a changed count, a removed conflict row, a raised unanimous count, a note with a number, a draft note, personal data. 11 bad records fail in both `tally` and `check.py`: a reason not in the ticket, a reason from another ticket, the agent's words given as the customer's, an off-vocabulary condition or decision, a held-out ticket, an unknown ticket, both windows at once, an exception with no quote, a one-word quote, an unknown key. Every vocabulary value is in `decision-vocabulary.md`. This fixture is written by hand |
+| Worked examples of the optional modes | `fixtures/voice-examples/` | `prepare.py` reproduces the seven script-written files byte for byte. `check.py all` passes. No customer email, surname, order number, phone or tracking number from the input appears anywhere in the output folder. Held-out tickets are not measured |
+| Ticket audit | `examples/` | For both audits: `prepare.py`, `audit.py build` and `render.py` reproduce every committed file, `check.py audit` passes, every quote is in its ticket and every number is a count. The page count follows the data (7 pages for the store, 5 for the course). 50 readings that must not build (a number nobody counted, a changed quote, a bank dispute or review handling as a finding, advice, an invented amount, too many steps) and 12 tampered pages that must not pass (a changed number, swapped bars, a removed footer, an email, a hand edit). Sorting: largest first, Other last, refused by the renderer when not. With no browser the HTML is the output |
+| Repo hygiene | whole repo | No absolute local paths, no emails outside reserved domains, `SKILL.md` under 20,000 bytes, every file `SKILL.md` points to exists, every source ID in `rules.json` is in `sources.md` |
+
+The audit examples are generated by `scripts/make_audit_examples.py`, the other fixtures by `scripts/make_examples.py`. Everything in them is invented.
+
+What this does not test:
+
+- **What a model writes.** The runner shows that a guide or a macro that breaks the rules cannot pass `check.py`. It does not show that the guide is a good description of a team.
+- **Whether the assistant obeys "never open the export".** That is an instruction in `SKILL.md`. Nothing in the scripts can enforce it.
+- **Real exports.** The format fixtures are written from each vendor's API reference, by the same hand as the parsers. Only the Gorgias ticket CSV header rows come from real files. A real Zendesk export, Intercom text export or Takeout mailbox may differ: see the UNVERIFIED marks in `sources.md`.
+- **Recall of the redaction.** The planted strings were written by the same hand as the patterns. They show the patterns do what they are meant to. They are not a measurement of how much personal data survives in real tickets.
